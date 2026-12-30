@@ -1,0 +1,1106 @@
+{
+  "dataset": "synthetic SwiftShip assignment data",
+  "overview": {
+    "asOf": "2026-12-30T00:00:00.000000Z",
+    "windowStart": "2026-11-30T00:00:00.000000Z",
+    "policyVersion": "swiftship-demo-v1",
+    "currency": "USD",
+    "filters": {},
+    "totalAtRiskCents": "2610157",
+    "overchargeCents": "919004",
+    "quarantineOpen": 11,
+    "overchargeCount": 62,
+    "sla": {
+      "breached": 30,
+      "eligible": 126,
+      "ratePercent": "23.81"
+    },
+    "byType": [
+      {
+        "key": "SLA_BREACH",
+        "cents": "1528653"
+      },
+      {
+        "key": "BILLING_OVERCHARGE",
+        "cents": "919004"
+      },
+      {
+        "key": "STALLED_SHIPMENT",
+        "cents": "22500"
+      },
+      {
+        "key": "ORPHAN_CONFLICT",
+        "cents": "140000"
+      }
+    ],
+    "byCarrier": [
+      {
+        "key": "ALDER_LINE",
+        "cents": "594374"
+      },
+      {
+        "key": "BRIDGEWAY_FREIGHT",
+        "cents": "1207175"
+      },
+      {
+        "key": "ORCHARD_TRANSIT",
+        "cents": "284972"
+      },
+      {
+        "key": "RIVERMARK_PARCEL",
+        "cents": "523636"
+      }
+    ],
+    "byClass": [
+      {
+        "key": "CONTRACTUAL_PENALTY",
+        "cents": "1528653"
+      },
+      {
+        "key": "DISPUTABLE_CHARGE",
+        "cents": "1053004"
+      },
+      {
+        "key": "MODELED_OPERATING_COST",
+        "cents": "28500"
+      }
+    ],
+    "byTier": [
+      {
+        "key": "ENTERPRISE",
+        "cents": "1256538"
+      },
+      {
+        "key": "STANDARD",
+        "cents": "1218119"
+      },
+      {
+        "key": "UNKNOWN",
+        "cents": "135500"
+      }
+    ],
+    "byFixGroup": [
+      {
+        "key": "CONTRACT_BILLING",
+        "cents": "598261"
+      },
+      {
+        "key": "UNSUPPORTED_SHIPMENT_BILLING",
+        "cents": "320743"
+      },
+      {
+        "key": "ENTERPRISE_SLA",
+        "cents": "1025119"
+      },
+      {
+        "key": "STANDARD_SLA",
+        "cents": "503534"
+      },
+      {
+        "key": "TRACKING_INCIDENT",
+        "cents": "22500"
+      },
+      {
+        "key": "ORPHAN_BILLING",
+        "cents": "134000"
+      },
+      {
+        "key": "DATA_REPAIR",
+        "cents": "6000"
+      }
+    ],
+    "slaByTier": [
+      {
+        "tier": "ENTERPRISE",
+        "eligible": 43,
+        "breached": 11,
+        "ratePercent": "25.58"
+      },
+      {
+        "tier": "STANDARD",
+        "eligible": 83,
+        "breached": 19,
+        "ratePercent": "22.89"
+      }
+    ],
+    "topFixes": [
+      {
+        "key": "ENTERPRISE_SLA",
+        "cents": "1025119",
+        "contributorCount": 11,
+        "exceptionIds": [
+          "01d1ac78-cec5-4a5d-935a-d3100202fadb",
+          "292f5a83-5aeb-41f8-a550-9f757dd0d5cf",
+          "3095ed20-abda-4b50-aa13-dd4ae6db22cf",
+          "408fc282-0b15-4086-bafb-5101a36b144d",
+          "40ed48cc-afc0-4ace-9cbd-d5c63f5dd10c",
+          "456b52a3-5bb5-4ef1-97f9-e3eef2ad2e4c",
+          "67c00a45-fd41-45f5-9dcf-2698f3fc038d",
+          "78afcbc5-da9c-4c3e-909c-063fd122b7e9",
+          "8b33b456-95ff-48f2-bc8a-fd8abc5f608d",
+          "e2e7e182-ddad-4018-92fa-e3df812aa292",
+          "f2c28692-0ed4-41f5-859d-77911cafd284"
+        ]
+      },
+      {
+        "key": "CONTRACT_BILLING",
+        "cents": "598261",
+        "contributorCount": 58,
+        "exceptionIds": [
+          "0febf51e-bead-4957-b389-b60473342e5a",
+          "11ac940f-2321-4475-ad77-b2459b9f882a",
+          "12ebdee5-6243-4464-80d1-de619fbdb018",
+          "178f2cd9-ede2-44be-86c7-bbaac12bfec0",
+          "2161ad72-9cf7-4738-b80b-4a246968e788",
+          "27a52ad6-af7d-48af-9063-397524ec4c07",
+          "2ae96a74-57df-4a23-aec8-0b21040c9fb8",
+          "2b39b2e0-c5a1-4925-bd45-1d72f53defb7",
+          "3388073a-f2c1-4670-b5b2-bd71ce81c0e0",
+          "37b4b4cf-28e1-4555-a42e-0bd33d9b0af4",
+          "39226101-8e4d-428d-abc1-52ba9ad93ae9",
+          "4a9375d3-a86d-4273-9e73-d0ffda88bb08",
+          "4b9456e3-37c2-4281-8c2f-f9a674db9e7f",
+          "4d364f25-a16f-446a-a4c6-a964511fb6de",
+          "4eba1d9a-8911-43ca-ba66-2f2eb9f8b9be",
+          "4ef17d7c-4e4d-4bfa-8f5d-291605673cec",
+          "55cd5f0e-2cc2-485e-83c2-a9a7f5ed926e",
+          "5814c5ac-9e36-436b-9c6d-168a137ea424",
+          "5888aeec-ca40-445f-b522-9881229ebe3b",
+          "5992e13a-85f5-4b22-a0ca-24688c4d3a30",
+          "5abdc4db-edf0-4482-8242-fa339a7fca34",
+          "5dad46ad-e47f-47f7-a307-00a91ecb4be0",
+          "636afcde-97bd-412d-930c-ddcfb58fda3e",
+          "66e949b9-1d75-4850-aea6-3d0e71a1d60a",
+          "6725f2e1-41bf-4ff4-9a8f-5dcc32437927",
+          "6872b829-65ed-420b-a708-74d3d6b8cda8",
+          "6ecd9e60-2bae-48d4-b438-5122c362ee0a",
+          "7333bbd4-f87c-443c-b90e-512a24f947cd",
+          "73e2b34c-764a-47d7-8ea6-e6ac3c6b4256",
+          "7929279c-4204-42f3-976d-ba98c2f825b7",
+          "7e95dff3-01e1-4941-8077-7c3a426f7731",
+          "812162a6-710d-4b01-be9f-795df9b4c540",
+          "8272b234-64fd-4073-be9f-193c559255fe",
+          "857a4480-434b-4822-9058-517b33621937",
+          "85e47c22-16ab-4ea2-933b-a8d6427ca4a0",
+          "8671fd3f-9c5b-4eca-89fc-e5293e622bc3",
+          "86e6d515-cb96-44ce-9705-ca025ff28b6a",
+          "8d8b8449-b901-4ffc-b316-de10186eceff",
+          "906c0d6a-8808-495d-a42a-3afc057521ee",
+          "95a92c33-1ac4-4bea-a540-feb32abc9a63",
+          "9a119757-7111-4ce5-9f8c-e11013b750f5",
+          "9ffebd4c-e274-4f41-9ff5-7b29d6f323a8",
+          "abb9eeae-3330-47e6-aba8-5303911ae8f8",
+          "b156d133-a95d-4a5d-856a-488d6410cec2",
+          "b4f7d7e3-0d1e-4707-8210-375877e44c30",
+          "b7121857-702f-461d-a8ca-e7ca054a0c9c",
+          "b792200d-e900-4502-86cb-3352dfe87ca9",
+          "b9616583-06f7-487f-b0b9-4f76b543963c",
+          "c33e5c7b-6faf-4105-9665-5d715ba2624c",
+          "c88b98af-e98f-4be3-b939-047c043bdda0",
+          "cee951b2-69ea-4792-89ff-780983223fe8",
+          "e532173a-a006-4428-8ba0-82d8e1386b85",
+          "e9a309c7-fd35-45f9-8ba9-1e422b71605e",
+          "ec48ca25-ccc9-4821-bc14-1ecf0784c4e2",
+          "f6578b97-5de7-42d4-b97a-f83a16807ff9",
+          "f7f9a678-2944-4af6-b478-af0c349bbd44",
+          "fa337e99-c410-4606-89b1-212cca5c4b41",
+          "ffda4d60-bb75-4b1c-83db-e33d8b245495"
+        ]
+      },
+      {
+        "key": "STANDARD_SLA",
+        "cents": "503534",
+        "contributorCount": 19,
+        "exceptionIds": [
+          "04854bb5-51de-4ce7-abdb-c8c2710ee9ee",
+          "1333df63-760c-4c15-8373-b9255f2e5dfe",
+          "1670c141-f6d4-4b42-ab72-b8e08bc23ff9",
+          "235e6a20-b670-49d9-8b0f-e808aca7eeb3",
+          "2a7b8c05-978d-46a7-b3aa-d3b0ffc6fc93",
+          "4e7b60ca-e519-498a-ae6c-44489218ba6c",
+          "57c060d4-8862-4350-af12-43a379854f61",
+          "5ff3e71b-4c22-4dc0-8bea-1c8ae252638c",
+          "6af9be10-bc73-4ef8-900c-c8900be32ac9",
+          "7cfdc70a-d5b9-40cf-a914-bb12a14b19b3",
+          "873de639-bee9-499e-b54a-cde0066da0d7",
+          "c8f4ab3c-2983-4c23-881e-9b93847f456c",
+          "d6087305-722b-4dea-9790-9084e2ea1c25",
+          "e976174e-a1a6-4e7f-a1ea-957cc93eeb5a",
+          "eda74328-fb66-4b3e-b3dc-5ce6eca9d7b4",
+          "ee98466c-c144-4385-8a62-3b02bc05c1bd",
+          "fafc49f6-d849-49a8-8708-37bc414979e9",
+          "fb176bd9-a5a4-4db2-88f7-216ed8a43d02",
+          "fc12d72a-3069-4b68-8b90-afbdab4ec303"
+        ]
+      }
+    ],
+    "topExceptions": [
+      {
+        "id": "67c00a45-fd41-45f5-9dcf-2698f3fc038d",
+        "type": "SLA_BREACH",
+        "subtype": "DEADLINE",
+        "orderRef": "SS-0006",
+        "orderId": "b7d6745b-fcc0-438a-873b-0995602f776d",
+        "carrier": "BRIDGEWAY_FREIGHT",
+        "tier": "ENTERPRISE",
+        "impactCents": "435502",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "CONTRACTUAL_PENALTY"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "243ba585-9063-4b4c-93a3-073272d49eea",
+            "source": "erp",
+            "sourceRef": "SS-0006"
+          },
+          {
+            "rawId": "df639a38-85f9-42df-b129-77a2f8c30cb9",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-01"
+          },
+          {
+            "rawId": "77698605-4fdf-4b64-80dd-305354b07647",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-02"
+          },
+          {
+            "rawId": "20d82b66-ef24-4fc5-872c-90aedaceb51e",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-03"
+          },
+          {
+            "rawId": "ca8baf88-1eb8-41ff-a509-028f6c7c7cc9",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-04"
+          },
+          {
+            "rawId": "2e5dbeb9-d425-4e56-b267-0f3fc09b2fb0",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-05"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      },
+      {
+        "id": "408fc282-0b15-4086-bafb-5101a36b144d",
+        "type": "SLA_BREACH",
+        "subtype": "DEADLINE",
+        "orderRef": "SS-0002",
+        "orderId": "1dbca656-65aa-4737-92e9-dcc2f688a744",
+        "carrier": "BRIDGEWAY_FREIGHT",
+        "tier": "ENTERPRISE",
+        "impactCents": "392501",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "CONTRACTUAL_PENALTY"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "07a09d7b-b8da-472e-816f-875baf502a3e",
+            "source": "erp",
+            "sourceRef": "SS-0002"
+          },
+          {
+            "rawId": "154154b2-da80-4258-bd39-ed6be6146034",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-01"
+          },
+          {
+            "rawId": "579e9ae0-0df5-4894-baa4-39f1c3b4c5aa",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-02"
+          },
+          {
+            "rawId": "7585cfc4-21c6-47fd-a68d-65d69a54b0df",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-03"
+          },
+          {
+            "rawId": "07e0f511-a083-4605-a6aa-e46809498297",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-04"
+          },
+          {
+            "rawId": "ef4b571e-7ecf-44df-ba73-4fdaaa3eb383",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-05"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      },
+      {
+        "id": "d6087305-722b-4dea-9790-9084e2ea1c25",
+        "type": "SLA_BREACH",
+        "subtype": "DEADLINE",
+        "orderRef": "SS-0013",
+        "orderId": "dded0a95-64b3-4766-9795-59400c658d86",
+        "carrier": "ALDER_LINE",
+        "tier": "STANDARD",
+        "impactCents": "139802",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "CONTRACTUAL_PENALTY"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "feab0925-cccb-485a-869e-24f4d8e319de",
+            "source": "erp",
+            "sourceRef": "SS-0013"
+          },
+          {
+            "rawId": "d913c742-87fa-418a-8ad3-18c8fbf969c9",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-01"
+          },
+          {
+            "rawId": "4fdfbc33-bd43-4089-ba80-a1741d38c3ba",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-02"
+          },
+          {
+            "rawId": "8e15d7df-df52-4bc9-92d8-36cea2e3d8eb",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-03"
+          },
+          {
+            "rawId": "ba1bff1f-d87d-4196-884f-5b37d6469d24",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-04"
+          },
+          {
+            "rawId": "cee00def-7790-48b4-b13c-d8a00540913f",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-05"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      }
+    ]
+  },
+  "rankedIndividualEvidence": [
+    {
+      "exceptionId": "67c00a45-fd41-45f5-9dcf-2698f3fc038d",
+      "orderId": "b7d6745b-fcc0-438a-873b-0995602f776d",
+      "orderRef": "SS-0006",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "carrier": "BRIDGEWAY_FREIGHT",
+      "tier": "ENTERPRISE",
+      "impactCents": "435502",
+      "impactClasses": [
+        "CONTRACTUAL_PENALTY"
+      ],
+      "orderExposureCents": "522381",
+      "asOf": "2026-12-30T00:00:00.000000Z",
+      "promisedAt": "2026-12-13T21:00:00.000000Z",
+      "deliveredAt": null,
+      "latestTrackingAt": "2026-12-27T23:59:59.000000Z",
+      "contractedCents": "90921",
+      "invoicedCents": "175300",
+      "policyVersion": "swiftship-demo-v1",
+      "impacts": [
+        {
+          "key": "SLA:SS-0006",
+          "impactClass": "CONTRACTUAL_PENALTY",
+          "cents": "435502",
+          "policyVersion": "swiftship-demo-v1",
+          "formulaKey": "SLA_TIER_BPS",
+          "fixGroup": "ENTERPRISE_SLA",
+          "explanation": "Undelivered past promised deadline.",
+          "evidenceRefs": [
+            {
+              "rawId": "20d82b66-ef24-4fc5-872c-90aedaceb51e",
+              "source": "tracking",
+              "sourceRef": "TRK-0006-03"
+            },
+            {
+              "rawId": "243ba585-9063-4b4c-93a3-073272d49eea",
+              "source": "erp",
+              "sourceRef": "SS-0006"
+            },
+            {
+              "rawId": "2e5dbeb9-d425-4e56-b267-0f3fc09b2fb0",
+              "source": "tracking",
+              "sourceRef": "TRK-0006-05"
+            },
+            {
+              "rawId": "77698605-4fdf-4b64-80dd-305354b07647",
+              "source": "tracking",
+              "sourceRef": "TRK-0006-02"
+            },
+            {
+              "rawId": "ca8baf88-1eb8-41ff-a509-028f6c7c7cc9",
+              "source": "tracking",
+              "sourceRef": "TRK-0006-04"
+            },
+            {
+              "rawId": "df639a38-85f9-42df-b129-77a2f8c30cb9",
+              "source": "tracking",
+              "sourceRef": "TRK-0006-01"
+            }
+          ]
+        }
+      ],
+      "attributedImpactOwnerId": null,
+      "observation": "Order \"SS-0006\" (BRIDGEWAY_FREIGHT, ENTERPRISE). No delivery is recorded by the analysis cutoff 2026-12-30T00:00:00.000000Z; the promised deadline was 2026-12-13T21:00:00.000000Z.",
+      "concern": "The shipment missed its delivery commitment; review the carrier timeline and service terms.",
+      "unknownCause": "The physical cause cannot be established from these source records.",
+      "calculation": "synthetic modeled contractual penalty USD 4355.02 under rule SLA_TIER_BPS (swiftship-demo-v1). Undelivered past promised deadline. The policy applies 500 basis points (5%) of the USD-normalized order value once when delivery is late or overdue; it is independent of delay duration.",
+      "comparison": "Contracted amount USD 909.21 (ERP original USD 909.21); gross invoiced charges USD 1753.00. Invoices: \"INV-0006\" dated 2026-12-14T07:00:00.000000Z: USD 1753.00. No posted credit recorded. No refund claim recorded.",
+      "nextAction": "Review delivery evidence and validate the SLA terms.",
+      "team": "Operations and Finance",
+      "missingEvidence": [],
+      "evidenceRefs": [
+        {
+          "rawId": "243ba585-9063-4b4c-93a3-073272d49eea",
+          "source": "erp",
+          "sourceRef": "SS-0006"
+        },
+        {
+          "rawId": "df639a38-85f9-42df-b129-77a2f8c30cb9",
+          "source": "tracking",
+          "sourceRef": "TRK-0006-01"
+        },
+        {
+          "rawId": "77698605-4fdf-4b64-80dd-305354b07647",
+          "source": "tracking",
+          "sourceRef": "TRK-0006-02"
+        },
+        {
+          "rawId": "20d82b66-ef24-4fc5-872c-90aedaceb51e",
+          "source": "tracking",
+          "sourceRef": "TRK-0006-03"
+        },
+        {
+          "rawId": "ca8baf88-1eb8-41ff-a509-028f6c7c7cc9",
+          "source": "tracking",
+          "sourceRef": "TRK-0006-04"
+        },
+        {
+          "rawId": "2e5dbeb9-d425-4e56-b267-0f3fc09b2fb0",
+          "source": "tracking",
+          "sourceRef": "TRK-0006-05"
+        },
+        {
+          "rawId": "ce0af975-9a36-4fd6-8b2c-897a93503aa6",
+          "source": "billing",
+          "sourceRef": "INV-0006"
+        }
+      ],
+      "relatedExceptions": [
+        {
+          "id": "7e95dff3-01e1-4941-8077-7c3a426f7731",
+          "type": "BILLING_OVERCHARGE",
+          "impactCents": "84379"
+        },
+        {
+          "id": "97cd5e30-16f7-4006-96f4-1be4108aba86",
+          "type": "STALLED_SHIPMENT",
+          "impactCents": "2500"
+        }
+      ],
+      "sourceEvidence": {
+        "erp": {
+          "rawId": "243ba585-9063-4b4c-93a3-073272d49eea",
+          "sourceRef": "SS-0006",
+          "orderValue": {
+            "currency": "USD",
+            "amount": "87100.34"
+          },
+          "contractedRate": {
+            "currency": "USD",
+            "amount": "909.21"
+          }
+        },
+        "tracking": [
+          {
+            "rawId": "df639a38-85f9-42df-b129-77a2f8c30cb9",
+            "sourceRef": "TRK-0006-01",
+            "occurredAt": "2026-12-12T15:00:00.000000Z",
+            "status": "PickedUp"
+          },
+          {
+            "rawId": "77698605-4fdf-4b64-80dd-305354b07647",
+            "sourceRef": "TRK-0006-02",
+            "occurredAt": "2026-12-12T21:00:00.000000Z",
+            "status": "InTransit"
+          },
+          {
+            "rawId": "20d82b66-ef24-4fc5-872c-90aedaceb51e",
+            "sourceRef": "TRK-0006-03",
+            "occurredAt": "2026-12-13T03:00:00.000000Z",
+            "status": "InTransit"
+          },
+          {
+            "rawId": "ca8baf88-1eb8-41ff-a509-028f6c7c7cc9",
+            "sourceRef": "TRK-0006-04",
+            "occurredAt": "2026-12-13T09:00:00.000000Z",
+            "status": "Delayed"
+          },
+          {
+            "rawId": "2e5dbeb9-d425-4e56-b267-0f3fc09b2fb0",
+            "sourceRef": "TRK-0006-05",
+            "occurredAt": "2026-12-27T23:59:59.000000Z",
+            "status": "InTransit"
+          }
+        ],
+        "billing": [
+          {
+            "rawId": "ce0af975-9a36-4fd6-8b2c-897a93503aa6",
+            "sourceRef": "INV-0006",
+            "occurredAt": "2026-12-14T07:00:00.000000Z",
+            "kind": "CHARGE",
+            "original": {
+              "currency": "USD",
+              "amount": "1753.00"
+            },
+            "usdCents": "175300"
+          }
+        ]
+      }
+    },
+    {
+      "exceptionId": "408fc282-0b15-4086-bafb-5101a36b144d",
+      "orderId": "1dbca656-65aa-4737-92e9-dcc2f688a744",
+      "orderRef": "SS-0002",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "carrier": "BRIDGEWAY_FREIGHT",
+      "tier": "ENTERPRISE",
+      "impactCents": "392501",
+      "impactClasses": [
+        "CONTRACTUAL_PENALTY"
+      ],
+      "orderExposureCents": "392501",
+      "asOf": "2026-12-30T00:00:00.000000Z",
+      "promisedAt": "2026-12-05T21:00:00.000000Z",
+      "deliveredAt": "2026-12-05T21:00:01.000000Z",
+      "latestTrackingAt": "2026-12-05T21:00:01.000000Z",
+      "contractedCents": "107179",
+      "invoicedCents": "107470",
+      "policyVersion": "swiftship-demo-v1",
+      "impacts": [
+        {
+          "key": "SLA:SS-0002",
+          "impactClass": "CONTRACTUAL_PENALTY",
+          "cents": "392501",
+          "policyVersion": "swiftship-demo-v1",
+          "formulaKey": "SLA_TIER_BPS",
+          "fixGroup": "ENTERPRISE_SLA",
+          "explanation": "Earliest delivery occurred after promised deadline.",
+          "evidenceRefs": [
+            {
+              "rawId": "07a09d7b-b8da-472e-816f-875baf502a3e",
+              "source": "erp",
+              "sourceRef": "SS-0002"
+            },
+            {
+              "rawId": "07e0f511-a083-4605-a6aa-e46809498297",
+              "source": "tracking",
+              "sourceRef": "TRK-0002-04"
+            },
+            {
+              "rawId": "154154b2-da80-4258-bd39-ed6be6146034",
+              "source": "tracking",
+              "sourceRef": "TRK-0002-01"
+            },
+            {
+              "rawId": "579e9ae0-0df5-4894-baa4-39f1c3b4c5aa",
+              "source": "tracking",
+              "sourceRef": "TRK-0002-02"
+            },
+            {
+              "rawId": "7585cfc4-21c6-47fd-a68d-65d69a54b0df",
+              "source": "tracking",
+              "sourceRef": "TRK-0002-03"
+            },
+            {
+              "rawId": "ef4b571e-7ecf-44df-ba73-4fdaaa3eb383",
+              "source": "tracking",
+              "sourceRef": "TRK-0002-05"
+            }
+          ]
+        }
+      ],
+      "attributedImpactOwnerId": null,
+      "observation": "Order \"SS-0002\" (BRIDGEWAY_FREIGHT, ENTERPRISE). Delivery was recorded at 2026-12-05T21:00:01.000000Z (event \"TRK-0002-05\"), after the promised deadline 2026-12-05T21:00:00.000000Z.",
+      "concern": "The shipment missed its delivery commitment; review the carrier timeline and service terms.",
+      "unknownCause": "The physical cause cannot be established from these source records.",
+      "calculation": "synthetic modeled contractual penalty USD 3925.01 under rule SLA_TIER_BPS (swiftship-demo-v1). Earliest delivery occurred after promised deadline. The policy applies 500 basis points (5%) of the USD-normalized order value once when delivery is late or overdue; it is independent of delay duration.",
+      "comparison": "Contracted amount USD 1071.79 (ERP original USD 1071.79); gross invoiced charges USD 1074.70. Invoices: \"INV-0002\" dated 2026-12-06T07:00:00.000000Z: USD 1074.70. No posted credit recorded. No refund claim recorded.",
+      "nextAction": "Review delivery evidence and validate the SLA terms.",
+      "team": "Operations and Finance",
+      "missingEvidence": [],
+      "evidenceRefs": [
+        {
+          "rawId": "07a09d7b-b8da-472e-816f-875baf502a3e",
+          "source": "erp",
+          "sourceRef": "SS-0002"
+        },
+        {
+          "rawId": "154154b2-da80-4258-bd39-ed6be6146034",
+          "source": "tracking",
+          "sourceRef": "TRK-0002-01"
+        },
+        {
+          "rawId": "579e9ae0-0df5-4894-baa4-39f1c3b4c5aa",
+          "source": "tracking",
+          "sourceRef": "TRK-0002-02"
+        },
+        {
+          "rawId": "7585cfc4-21c6-47fd-a68d-65d69a54b0df",
+          "source": "tracking",
+          "sourceRef": "TRK-0002-03"
+        },
+        {
+          "rawId": "07e0f511-a083-4605-a6aa-e46809498297",
+          "source": "tracking",
+          "sourceRef": "TRK-0002-04"
+        },
+        {
+          "rawId": "ef4b571e-7ecf-44df-ba73-4fdaaa3eb383",
+          "source": "tracking",
+          "sourceRef": "TRK-0002-05"
+        },
+        {
+          "rawId": "6fb65251-0886-4e0f-8266-2773624473e2",
+          "source": "billing",
+          "sourceRef": "INV-0002"
+        }
+      ],
+      "relatedExceptions": [],
+      "sourceEvidence": {
+        "erp": {
+          "rawId": "07a09d7b-b8da-472e-816f-875baf502a3e",
+          "sourceRef": "SS-0002",
+          "orderValue": {
+            "currency": "USD",
+            "amount": "78500.24"
+          },
+          "contractedRate": {
+            "currency": "USD",
+            "amount": "1071.79"
+          }
+        },
+        "tracking": [
+          {
+            "rawId": "154154b2-da80-4258-bd39-ed6be6146034",
+            "sourceRef": "TRK-0002-01",
+            "occurredAt": "2026-12-04T17:00:01.000000Z",
+            "status": "PickedUp"
+          },
+          {
+            "rawId": "579e9ae0-0df5-4894-baa4-39f1c3b4c5aa",
+            "sourceRef": "TRK-0002-02",
+            "occurredAt": "2026-12-05T00:00:01.000000Z",
+            "status": "InTransit"
+          },
+          {
+            "rawId": "7585cfc4-21c6-47fd-a68d-65d69a54b0df",
+            "sourceRef": "TRK-0002-03",
+            "occurredAt": "2026-12-05T07:00:01.000000Z",
+            "status": "InTransit"
+          },
+          {
+            "rawId": "07e0f511-a083-4605-a6aa-e46809498297",
+            "sourceRef": "TRK-0002-04",
+            "occurredAt": "2026-12-05T14:00:01.000000Z",
+            "status": "OutForDelivery"
+          },
+          {
+            "rawId": "ef4b571e-7ecf-44df-ba73-4fdaaa3eb383",
+            "sourceRef": "TRK-0002-05",
+            "occurredAt": "2026-12-05T21:00:01.000000Z",
+            "status": "Delivered"
+          }
+        ],
+        "billing": [
+          {
+            "rawId": "6fb65251-0886-4e0f-8266-2773624473e2",
+            "sourceRef": "INV-0002",
+            "occurredAt": "2026-12-06T07:00:00.000000Z",
+            "kind": "CHARGE",
+            "original": {
+              "currency": "USD",
+              "amount": "1074.70"
+            },
+            "usdCents": "107470"
+          }
+        ]
+      }
+    },
+    {
+      "exceptionId": "d6087305-722b-4dea-9790-9084e2ea1c25",
+      "orderId": "dded0a95-64b3-4766-9795-59400c658d86",
+      "orderRef": "SS-0013",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "carrier": "ALDER_LINE",
+      "tier": "STANDARD",
+      "impactCents": "139802",
+      "impactClasses": [
+        "CONTRACTUAL_PENALTY"
+      ],
+      "orderExposureCents": "141302",
+      "asOf": "2026-12-30T00:00:00.000000Z",
+      "promisedAt": "2026-12-14T21:00:00.000000Z",
+      "deliveredAt": "2026-12-14T22:00:00.000000Z",
+      "latestTrackingAt": "2026-12-15T08:00:00.000000Z",
+      "contractedCents": "46094",
+      "invoicedCents": "45503",
+      "policyVersion": "swiftship-demo-v1",
+      "impacts": [
+        {
+          "key": "SLA:SS-0013",
+          "impactClass": "CONTRACTUAL_PENALTY",
+          "cents": "139802",
+          "policyVersion": "swiftship-demo-v1",
+          "formulaKey": "SLA_TIER_BPS",
+          "fixGroup": "STANDARD_SLA",
+          "explanation": "Earliest delivery occurred after promised deadline.",
+          "evidenceRefs": [
+            {
+              "rawId": "4fdfbc33-bd43-4089-ba80-a1741d38c3ba",
+              "source": "tracking",
+              "sourceRef": "TRK-0013-02"
+            },
+            {
+              "rawId": "8e15d7df-df52-4bc9-92d8-36cea2e3d8eb",
+              "source": "tracking",
+              "sourceRef": "TRK-0013-03"
+            },
+            {
+              "rawId": "ba1bff1f-d87d-4196-884f-5b37d6469d24",
+              "source": "tracking",
+              "sourceRef": "TRK-0013-04"
+            },
+            {
+              "rawId": "cee00def-7790-48b4-b13c-d8a00540913f",
+              "source": "tracking",
+              "sourceRef": "TRK-0013-05"
+            },
+            {
+              "rawId": "d913c742-87fa-418a-8ad3-18c8fbf969c9",
+              "source": "tracking",
+              "sourceRef": "TRK-0013-01"
+            },
+            {
+              "rawId": "feab0925-cccb-485a-869e-24f4d8e319de",
+              "source": "erp",
+              "sourceRef": "SS-0013"
+            }
+          ]
+        }
+      ],
+      "attributedImpactOwnerId": null,
+      "observation": "Order \"SS-0013\" (ALDER_LINE, STANDARD). Delivery was recorded at 2026-12-14T22:00:00.000000Z (event \"TRK-0013-04\"), after the promised deadline 2026-12-14T21:00:00.000000Z. A later tracking update \"TRK-0013-05\" reports InTransit at 2026-12-15T08:00:00.000000Z; this conflicts with the delivery event and requires verification.",
+      "concern": "The shipment missed its delivery commitment; review the carrier timeline and service terms.",
+      "unknownCause": "The physical cause cannot be established from these source records.",
+      "calculation": "synthetic modeled contractual penalty USD 1398.02 under rule SLA_TIER_BPS (swiftship-demo-v1). Earliest delivery occurred after promised deadline. The policy applies 200 basis points (2%) of the USD-normalized order value once when delivery is late or overdue; it is independent of delay duration.",
+      "comparison": "Contracted amount USD 460.94 (ERP original USD 460.94); gross invoiced charges USD 455.03. Invoices: \"INV-0013\" dated 2026-12-15T07:00:00.000000Z: USD 455.03. No posted credit recorded. No refund claim recorded.",
+      "nextAction": "Review delivery evidence and validate the SLA terms.",
+      "team": "Operations and Finance",
+      "missingEvidence": [],
+      "evidenceRefs": [
+        {
+          "rawId": "feab0925-cccb-485a-869e-24f4d8e319de",
+          "source": "erp",
+          "sourceRef": "SS-0013"
+        },
+        {
+          "rawId": "d913c742-87fa-418a-8ad3-18c8fbf969c9",
+          "source": "tracking",
+          "sourceRef": "TRK-0013-01"
+        },
+        {
+          "rawId": "4fdfbc33-bd43-4089-ba80-a1741d38c3ba",
+          "source": "tracking",
+          "sourceRef": "TRK-0013-02"
+        },
+        {
+          "rawId": "8e15d7df-df52-4bc9-92d8-36cea2e3d8eb",
+          "source": "tracking",
+          "sourceRef": "TRK-0013-03"
+        },
+        {
+          "rawId": "ba1bff1f-d87d-4196-884f-5b37d6469d24",
+          "source": "tracking",
+          "sourceRef": "TRK-0013-04"
+        },
+        {
+          "rawId": "cee00def-7790-48b4-b13c-d8a00540913f",
+          "source": "tracking",
+          "sourceRef": "TRK-0013-05"
+        },
+        {
+          "rawId": "4410b645-fbc0-44d3-83ab-32b4c40db02e",
+          "source": "billing",
+          "sourceRef": "INV-0013"
+        }
+      ],
+      "relatedExceptions": [
+        {
+          "id": "727ad42a-6946-4899-89dd-1f4599f9c12b",
+          "type": "ORPHAN_CONFLICT",
+          "impactCents": "1500"
+        }
+      ],
+      "sourceEvidence": {
+        "erp": {
+          "rawId": "feab0925-cccb-485a-869e-24f4d8e319de",
+          "sourceRef": "SS-0013",
+          "orderValue": {
+            "currency": "USD",
+            "amount": "69901.15"
+          },
+          "contractedRate": {
+            "currency": "USD",
+            "amount": "460.94"
+          }
+        },
+        "tracking": [
+          {
+            "rawId": "d913c742-87fa-418a-8ad3-18c8fbf969c9",
+            "sourceRef": "TRK-0013-01",
+            "occurredAt": "2026-12-14T04:00:00.000000Z",
+            "status": "PickedUp"
+          },
+          {
+            "rawId": "4fdfbc33-bd43-4089-ba80-a1741d38c3ba",
+            "sourceRef": "TRK-0013-02",
+            "occurredAt": "2026-12-14T11:00:00.000000Z",
+            "status": "InTransit"
+          },
+          {
+            "rawId": "8e15d7df-df52-4bc9-92d8-36cea2e3d8eb",
+            "sourceRef": "TRK-0013-03",
+            "occurredAt": "2026-12-14T18:00:00.000000Z",
+            "status": "InTransit"
+          },
+          {
+            "rawId": "ba1bff1f-d87d-4196-884f-5b37d6469d24",
+            "sourceRef": "TRK-0013-04",
+            "occurredAt": "2026-12-14T22:00:00.000000Z",
+            "status": "Delivered"
+          },
+          {
+            "rawId": "cee00def-7790-48b4-b13c-d8a00540913f",
+            "sourceRef": "TRK-0013-05",
+            "occurredAt": "2026-12-15T08:00:00.000000Z",
+            "status": "InTransit"
+          }
+        ],
+        "billing": [
+          {
+            "rawId": "4410b645-fbc0-44d3-83ab-32b4c40db02e",
+            "sourceRef": "INV-0013",
+            "occurredAt": "2026-12-15T07:00:00.000000Z",
+            "kind": "CHARGE",
+            "original": {
+              "currency": "USD",
+              "amount": "455.03"
+            },
+            "usdCents": "45503"
+          }
+        ]
+      }
+    }
+  ],
+  "carrierDisputeEvidence": {
+    "exceptionId": "7e95dff3-01e1-4941-8077-7c3a426f7731",
+    "orderId": "b7d6745b-fcc0-438a-873b-0995602f776d",
+    "orderRef": "SS-0006",
+    "type": "BILLING_OVERCHARGE",
+    "subtype": "RATE_EXCESS",
+    "carrier": "BRIDGEWAY_FREIGHT",
+    "tier": "ENTERPRISE",
+    "impactCents": "84379",
+    "impactClasses": [
+      "DISPUTABLE_CHARGE"
+    ],
+    "orderExposureCents": "522381",
+    "asOf": "2026-12-30T00:00:00.000000Z",
+    "promisedAt": "2026-12-13T21:00:00.000000Z",
+    "deliveredAt": null,
+    "latestTrackingAt": "2026-12-27T23:59:59.000000Z",
+    "contractedCents": "90921",
+    "invoicedCents": "175300",
+    "policyVersion": "swiftship-demo-v1",
+    "impacts": [
+      {
+        "key": "BILL:INV-0006",
+        "impactClass": "DISPUTABLE_CHARGE",
+        "cents": "84379",
+        "policyVersion": "swiftship-demo-v1",
+        "formulaKey": "RATE_EXCESS",
+        "fixGroup": "CONTRACT_BILLING",
+        "explanation": "Net charge less contracted rate exceeds tolerance; full excess is disputable.",
+        "evidenceRefs": [
+          {
+            "rawId": "243ba585-9063-4b4c-93a3-073272d49eea",
+            "source": "erp",
+            "sourceRef": "SS-0006"
+          },
+          {
+            "rawId": "ce0af975-9a36-4fd6-8b2c-897a93503aa6",
+            "source": "billing",
+            "sourceRef": "INV-0006"
+          }
+        ]
+      }
+    ],
+    "attributedImpactOwnerId": null,
+    "observation": "Order \"SS-0006\" (BRIDGEWAY_FREIGHT, ENTERPRISE). Affected invoice \"INV-0006\" dated 2026-12-14T07:00:00.000000Z: USD 1753.00. Net charge less contracted rate exceeds tolerance; full excess is disputable.",
+    "concern": "Review whether the charge is supported by the shipment and synthetic contract evidence.",
+    "unknownCause": "The physical cause cannot be established from these source records.",
+    "calculation": "potentially disputable charge USD 843.79 under rule RATE_EXCESS (swiftship-demo-v1). Net charge less contracted rate exceeds tolerance; full excess is disputable. The full net excess is attributed when it exceeds tolerance USD 9.09.",
+    "comparison": "Contracted amount USD 909.21 (ERP original USD 909.21); gross invoiced charges USD 1753.00. Invoices: \"INV-0006\" dated 2026-12-14T07:00:00.000000Z: USD 1753.00. No posted credit recorded. No refund claim recorded.",
+    "nextAction": "Compare the original invoice and contract; prepare a carrier dispute.",
+    "team": "Finance",
+    "missingEvidence": [],
+    "evidenceRefs": [
+      {
+        "rawId": "243ba585-9063-4b4c-93a3-073272d49eea",
+        "source": "erp",
+        "sourceRef": "SS-0006"
+      },
+      {
+        "rawId": "ce0af975-9a36-4fd6-8b2c-897a93503aa6",
+        "source": "billing",
+        "sourceRef": "INV-0006"
+      },
+      {
+        "rawId": "df639a38-85f9-42df-b129-77a2f8c30cb9",
+        "source": "tracking",
+        "sourceRef": "TRK-0006-01"
+      },
+      {
+        "rawId": "77698605-4fdf-4b64-80dd-305354b07647",
+        "source": "tracking",
+        "sourceRef": "TRK-0006-02"
+      },
+      {
+        "rawId": "20d82b66-ef24-4fc5-872c-90aedaceb51e",
+        "source": "tracking",
+        "sourceRef": "TRK-0006-03"
+      },
+      {
+        "rawId": "ca8baf88-1eb8-41ff-a509-028f6c7c7cc9",
+        "source": "tracking",
+        "sourceRef": "TRK-0006-04"
+      },
+      {
+        "rawId": "2e5dbeb9-d425-4e56-b267-0f3fc09b2fb0",
+        "source": "tracking",
+        "sourceRef": "TRK-0006-05"
+      }
+    ],
+    "relatedExceptions": [
+      {
+        "id": "67c00a45-fd41-45f5-9dcf-2698f3fc038d",
+        "type": "SLA_BREACH",
+        "impactCents": "435502"
+      },
+      {
+        "id": "97cd5e30-16f7-4006-96f4-1be4108aba86",
+        "type": "STALLED_SHIPMENT",
+        "impactCents": "2500"
+      }
+    ],
+    "sourceEvidence": {
+      "erp": {
+        "rawId": "243ba585-9063-4b4c-93a3-073272d49eea",
+        "sourceRef": "SS-0006",
+        "orderValue": {
+          "currency": "USD",
+          "amount": "87100.34"
+        },
+        "contractedRate": {
+          "currency": "USD",
+          "amount": "909.21"
+        }
+      },
+      "tracking": [
+        {
+          "rawId": "df639a38-85f9-42df-b129-77a2f8c30cb9",
+          "sourceRef": "TRK-0006-01",
+          "occurredAt": "2026-12-12T15:00:00.000000Z",
+          "status": "PickedUp"
+        },
+        {
+          "rawId": "77698605-4fdf-4b64-80dd-305354b07647",
+          "sourceRef": "TRK-0006-02",
+          "occurredAt": "2026-12-12T21:00:00.000000Z",
+          "status": "InTransit"
+        },
+        {
+          "rawId": "20d82b66-ef24-4fc5-872c-90aedaceb51e",
+          "sourceRef": "TRK-0006-03",
+          "occurredAt": "2026-12-13T03:00:00.000000Z",
+          "status": "InTransit"
+        },
+        {
+          "rawId": "ca8baf88-1eb8-41ff-a509-028f6c7c7cc9",
+          "sourceRef": "TRK-0006-04",
+          "occurredAt": "2026-12-13T09:00:00.000000Z",
+          "status": "Delayed"
+        },
+        {
+          "rawId": "2e5dbeb9-d425-4e56-b267-0f3fc09b2fb0",
+          "sourceRef": "TRK-0006-05",
+          "occurredAt": "2026-12-27T23:59:59.000000Z",
+          "status": "InTransit"
+        }
+      ],
+      "billing": [
+        {
+          "rawId": "ce0af975-9a36-4fd6-8b2c-897a93503aa6",
+          "sourceRef": "INV-0006",
+          "occurredAt": "2026-12-14T07:00:00.000000Z",
+          "kind": "CHARGE",
+          "original": {
+            "currency": "USD",
+            "amount": "1753.00"
+          },
+          "usdCents": "175300"
+        }
+      ]
+    }
+  },
+  "grounding": {
+    "revalidated": true,
+    "amountMismatchRejected": true,
+    "idMismatchRejected": true,
+    "timestampMismatchRejected": true,
+    "changedLedgerReflected": true,
+    "scopeRejected": true,
+    "financialBaselineUnchanged": true
+  },
+  "implementationCapabilities": [
+    "actual messy source parsing and quarantine",
+    "session-scoped financial reconciliation and exact SQL ledger",
+    "deterministic source-grounded diagnoses and draft preparation"
+  ],
+  "syntheticPolicyAssumptions": {
+    "version": "swiftship-demo-v1",
+    "enterprisePenaltyBps": 500,
+    "standardPenaltyBps": 200,
+    "stallThresholdSeconds": 172800,
+    "billingToleranceFloorCents": "200",
+    "billingToleranceBps": 100,
+    "stalledReserveCents": "2500",
+    "orphanConflictReserveCents": "1500"
+  },
+  "limitations": [
+    "Synthetic scenario and modeled policy; exposure is not verified cash recovery",
+    "Hosted database and deployment pending",
+    "No verified physical root causes or revised ETA",
+    "No external mail transmission",
+    "Public dashboard integration pending",
+    "Applicant personally authors customer handover"
+  ]
+}

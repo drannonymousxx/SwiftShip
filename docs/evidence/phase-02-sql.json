@@ -1,0 +1,431 @@
+{
+  "acceptance": {
+    "acceptanceSession": "63141472-c266-4fc4-8439-0ddcbec3dd2d",
+    "before": {
+      "orders": 0,
+      "events": 0,
+      "invoices": 0,
+      "raw": 0,
+      "open": 0,
+      "batches": 0,
+      "requests": 0
+    },
+    "after": {
+      "orders": 128,
+      "events": 642,
+      "invoices": 157,
+      "raw": 941,
+      "open": 11,
+      "batches": 3,
+      "requests": 3
+    },
+    "replay": {
+      "orders": 128,
+      "events": 642,
+      "invoices": 157,
+      "raw": 941,
+      "open": 11,
+      "batches": 3,
+      "requests": 6
+    },
+    "first": [
+      {
+        "batchId": "95753aad-04e7-4558-8bb5-4fd2940c3404",
+        "source": "erp",
+        "received": 132,
+        "inserted": 128,
+        "exactDuplicates": 1,
+        "conflictingDuplicates": 0,
+        "quarantined": 3,
+        "aliasMappings": [],
+        "replayOf": null,
+        "completedAt": "2026-12-30T10:23:57.083935Z",
+        "startedAt": "2026-12-30T10:23:56.935084Z",
+        "status": "COMPLETE",
+        "sourceSha256": "ebe297642b5c7b16584639dc37d0b297f2790c3be5c34740520a1164815a570a"
+      },
+      {
+        "batchId": "9c77eb49-1813-414b-bf40-383b2900fa7f",
+        "source": "tracking",
+        "received": 647,
+        "inserted": 642,
+        "exactDuplicates": 1,
+        "conflictingDuplicates": 1,
+        "quarantined": 4,
+        "aliasMappings": [],
+        "replayOf": null,
+        "completedAt": "2026-12-30T10:23:57.521887Z",
+        "startedAt": "2026-12-30T10:23:57.163708Z",
+        "status": "COMPLETE",
+        "sourceSha256": "8e6eb63466e0de291943f8c12f368812b6882939ddb819030ccdd6c4697a1208"
+      },
+      {
+        "batchId": "90d41086-9a8d-4eb7-a99d-35a55f56055c",
+        "source": "billing",
+        "received": 162,
+        "inserted": 157,
+        "exactDuplicates": 1,
+        "conflictingDuplicates": 0,
+        "quarantined": 4,
+        "aliasMappings": [],
+        "replayOf": null,
+        "completedAt": "2026-12-30T10:23:57.690983Z",
+        "startedAt": "2026-12-30T10:23:57.571430Z",
+        "status": "COMPLETE",
+        "sourceSha256": "84bf3b774368d99aeef5421b94f10dbe382e6f257862c7586a04084edc5a7b83"
+      }
+    ],
+    "fingerprints": [
+      {
+        "id": "90d41086-9a8d-4eb7-a99d-35a55f56055c",
+        "source": "billing",
+        "batch_fingerprint": "c54e8940f7d7328ab3dc9dee48100f5d07b447a0a05676805a6d6b8d926075c5"
+      },
+      {
+        "id": "95753aad-04e7-4558-8bb5-4fd2940c3404",
+        "source": "erp",
+        "batch_fingerprint": "bd2e05cd48c2588c0a5d8a7d57bea7a504873a2d041527d7a1338b629bab0aa9"
+      },
+      {
+        "id": "9c77eb49-1813-414b-bf40-383b2900fa7f",
+        "source": "tracking",
+        "batch_fingerprint": "6b7ba78e29150de704e4a7362255f63c337db5c68aaf6661999f2476e849bc41"
+      }
+    ],
+    "rejected": [
+      {
+        "source": "erp",
+        "source_ref": "SS-BAD-CARRIER",
+        "error_code": "REQUIRED_FIELD",
+        "field_path": "carrier",
+        "reason": "Missing required carrier code.",
+        "ordinal": 130
+      },
+      {
+        "source": "erp",
+        "source_ref": "SS-BAD-DATE",
+        "error_code": "INVALID_CALENDAR_DATE",
+        "field_path": "promised_end",
+        "reason": "The date or time is outside the calendar.",
+        "ordinal": 131
+      },
+      {
+        "source": "erp",
+        "source_ref": "SS-BAD-AMBIGUOUS",
+        "error_code": "AMBIGUOUS_DATE",
+        "field_path": "promised_end",
+        "reason": "The date has no unambiguous day-first interpretation. Supply ISO 8601.",
+        "ordinal": 132
+      },
+      {
+        "source": "tracking",
+        "source_ref": "TRK-0001-02",
+        "error_code": "CONFLICTING_DUPLICATE",
+        "field_path": "event_ref",
+        "reason": "Conflicting duplicate tracking event. The accepted record is unchanged.",
+        "ordinal": 644
+      },
+      {
+        "source": "tracking",
+        "source_ref": "TRK-BAD-DATE",
+        "error_code": "INVALID_CALENDAR_DATE",
+        "field_path": "event_at",
+        "reason": "The date or time is outside the calendar.",
+        "ordinal": 645
+      },
+      {
+        "source": "tracking",
+        "source_ref": "TRK-BAD-STATUS",
+        "error_code": "UNSUPPORTED_VALUE",
+        "field_path": "status",
+        "reason": "Unsupported status value.",
+        "ordinal": 646
+      },
+      {
+        "source": "tracking",
+        "source_ref": "TRK-BAD-ORDER",
+        "error_code": "REQUIRED_FIELD",
+        "field_path": "order_ref",
+        "reason": "Missing required order_ref.",
+        "ordinal": 647
+      },
+      {
+        "source": "billing",
+        "source_ref": "INV-BAD-AMOUNT",
+        "error_code": "INVALID_AMOUNT",
+        "field_path": "amount",
+        "reason": "Invalid grouping or decimal digits for the declared currency.",
+        "ordinal": 159
+      },
+      {
+        "source": "billing",
+        "source_ref": "INV-BAD-CURRENCY",
+        "error_code": "UNSUPPORTED_CURRENCY",
+        "field_path": "currency",
+        "reason": "Unsupported currency ZZZ. Use USD, EUR, GBP.",
+        "ordinal": 160
+      },
+      {
+        "source": "billing",
+        "source_ref": "INV-BAD-SCALE",
+        "error_code": "UNSUPPORTED_PRECISION",
+        "field_path": "amount",
+        "reason": "At most six decimal places are supported.",
+        "ordinal": 161
+      },
+      {
+        "source": "billing",
+        "source_ref": "INV-BAD-LOCALE",
+        "error_code": "AMBIGUOUS_AMOUNT",
+        "field_path": "amount",
+        "reason": "Grouped amounts require an explicit, matching currency prefix.",
+        "ordinal": 162
+      }
+    ],
+    "orphans": [
+      {
+        "source_ref": "INV-ORPHAN-BILL",
+        "order_ref": "SS-ORPHAN-BILL"
+      },
+      {
+        "source_ref": "INV-ORPHAN-SHARED",
+        "order_ref": "SS-ORPHAN-SHARED"
+      },
+      {
+        "source_ref": "TRK-ORPHAN-SHARED",
+        "order_ref": "SS-ORPHAN-SHARED"
+      },
+      {
+        "source_ref": "TRK-ORPHAN-TRACK",
+        "order_ref": "SS-ORPHAN-TRACK"
+      }
+    ],
+    "chronology": [
+      {
+        "event_ref": "TRK-0007-02",
+        "ordinal": 35,
+        "event_at": "2026-12-26T22:00:00.000Z",
+        "received_at": "2026-12-30T10:23:57.163Z"
+      },
+      {
+        "event_ref": "TRK-0007-05",
+        "ordinal": 32,
+        "event_at": "2026-12-29T22:00:00.000Z",
+        "received_at": "2026-12-30T10:23:57.163Z"
+      }
+    ],
+    "monetary": [
+      {
+        "invoice_ref": "CLM-0014",
+        "amount": "90.00",
+        "currency": "USD",
+        "kind": "REFUND_CLAIM",
+        "charge_ref": "SHIP-0014",
+        "applies_to_invoice_ref": "INV-0014",
+        "duplicate_of_invoice_ref": null
+      },
+      {
+        "invoice_ref": "CRD-0014",
+        "amount": "100.00",
+        "currency": "USD",
+        "kind": "POSTED_CREDIT",
+        "charge_ref": "SHIP-0014",
+        "applies_to_invoice_ref": "INV-0014",
+        "duplicate_of_invoice_ref": null
+      },
+      {
+        "invoice_ref": "INV-0010",
+        "amount": "1010.00",
+        "currency": "USD",
+        "kind": "CHARGE",
+        "charge_ref": "SHIP-0010",
+        "applies_to_invoice_ref": null,
+        "duplicate_of_invoice_ref": null
+      },
+      {
+        "invoice_ref": "INV-0011",
+        "amount": "1010.01",
+        "currency": "USD",
+        "kind": "CHARGE",
+        "charge_ref": "SHIP-0011",
+        "applies_to_invoice_ref": null,
+        "duplicate_of_invoice_ref": null
+      },
+      {
+        "invoice_ref": "INV-0015-SECOND",
+        "amount": "630.00",
+        "currency": "USD",
+        "kind": "CHARGE",
+        "charge_ref": "SHIP-0015",
+        "applies_to_invoice_ref": null,
+        "duplicate_of_invoice_ref": "INV-0015"
+      },
+      {
+        "invoice_ref": "INV-0016",
+        "amount": "1234.50",
+        "currency": "EUR",
+        "kind": "CHARGE",
+        "charge_ref": "SHIP-0016",
+        "applies_to_invoice_ref": null,
+        "duplicate_of_invoice_ref": null
+      },
+      {
+        "invoice_ref": "INV-0017",
+        "amount": "1234.50",
+        "currency": "USD",
+        "kind": "CHARGE",
+        "charge_ref": "SHIP-0017",
+        "applies_to_invoice_ref": null,
+        "duplicate_of_invoice_ref": null
+      }
+    ],
+    "normalizedDates": [
+      {
+        "order_ref": "SS-0016",
+        "promised_end": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "order_ref": "SS-0017",
+        "promised_end": "2026-12-22T21:00:00.000Z"
+      }
+    ],
+    "audit": [
+      {
+        "request_key": "another-feed-billing",
+        "result_id": "90d41086-9a8d-4eb7-a99d-35a55f56055c"
+      },
+      {
+        "request_key": "another-feed-erp",
+        "result_id": "95753aad-04e7-4558-8bb5-4fd2940c3404"
+      },
+      {
+        "request_key": "another-feed-tracking",
+        "result_id": "9c77eb49-1813-414b-bf40-383b2900fa7f"
+      },
+      {
+        "request_key": "initial-feed-billing",
+        "result_id": "90d41086-9a8d-4eb7-a99d-35a55f56055c"
+      },
+      {
+        "request_key": "initial-feed-erp",
+        "result_id": "95753aad-04e7-4558-8bb5-4fd2940c3404"
+      },
+      {
+        "request_key": "initial-feed-tracking",
+        "result_id": "9c77eb49-1813-414b-bf40-383b2900fa7f"
+      }
+    ],
+    "boundaries": [
+      {
+        "event_ref": "TRK-0001-05",
+        "tracking_status": "Delivered",
+        "erp_status": "FULFILLED",
+        "event_at": "2026-12-16T21:00:00.000Z",
+        "promised_end": "2026-12-16T21:00:00.000Z",
+        "seconds_since_event": 1134000
+      },
+      {
+        "event_ref": "TRK-0002-05",
+        "tracking_status": "Delivered",
+        "erp_status": "FULFILLED",
+        "event_at": "2026-12-05T21:00:01.000Z",
+        "promised_end": "2026-12-05T21:00:00.000Z",
+        "seconds_since_event": 2084399
+      },
+      {
+        "event_ref": "TRK-0005-05",
+        "tracking_status": "InTransit",
+        "erp_status": "OPEN",
+        "event_at": "2026-12-28T00:00:00.000Z",
+        "promised_end": "2026-12-24T21:00:00.000Z",
+        "seconds_since_event": 172800
+      },
+      {
+        "event_ref": "TRK-0006-05",
+        "tracking_status": "InTransit",
+        "erp_status": "OPEN",
+        "event_at": "2026-12-27T23:59:59.000Z",
+        "promised_end": "2026-12-13T21:00:00.000Z",
+        "seconds_since_event": 172801
+      },
+      {
+        "event_ref": "TRK-0012-05",
+        "tracking_status": "Delivered",
+        "erp_status": "CANCELLED",
+        "event_at": "2026-12-25T19:00:00.000Z",
+        "promised_end": "2026-12-25T21:00:00.000Z",
+        "seconds_since_event": 363600
+      },
+      {
+        "event_ref": "TRK-0013-04",
+        "tracking_status": "Delivered",
+        "erp_status": "FULFILLED",
+        "event_at": "2026-12-14T22:00:00.000Z",
+        "promised_end": "2026-12-14T21:00:00.000Z",
+        "seconds_since_event": 1303200
+      },
+      {
+        "event_ref": "TRK-0013-05",
+        "tracking_status": "InTransit",
+        "erp_status": "FULFILLED",
+        "event_at": "2026-12-15T08:00:00.000Z",
+        "promised_end": "2026-12-14T21:00:00.000Z",
+        "seconds_since_event": 1267200
+      }
+    ]
+  },
+  "aliases": {
+    "applied": [
+      {
+        "from": "promisedWindowEnd",
+        "to": "promised_end",
+        "count": 1
+      }
+    ],
+    "rejected": [
+      {
+        "code": "UNSUPPORTED_FIELD",
+        "fieldPath": "deliveryDeadline",
+        "reason": "The source field is not supported."
+      },
+      {
+        "code": "ALIAS_CONFLICT",
+        "fieldPath": "promisedWindowEnd",
+        "reason": "promisedWindowEnd disagrees with promised_end."
+      }
+    ]
+  },
+  "rollback": {
+    "before": {
+      "orders": 0,
+      "events": 0,
+      "invoices": 0,
+      "raw": 0,
+      "open": 0,
+      "batches": 0,
+      "requests": 0
+    },
+    "after": {
+      "orders": 0,
+      "events": 0,
+      "invoices": 0,
+      "raw": 0,
+      "open": 0,
+      "batches": 0,
+      "requests": 0
+    },
+    "sqlstate": "P0001",
+    "mutationState": {
+      "mutation_count": 0,
+      "snapshot_revision": "0"
+    }
+  },
+  "scope": {
+    "foreignQuarantine": 404,
+    "foreignRaw": 404,
+    "foreignBatches": 0,
+    "missingSession": 401,
+    "rawUpdateSqlstate": "42501",
+    "ownRawDigestMatches": true
+  }
+}

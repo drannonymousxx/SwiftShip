@@ -1,0 +1,2432 @@
+{
+  "session": "8b15e4a9-8455-4636-8523-c908c2d37751",
+  "overview": {
+    "asOf": "2026-12-30T00:00:00.000000Z",
+    "windowStart": "2026-11-30T00:00:00.000000Z",
+    "policyVersion": "swiftship-demo-v1",
+    "currency": "USD",
+    "filters": {},
+    "totalAtRiskCents": "2610157",
+    "overchargeCents": "919004",
+    "quarantineOpen": 11,
+    "overchargeCount": 62,
+    "sla": {
+      "breached": 30,
+      "eligible": 126,
+      "ratePercent": "23.81"
+    },
+    "byType": [
+      {
+        "key": "SLA_BREACH",
+        "cents": "1528653"
+      },
+      {
+        "key": "BILLING_OVERCHARGE",
+        "cents": "919004"
+      },
+      {
+        "key": "STALLED_SHIPMENT",
+        "cents": "22500"
+      },
+      {
+        "key": "ORPHAN_CONFLICT",
+        "cents": "140000"
+      }
+    ],
+    "byCarrier": [
+      {
+        "key": "ALDER_LINE",
+        "cents": "594374"
+      },
+      {
+        "key": "BRIDGEWAY_FREIGHT",
+        "cents": "1207175"
+      },
+      {
+        "key": "ORCHARD_TRANSIT",
+        "cents": "284972"
+      },
+      {
+        "key": "RIVERMARK_PARCEL",
+        "cents": "523636"
+      }
+    ],
+    "byClass": [
+      {
+        "key": "CONTRACTUAL_PENALTY",
+        "cents": "1528653"
+      },
+      {
+        "key": "DISPUTABLE_CHARGE",
+        "cents": "1053004"
+      },
+      {
+        "key": "MODELED_OPERATING_COST",
+        "cents": "28500"
+      }
+    ],
+    "byTier": [
+      {
+        "key": "ENTERPRISE",
+        "cents": "1256538"
+      },
+      {
+        "key": "STANDARD",
+        "cents": "1218119"
+      },
+      {
+        "key": "UNKNOWN",
+        "cents": "135500"
+      }
+    ],
+    "byFixGroup": [
+      {
+        "key": "CONTRACT_BILLING",
+        "cents": "598261"
+      },
+      {
+        "key": "UNSUPPORTED_SHIPMENT_BILLING",
+        "cents": "320743"
+      },
+      {
+        "key": "ENTERPRISE_SLA",
+        "cents": "1025119"
+      },
+      {
+        "key": "STANDARD_SLA",
+        "cents": "503534"
+      },
+      {
+        "key": "TRACKING_INCIDENT",
+        "cents": "22500"
+      },
+      {
+        "key": "ORPHAN_BILLING",
+        "cents": "134000"
+      },
+      {
+        "key": "DATA_REPAIR",
+        "cents": "6000"
+      }
+    ],
+    "slaByTier": [
+      {
+        "tier": "ENTERPRISE",
+        "eligible": 43,
+        "breached": 11,
+        "ratePercent": "25.58"
+      },
+      {
+        "tier": "STANDARD",
+        "eligible": 83,
+        "breached": 19,
+        "ratePercent": "22.89"
+      }
+    ],
+    "topFixes": [
+      {
+        "key": "ENTERPRISE_SLA",
+        "cents": "1025119",
+        "contributorCount": 11,
+        "exceptionIds": [
+          "3e2c6533-cd1b-4bc6-a9c3-2c58905f6086",
+          "5125865c-da71-4233-87df-7323a8b48bc8",
+          "64bde4b0-fb52-497b-a379-d943743d22cd",
+          "6a5045f9-e890-41d0-9f39-5cbb36ea6d79",
+          "8ceb4561-5795-409f-a85d-627c0acf1a80",
+          "8d437343-1c0f-4981-8e64-b9c4633bc402",
+          "a1429713-3a2b-4f78-8394-e9d0dcf74321",
+          "c2cf16cc-e97e-4783-bd54-8b276b6f3fb3",
+          "c7ccd00f-99e1-4e62-be2c-7253c69b019f",
+          "d47f28d3-97af-426a-a308-55482ea3b349",
+          "ffff82e9-4a35-45b3-92ff-2dd2408a72e0"
+        ]
+      },
+      {
+        "key": "CONTRACT_BILLING",
+        "cents": "598261",
+        "contributorCount": 58,
+        "exceptionIds": [
+          "058e8cc3-f28d-462e-ac27-497d0eafbd29",
+          "279dd4c0-353b-46e5-a8fe-69b36e9d8a20",
+          "306b7c7b-4ad4-4c7c-8039-dfbb16ed37b3",
+          "3300aef7-313d-416c-b9a1-62ac88dd869b",
+          "3335519b-8100-4b61-ad2d-c747f63ebeeb",
+          "417d9b88-0cdb-48b1-805b-7ed299f39d61",
+          "435886f6-3df4-4673-be3e-0e6d79933b79",
+          "4370c1d6-cd8f-4d1b-a15f-bfc4e660f11c",
+          "43bbf66c-6fad-41e4-864a-4667c75a4bdd",
+          "4fa4a5d8-e497-4175-b88f-19e0f78ddc94",
+          "526cc10c-f1ba-435c-a233-de8dd44c1510",
+          "54a53013-1cf9-4b1c-aab4-a4b9fd4f595d",
+          "569437e3-685c-4b81-a249-eaff4260eca0",
+          "59856c19-ca7d-40db-99e4-cd59d090d6b8",
+          "5e537cf7-0590-4a0b-9bda-98410779e284",
+          "63254db7-1298-4300-b380-4717b9291ff7",
+          "63b7dac0-dea4-4e0d-9d90-e07893264f54",
+          "6722d3a5-7f08-4358-8dce-59fbcc648209",
+          "6b435259-fc73-44ed-9dc2-c6053089ed83",
+          "6c3e936a-9041-4a34-913c-fd2e90c2d301",
+          "6d455d4f-e6bb-479d-99ce-9dc768d643de",
+          "6fa5a5f7-50b7-4b78-ac20-85673fab86cb",
+          "7bb1feba-27ae-404e-8ebb-cabb913cfc82",
+          "8076c5dd-38bd-4443-9676-7dfb3461d263",
+          "838a6a3e-3892-4896-8834-d93fc39f7887",
+          "86147ad5-8b06-4fef-a79c-90e26ce68a25",
+          "8dfffb33-b496-40c4-a870-873358b8aa8f",
+          "8fc9033b-b7d5-4f59-a416-95482764ed3a",
+          "9ec10c86-8ab2-4583-a27f-0d3456116007",
+          "a1040ba2-9fe6-4d61-9c1e-03c9efcaa0dd",
+          "a46eb0f1-cc38-431d-9dd4-a74fb1904e81",
+          "a54c4e92-6af2-4642-b5b4-134beb207abf",
+          "a93ed289-a397-4040-baa5-fd3e23a8234d",
+          "afc8bb92-0d25-468e-93af-8f1aa1042241",
+          "b31a7789-0175-4332-b88c-65da6710a919",
+          "b378b6ac-f20f-4447-b013-7a32b2189ff4",
+          "b50ffe81-27d1-4ca5-85e9-394190e338a4",
+          "be5dd162-bf62-4ba1-a651-85c6601c1a37",
+          "c03aaac5-4464-4ee8-a692-378c13772e77",
+          "c1e7bd29-f002-4688-850d-99b1be937bd4",
+          "c1eb8168-6d10-4910-8ae1-fadb9a69fbbe",
+          "c4ac6549-26ca-4960-8241-2beac2f982be",
+          "c65dd25d-6083-4bfa-9bd0-8637a4902952",
+          "d38fdebe-d51c-42ec-916f-ba528c8ab506",
+          "d8916ad2-ce2f-48c4-9fbe-26d611f76a6c",
+          "d8eaf4a9-4f74-46fb-b900-410fd0893f81",
+          "d94dc0f8-fc34-4751-84cc-2084b0c29b31",
+          "dad8cfc2-0b57-4355-9ff9-9aec748acf7d",
+          "deb01a3a-e069-405a-90b8-790aa661c68d",
+          "e900265f-7312-4e4d-bacd-1f94adbe8b8e",
+          "ee408050-47d2-4185-b511-3fd412acfe4e",
+          "eec5c806-0742-4ad7-ac13-e87d21a981c7",
+          "f56c924f-1d3c-44d6-82c7-059e150e2e9e",
+          "f5f171de-0ff1-4fe5-9244-a95553ba118b",
+          "fb942a36-5a9c-4ede-b242-fecd5e1963e5",
+          "fbec3ad1-ad30-440b-a1e1-b3e947426cfb",
+          "fcf12a12-4be2-4354-9e8d-76722c803fae",
+          "ff7ab0f3-633c-44e2-8712-02ee53e52f1e"
+        ]
+      },
+      {
+        "key": "STANDARD_SLA",
+        "cents": "503534",
+        "contributorCount": 19,
+        "exceptionIds": [
+          "0c76435d-35d3-4d5a-88bf-5a99258dbed0",
+          "3946deef-2073-4472-97bb-a8b4d83091dc",
+          "3cbbe36b-2294-4d5f-8f8a-44296463f752",
+          "40f2e02a-6279-4b1d-a49a-e882a3631848",
+          "60aa5af4-7c98-46ba-8ad7-ff8cdb0dfb26",
+          "7cb271f8-8e50-4f43-920a-b66ed6eda894",
+          "835d8cc0-f1bb-4af9-92e7-57f8041dfaca",
+          "8490ccd4-b825-4fce-97c8-b86bd79638d4",
+          "91c4ba72-4275-4bc6-82ab-46c88b00443c",
+          "962e9929-bca6-4f05-9e3f-96167cc15f57",
+          "9a253e41-dd6a-47ea-873f-e0fcd5a0ab37",
+          "a08dbff6-d099-4255-b5ad-c1dc569822e2",
+          "a44366d6-8ef0-404e-be72-4964817e1281",
+          "b73636ed-d8f9-4e36-aa19-81046dfe8f73",
+          "bf76d809-8362-4395-9955-3ef082b2c083",
+          "c5ec4027-9805-478b-907f-7dc815c374c8",
+          "ddc63993-62b7-420f-91af-a1e73b161776",
+          "f62e8950-878c-45de-ab46-4f0e8c091a61",
+          "f8700078-3691-4f81-817a-d39320a744a7"
+        ]
+      }
+    ],
+    "topExceptions": [
+      {
+        "id": "ffff82e9-4a35-45b3-92ff-2dd2408a72e0",
+        "type": "SLA_BREACH",
+        "subtype": "DEADLINE",
+        "orderRef": "SS-0006",
+        "orderId": "ac7a162f-19b2-4032-9a7c-bbd87597a20e",
+        "carrier": "BRIDGEWAY_FREIGHT",
+        "tier": "ENTERPRISE",
+        "impactCents": "435502",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "CONTRACTUAL_PENALTY"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "8af07a52-0e6b-4d13-b051-f5404e83b119",
+            "source": "erp",
+            "sourceRef": "SS-0006"
+          },
+          {
+            "rawId": "74473213-091d-4fd6-960d-bbc62bdea468",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-01"
+          },
+          {
+            "rawId": "49eab18e-67ca-49f1-a216-9157e6c8a68a",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-02"
+          },
+          {
+            "rawId": "1754a6ff-2ab9-4cbd-a9e3-b998bd11e005",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-03"
+          },
+          {
+            "rawId": "308c6854-a55f-4e48-920c-d17856673aee",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-04"
+          },
+          {
+            "rawId": "07597ddb-33f6-43ea-a2c7-5cd3bfbeb9ef",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-05"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      },
+      {
+        "id": "c7ccd00f-99e1-4e62-be2c-7253c69b019f",
+        "type": "SLA_BREACH",
+        "subtype": "DEADLINE",
+        "orderRef": "SS-0002",
+        "orderId": "25a74926-6bba-462d-9f9d-5682a7df7bde",
+        "carrier": "BRIDGEWAY_FREIGHT",
+        "tier": "ENTERPRISE",
+        "impactCents": "392501",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "CONTRACTUAL_PENALTY"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "dd0e840c-9c6a-461d-affe-14a2cb72080b",
+            "source": "erp",
+            "sourceRef": "SS-0002"
+          },
+          {
+            "rawId": "07050a16-b551-4ae3-8929-0afdc93c5cb8",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-01"
+          },
+          {
+            "rawId": "36edfb6a-56c6-497f-b104-4078278af384",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-02"
+          },
+          {
+            "rawId": "71773b74-947c-4dac-ae35-b09ea365d30c",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-03"
+          },
+          {
+            "rawId": "6f73a757-b8af-4368-9849-48f8df90fe75",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-04"
+          },
+          {
+            "rawId": "0e7c8ce3-9ef6-4eab-b385-2f6b8d9c43af",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-05"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      },
+      {
+        "id": "f8700078-3691-4f81-817a-d39320a744a7",
+        "type": "SLA_BREACH",
+        "subtype": "DEADLINE",
+        "orderRef": "SS-0013",
+        "orderId": "d4961378-de0a-46d7-9acd-e74bf3d6f8e9",
+        "carrier": "ALDER_LINE",
+        "tier": "STANDARD",
+        "impactCents": "139802",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "CONTRACTUAL_PENALTY"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "ae4b9354-df07-4ed2-92a8-9b3290f97a88",
+            "source": "erp",
+            "sourceRef": "SS-0013"
+          },
+          {
+            "rawId": "97eb8cf7-7f88-482a-90ca-096277d8d299",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-01"
+          },
+          {
+            "rawId": "549ab59a-0b41-4a59-aa20-6fbb5fd81f60",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-02"
+          },
+          {
+            "rawId": "2d20b4fa-83dd-4bc6-b62b-37fa42cb8925",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-03"
+          },
+          {
+            "rawId": "a15c1b1c-174a-4e57-a9a9-bcc9ee2f4422",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-04"
+          },
+          {
+            "rawId": "bb9a4c47-f38a-4146-bcb5-10b906d8f2eb",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-05"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "order_ref": "SS-0002",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "392501",
+      "impact_key": "SLA:SS-0002",
+      "id": "c7ccd00f-99e1-4e62-be2c-7253c69b019f",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0003",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "108410",
+      "impact_key": "SLA:SS-0003",
+      "id": "3cbbe36b-2294-4d5f-8f8a-44296463f752",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0004",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "5951",
+      "impact_key": "SLA:SS-0004",
+      "id": "bf76d809-8362-4395-9955-3ef082b2c083",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0005",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "38672",
+      "impact_key": "SLA:SS-0005",
+      "id": "6a5045f9-e890-41d0-9f39-5cbb36ea6d79",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0006",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "435502",
+      "impact_key": "SLA:SS-0006",
+      "id": "ffff82e9-4a35-45b3-92ff-2dd2408a72e0",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0007",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "12551",
+      "impact_key": "SLA:SS-0007",
+      "id": "60aa5af4-7c98-46ba-8ad7-ff8cdb0dfb26",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0013",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "139802",
+      "impact_key": "SLA:SS-0013",
+      "id": "f8700078-3691-4f81-817a-d39320a744a7",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0021",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "10165",
+      "impact_key": "SLA:SS-0021",
+      "id": "a44366d6-8ef0-404e-be72-4964817e1281",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0026",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "22309",
+      "impact_key": "SLA:SS-0026",
+      "id": "a1429713-3a2b-4f78-8394-e9d0dcf74321",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0028",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "9720",
+      "impact_key": "SLA:SS-0028",
+      "id": "a08dbff6-d099-4255-b5ad-c1dc569822e2",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0035",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "6696",
+      "impact_key": "SLA:SS-0035",
+      "id": "c2cf16cc-e97e-4783-bd54-8b276b6f3fb3",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0039",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "17035",
+      "impact_key": "SLA:SS-0039",
+      "id": "8490ccd4-b825-4fce-97c8-b86bd79638d4",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0042",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "15311",
+      "impact_key": "SLA:SS-0042",
+      "id": "3946deef-2073-4472-97bb-a8b4d83091dc",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0049",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "22536",
+      "impact_key": "SLA:SS-0049",
+      "id": "91c4ba72-4275-4bc6-82ab-46c88b00443c",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0052",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "25551",
+      "impact_key": "SLA:SS-0052",
+      "id": "962e9929-bca6-4f05-9e3f-96167cc15f57",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0056",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "18141",
+      "impact_key": "SLA:SS-0056",
+      "id": "8d437343-1c0f-4981-8e64-b9c4633bc402",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0063",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "22088",
+      "impact_key": "SLA:SS-0063",
+      "id": "40f2e02a-6279-4b1d-a49a-e882a3631848",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0065",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "45763",
+      "impact_key": "SLA:SS-0065",
+      "id": "3e2c6533-cd1b-4bc6-a9c3-2c58905f6086",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0070",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "23938",
+      "impact_key": "SLA:SS-0070",
+      "id": "0c76435d-35d3-4d5a-88bf-5a99258dbed0",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0077",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "17883",
+      "impact_key": "SLA:SS-0077",
+      "id": "64bde4b0-fb52-497b-a379-d943743d22cd",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0078",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "11260",
+      "impact_key": "SLA:SS-0078",
+      "id": "ddc63993-62b7-420f-91af-a1e73b161776",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0084",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "19198",
+      "impact_key": "SLA:SS-0084",
+      "id": "b73636ed-d8f9-4e36-aa19-81046dfe8f73",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0091",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "7567",
+      "impact_key": "SLA:SS-0091",
+      "id": "7cb271f8-8e50-4f43-920a-b66ed6eda894",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0098",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "7959",
+      "impact_key": "SLA:SS-0098",
+      "id": "5125865c-da71-4233-87df-7323a8b48bc8",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0104",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "22536",
+      "impact_key": "SLA:SS-0104",
+      "id": "d47f28d3-97af-426a-a308-55482ea3b349",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0105",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "5338",
+      "impact_key": "SLA:SS-0105",
+      "id": "f62e8950-878c-45de-ab46-4f0e8c091a61",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0112",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "20227",
+      "impact_key": "SLA:SS-0112",
+      "id": "835d8cc0-f1bb-4af9-92e7-57f8041dfaca",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0117",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "19523",
+      "impact_key": "SLA:SS-0117",
+      "id": "9a253e41-dd6a-47ea-873f-e0fcd5a0ab37",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0119",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "17157",
+      "impact_key": "SLA:SS-0119",
+      "id": "8ceb4561-5795-409f-a85d-627c0acf1a80",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "ENTERPRISE_SLA"
+    },
+    {
+      "order_ref": "SS-0126",
+      "type": "SLA_BREACH",
+      "subtype": "DEADLINE",
+      "discriminator": "",
+      "cents": "7363",
+      "impact_key": "SLA:SS-0126",
+      "id": "c5ec4027-9805-478b-907f-7dc815c374c8",
+      "class": "CONTRACTUAL_PENALTY",
+      "fix_group": "STANDARD_SLA"
+    },
+    {
+      "order_ref": "SS-0001",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0001",
+      "cents": "1000",
+      "impact_key": "BILL:INV-0001",
+      "id": "d38fdebe-d51c-42ec-916f-ba528c8ab506",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0003",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0003",
+      "cents": "994",
+      "impact_key": "BILL:INV-0003",
+      "id": "058e8cc3-f28d-462e-ac27-497d0eafbd29",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0006",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0006",
+      "cents": "84379",
+      "impact_key": "BILL:INV-0006",
+      "id": "c03aaac5-4464-4ee8-a692-378c13772e77",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0008",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "CANCELLED_SHIPMENT",
+      "discriminator": "INV-0008",
+      "cents": "65000",
+      "impact_key": "BILL:INV-0008",
+      "id": "d19ff508-b8e5-41f7-8022-15b1e3f06b3a",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "UNSUPPORTED_SHIPMENT_BILLING"
+    },
+    {
+      "order_ref": "SS-0009",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "DUPLICATE_SHIPMENT",
+      "discriminator": "INV-0009",
+      "cents": "103794",
+      "impact_key": "BILL:INV-0009",
+      "id": "dccfdc46-fe9d-4678-b266-4d1189b2a2f9",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "UNSUPPORTED_SHIPMENT_BILLING"
+    },
+    {
+      "order_ref": "SS-0011",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0011",
+      "cents": "1001",
+      "impact_key": "BILL:INV-0011",
+      "id": "63254db7-1298-4300-b380-4717b9291ff7",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0012",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "CANCELLED_SHIPMENT",
+      "discriminator": "INV-0012",
+      "cents": "88949",
+      "impact_key": "BILL:INV-0012",
+      "id": "d476dee0-36fa-408d-8d66-7622888ae7e2",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "UNSUPPORTED_SHIPMENT_BILLING"
+    },
+    {
+      "order_ref": "SS-0014",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0014",
+      "cents": "18000",
+      "impact_key": "BILL:INV-0014",
+      "id": "6c3e936a-9041-4a34-913c-fd2e90c2d301",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0015",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "DUPLICATE_CHARGE",
+      "discriminator": "INV-0015-SECOND",
+      "cents": "63000",
+      "impact_key": "BILL:INV-0015-SECOND",
+      "id": "0533f535-9427-499d-bc74-7bf459395139",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "UNSUPPORTED_SHIPMENT_BILLING"
+    },
+    {
+      "order_ref": "SS-0015",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0015",
+      "cents": "791",
+      "impact_key": "BILL:INV-0015",
+      "id": "4370c1d6-cd8f-4d1b-a15f-bfc4e660f11c",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0016",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0016",
+      "cents": "57248",
+      "impact_key": "BILL:INV-0016",
+      "id": "838a6a3e-3892-4896-8834-d93fc39f7887",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0017",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0017",
+      "cents": "37764",
+      "impact_key": "BILL:INV-0017",
+      "id": "fbec3ad1-ad30-440b-a1e1-b3e947426cfb",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0018",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0018",
+      "cents": "11622",
+      "impact_key": "BILL:INV-0018",
+      "id": "a54c4e92-6af2-4642-b5b4-134beb207abf",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0019",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0019",
+      "cents": "11484",
+      "impact_key": "BILL:INV-0019",
+      "id": "c65dd25d-6083-4bfa-9bd0-8637a4902952",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0023",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0023",
+      "cents": "1265",
+      "impact_key": "BILL:INV-0023",
+      "id": "d94dc0f8-fc34-4751-84cc-2084b0c29b31",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0024",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0024",
+      "cents": "32631",
+      "impact_key": "BILL:INV-0024",
+      "id": "a46eb0f1-cc38-431d-9dd4-a74fb1904e81",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0030",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0030",
+      "cents": "8695",
+      "impact_key": "BILL:INV-0030",
+      "id": "eec5c806-0742-4ad7-ac13-e87d21a981c7",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0036",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0036",
+      "cents": "13745",
+      "impact_key": "BILL:INV-0036",
+      "id": "417d9b88-0cdb-48b1-805b-7ed299f39d61",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0040",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0040",
+      "cents": "1344",
+      "impact_key": "BILL:INV-0040",
+      "id": "f56c924f-1d3c-44d6-82c7-059e150e2e9e",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0042",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0042",
+      "cents": "18642",
+      "impact_key": "BILL:INV-0042",
+      "id": "8dfffb33-b496-40c4-a870-873358b8aa8f",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0043",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0043",
+      "cents": "1141",
+      "impact_key": "BILL:INV-0043",
+      "id": "6b435259-fc73-44ed-9dc2-c6053089ed83",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0044",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0044",
+      "cents": "1127",
+      "impact_key": "BILL:INV-0044",
+      "id": "54a53013-1cf9-4b1c-aab4-a4b9fd4f595d",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0045",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0045",
+      "cents": "609",
+      "impact_key": "BILL:INV-0045",
+      "id": "43bbf66c-6fad-41e4-864a-4667c75a4bdd",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0046",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0046",
+      "cents": "1252",
+      "impact_key": "BILL:INV-0046",
+      "id": "a93ed289-a397-4040-baa5-fd3e23a8234d",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0047",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0047",
+      "cents": "1178",
+      "impact_key": "BILL:INV-0047",
+      "id": "b50ffe81-27d1-4ca5-85e9-394190e338a4",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0048",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0048",
+      "cents": "32231",
+      "impact_key": "BILL:INV-0048",
+      "id": "d8eaf4a9-4f74-46fb-b900-410fd0893f81",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0049",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0049",
+      "cents": "690",
+      "impact_key": "BILL:INV-0049",
+      "id": "9ec10c86-8ab2-4583-a27f-0d3456116007",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0050",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0050",
+      "cents": "1304",
+      "impact_key": "BILL:INV-0050",
+      "id": "fb942a36-5a9c-4ede-b242-fecd5e1963e5",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0054",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0054",
+      "cents": "30862",
+      "impact_key": "BILL:INV-0054",
+      "id": "59856c19-ca7d-40db-99e4-cd59d090d6b8",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0056",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0056",
+      "cents": "1487",
+      "impact_key": "BILL:INV-0056",
+      "id": "b31a7789-0175-4332-b88c-65da6710a919",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0060",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0060",
+      "cents": "22044",
+      "impact_key": "BILL:INV-0060",
+      "id": "86147ad5-8b06-4fef-a79c-90e26ce68a25",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0063",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0063",
+      "cents": "765",
+      "impact_key": "BILL:INV-0063",
+      "id": "569437e3-685c-4b81-a249-eaff4260eca0",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0065",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0065",
+      "cents": "1232",
+      "impact_key": "BILL:INV-0065",
+      "id": "7bb1feba-27ae-404e-8ebb-cabb913cfc82",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0066",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0066",
+      "cents": "9834",
+      "impact_key": "BILL:INV-0066",
+      "id": "279dd4c0-353b-46e5-a8fe-69b36e9d8a20",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0067",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0067",
+      "cents": "1342",
+      "impact_key": "BILL:INV-0067",
+      "id": "ff7ab0f3-633c-44e2-8712-02ee53e52f1e",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0068",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0068",
+      "cents": "940",
+      "impact_key": "BILL:INV-0068",
+      "id": "8076c5dd-38bd-4443-9676-7dfb3461d263",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0069",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0069",
+      "cents": "809",
+      "impact_key": "BILL:INV-0069",
+      "id": "e900265f-7312-4e4d-bacd-1f94adbe8b8e",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0072",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0072",
+      "cents": "7152",
+      "impact_key": "BILL:INV-0072",
+      "id": "dad8cfc2-0b57-4355-9ff9-9aec748acf7d",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0075",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0075",
+      "cents": "875",
+      "impact_key": "BILL:INV-0075",
+      "id": "c1e7bd29-f002-4688-850d-99b1be937bd4",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0078",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0078",
+      "cents": "3616",
+      "impact_key": "BILL:INV-0078",
+      "id": "435886f6-3df4-4673-be3e-0e6d79933b79",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0081",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0081",
+      "cents": "1141",
+      "impact_key": "BILL:INV-0081",
+      "id": "526cc10c-f1ba-435c-a233-de8dd44c1510",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0082",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0082",
+      "cents": "984",
+      "impact_key": "BILL:INV-0082",
+      "id": "b378b6ac-f20f-4447-b013-7a32b2189ff4",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0084",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0084",
+      "cents": "15807",
+      "impact_key": "BILL:INV-0084",
+      "id": "be5dd162-bf62-4ba1-a651-85c6601c1a37",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0086",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0086",
+      "cents": "480",
+      "impact_key": "BILL:INV-0086",
+      "id": "afc8bb92-0d25-468e-93af-8f1aa1042241",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0090",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0090",
+      "cents": "24108",
+      "impact_key": "BILL:INV-0090",
+      "id": "63b7dac0-dea4-4e0d-9d90-e07893264f54",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0096",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0096",
+      "cents": "27165",
+      "impact_key": "BILL:INV-0096",
+      "id": "a1040ba2-9fe6-4d61-9c1e-03c9efcaa0dd",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0099",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0099",
+      "cents": "1238",
+      "impact_key": "BILL:INV-0099",
+      "id": "6722d3a5-7f08-4358-8dce-59fbcc648209",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0101",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0101",
+      "cents": "1432",
+      "impact_key": "BILL:INV-0101",
+      "id": "5e537cf7-0590-4a0b-9bda-98410779e284",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0102",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0102",
+      "cents": "15585",
+      "impact_key": "BILL:INV-0102",
+      "id": "c1eb8168-6d10-4910-8ae1-fadb9a69fbbe",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0105",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0105",
+      "cents": "1136",
+      "impact_key": "BILL:INV-0105",
+      "id": "ee408050-47d2-4185-b511-3fd412acfe4e",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0108",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0108",
+      "cents": "15643",
+      "impact_key": "BILL:INV-0108",
+      "id": "d8916ad2-ce2f-48c4-9fbe-26d611f76a6c",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0109",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0109",
+      "cents": "234",
+      "impact_key": "BILL:INV-0109",
+      "id": "3300aef7-313d-416c-b9a1-62ac88dd869b",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0110",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0110",
+      "cents": "919",
+      "impact_key": "BILL:INV-0110",
+      "id": "6fa5a5f7-50b7-4b78-ac20-85673fab86cb",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0112",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0112",
+      "cents": "1389",
+      "impact_key": "BILL:INV-0112",
+      "id": "deb01a3a-e069-405a-90b8-790aa661c68d",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0114",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0114",
+      "cents": "22096",
+      "impact_key": "BILL:INV-0114",
+      "id": "8fc9033b-b7d5-4f59-a416-95482764ed3a",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0115",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0115",
+      "cents": "1263",
+      "impact_key": "BILL:INV-0115",
+      "id": "c4ac6549-26ca-4960-8241-2beac2f982be",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0119",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0119",
+      "cents": "1074",
+      "impact_key": "BILL:INV-0119",
+      "id": "3335519b-8100-4b61-ad2d-c747f63ebeeb",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0120",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0120",
+      "cents": "11910",
+      "impact_key": "BILL:INV-0120",
+      "id": "306b7c7b-4ad4-4c7c-8039-dfbb16ed37b3",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0122",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0122",
+      "cents": "1486",
+      "impact_key": "BILL:INV-0122",
+      "id": "f5f171de-0ff1-4fe5-9244-a95553ba118b",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0123",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0123",
+      "cents": "1057",
+      "impact_key": "BILL:INV-0123",
+      "id": "6d455d4f-e6bb-479d-99ce-9dc768d643de",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0125",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0125",
+      "cents": "1351",
+      "impact_key": "BILL:INV-0125",
+      "id": "4fa4a5d8-e497-4175-b88f-19e0f78ddc94",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0126",
+      "type": "BILLING_OVERCHARGE",
+      "subtype": "RATE_EXCESS",
+      "discriminator": "INV-0126",
+      "cents": "29668",
+      "impact_key": "BILL:INV-0126",
+      "id": "fcf12a12-4be2-4354-9e8d-76722c803fae",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "CONTRACT_BILLING"
+    },
+    {
+      "order_ref": "SS-0006",
+      "type": "STALLED_SHIPMENT",
+      "subtype": "TRACKING_GAP",
+      "discriminator": "",
+      "cents": "2500",
+      "impact_key": "HANDLING:SS-0006",
+      "id": "187e3f28-faf9-4960-a08d-8a7a2ab5d175",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "TRACKING_INCIDENT"
+    },
+    {
+      "order_ref": "SS-0026",
+      "type": "STALLED_SHIPMENT",
+      "subtype": "TRACKING_GAP",
+      "discriminator": "",
+      "cents": "2500",
+      "impact_key": "HANDLING:SS-0026",
+      "id": "76736011-5b4f-4e75-9b24-ca5bdfa3bcb3",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "TRACKING_INCIDENT"
+    },
+    {
+      "order_ref": "SS-0039",
+      "type": "STALLED_SHIPMENT",
+      "subtype": "TRACKING_GAP",
+      "discriminator": "",
+      "cents": "2500",
+      "impact_key": "HANDLING:SS-0039",
+      "id": "64a944b9-b625-4ade-9fdc-9383ce66ce1b",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "TRACKING_INCIDENT"
+    },
+    {
+      "order_ref": "SS-0052",
+      "type": "STALLED_SHIPMENT",
+      "subtype": "TRACKING_GAP",
+      "discriminator": "",
+      "cents": "2500",
+      "impact_key": "HANDLING:SS-0052",
+      "id": "706eeb18-c19a-42dc-9feb-0deda546a4d0",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "TRACKING_INCIDENT"
+    },
+    {
+      "order_ref": "SS-0065",
+      "type": "STALLED_SHIPMENT",
+      "subtype": "TRACKING_GAP",
+      "discriminator": "",
+      "cents": "2500",
+      "impact_key": "HANDLING:SS-0065",
+      "id": "7782d438-10de-45fd-8ccc-7fe882f02ee6",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "TRACKING_INCIDENT"
+    },
+    {
+      "order_ref": "SS-0078",
+      "type": "STALLED_SHIPMENT",
+      "subtype": "TRACKING_GAP",
+      "discriminator": "",
+      "cents": "2500",
+      "impact_key": "HANDLING:SS-0078",
+      "id": "28f457a8-8182-410b-a729-ccc691ac0bcb",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "TRACKING_INCIDENT"
+    },
+    {
+      "order_ref": "SS-0091",
+      "type": "STALLED_SHIPMENT",
+      "subtype": "TRACKING_GAP",
+      "discriminator": "",
+      "cents": "2500",
+      "impact_key": "HANDLING:SS-0091",
+      "id": "af4148aa-5712-4697-ac40-cc99bb251b55",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "TRACKING_INCIDENT"
+    },
+    {
+      "order_ref": "SS-0104",
+      "type": "STALLED_SHIPMENT",
+      "subtype": "TRACKING_GAP",
+      "discriminator": "",
+      "cents": "2500",
+      "impact_key": "HANDLING:SS-0104",
+      "id": "051fbd00-5019-4dd7-8c69-3401ef139a04",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "TRACKING_INCIDENT"
+    },
+    {
+      "order_ref": "SS-0117",
+      "type": "STALLED_SHIPMENT",
+      "subtype": "TRACKING_GAP",
+      "discriminator": "",
+      "cents": "2500",
+      "impact_key": "HANDLING:SS-0117",
+      "id": "2af3c00e-fb01-46fa-b99b-abae1719bf42",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "TRACKING_INCIDENT"
+    },
+    {
+      "order_ref": "SS-0001",
+      "type": "ORPHAN_CONFLICT",
+      "subtype": "SOURCE_CONFLICT",
+      "discriminator": "",
+      "cents": "1500",
+      "impact_key": "CONFLICT:SS-0001",
+      "id": "849d68ac-92d6-48c9-9931-d0b328df95c0",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "DATA_REPAIR"
+    },
+    {
+      "order_ref": "SS-0012",
+      "type": "ORPHAN_CONFLICT",
+      "subtype": "SOURCE_CONFLICT",
+      "discriminator": "",
+      "cents": "1500",
+      "impact_key": "CONFLICT:SS-0012",
+      "id": "fd57dbde-8996-470a-b977-ade2de6c7919",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "DATA_REPAIR"
+    },
+    {
+      "order_ref": "SS-0013",
+      "type": "ORPHAN_CONFLICT",
+      "subtype": "SOURCE_CONFLICT",
+      "discriminator": "",
+      "cents": "1500",
+      "impact_key": "CONFLICT:SS-0013",
+      "id": "ebe2680e-dad2-4276-b510-69122f3b3446",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "DATA_REPAIR"
+    },
+    {
+      "order_ref": "SS-ORPHAN-BILL",
+      "type": "ORPHAN_CONFLICT",
+      "subtype": "ORPHAN_BILLING",
+      "discriminator": "INV-ORPHAN-BILL",
+      "cents": "84000",
+      "impact_key": "BILL:INV-ORPHAN-BILL",
+      "id": "090260cb-47f7-479d-8162-5d4103711105",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "ORPHAN_BILLING"
+    },
+    {
+      "order_ref": "SS-ORPHAN-SHARED",
+      "type": "ORPHAN_CONFLICT",
+      "subtype": "ORPHAN_BILLING",
+      "discriminator": "INV-ORPHAN-SHARED",
+      "cents": "50000",
+      "impact_key": "BILL:INV-ORPHAN-SHARED",
+      "id": "abc55cf6-7243-4a14-8e4f-b982442de2cb",
+      "class": "DISPUTABLE_CHARGE",
+      "fix_group": "ORPHAN_BILLING"
+    },
+    {
+      "order_ref": "SS-ORPHAN-SHARED",
+      "type": "ORPHAN_CONFLICT",
+      "subtype": "SOURCE_CONFLICT",
+      "discriminator": "",
+      "cents": "0",
+      "impact_key": "CONFLICT:SS-ORPHAN-SHARED",
+      "id": "b0b7d026-2281-43b8-8516-db3278c9d292",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "DATA_REPAIR"
+    },
+    {
+      "order_ref": "SS-ORPHAN-TRACK",
+      "type": "ORPHAN_CONFLICT",
+      "subtype": "SOURCE_CONFLICT",
+      "discriminator": "",
+      "cents": "1500",
+      "impact_key": "CONFLICT:SS-ORPHAN-TRACK",
+      "id": "d5e6f82b-f7b7-41cb-b132-3c667ba99e0c",
+      "class": "MODELED_OPERATING_COST",
+      "fix_group": "DATA_REPAIR"
+    }
+  ],
+  "details": [
+    {
+      "exception": {
+        "id": "ffff82e9-4a35-45b3-92ff-2dd2408a72e0",
+        "type": "SLA_BREACH",
+        "subtype": "DEADLINE",
+        "orderRef": "SS-0006",
+        "orderId": "ac7a162f-19b2-4032-9a7c-bbd87597a20e",
+        "carrier": "BRIDGEWAY_FREIGHT",
+        "tier": "ENTERPRISE",
+        "impactCents": "435502",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "CONTRACTUAL_PENALTY"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "8af07a52-0e6b-4d13-b051-f5404e83b119",
+            "source": "erp",
+            "sourceRef": "SS-0006"
+          },
+          {
+            "rawId": "74473213-091d-4fd6-960d-bbc62bdea468",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-01"
+          },
+          {
+            "rawId": "49eab18e-67ca-49f1-a216-9157e6c8a68a",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-02"
+          },
+          {
+            "rawId": "1754a6ff-2ab9-4cbd-a9e3-b998bd11e005",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-03"
+          },
+          {
+            "rawId": "308c6854-a55f-4e48-920c-d17856673aee",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-04"
+          },
+          {
+            "rawId": "07597ddb-33f6-43ea-a2c7-5cd3bfbeb9ef",
+            "source": "tracking",
+            "sourceRef": "TRK-0006-05"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      },
+      "erp": {
+        "rawId": "8af07a52-0e6b-4d13-b051-f5404e83b119",
+        "source": "erp",
+        "sourceRef": "SS-0006",
+        "occurredAt": "2026-12-13T21:00:00.000000Z",
+        "receivedAt": "2026-12-30T11:09:48.955381Z",
+        "status": "OPEN",
+        "rawText": "SS-0006,DEMO-CUST-007,ENTERPRISE,BRIDGEWAY_FREIGHT,2026-12-13T09:00:00Z,2026-12-13T21:00:00Z,87100.34,USD,909.21,USD,OPEN,,,2026-12-12T06:00:00Z\n",
+        "customerRef": "DEMO-CUST-007",
+        "promisedStart": "2026-12-13T09:00:00.000000Z",
+        "promisedEnd": "2026-12-13T21:00:00.000000Z",
+        "carrier": "BRIDGEWAY_FREIGHT",
+        "tier": "ENTERPRISE",
+        "orderValue": {
+          "currency": "USD",
+          "amount": "87100.34"
+        },
+        "contractedRate": {
+          "currency": "USD",
+          "amount": "909.21"
+        }
+      },
+      "tracking": [
+        {
+          "rawId": "74473213-091d-4fd6-960d-bbc62bdea468",
+          "source": "tracking",
+          "sourceRef": "TRK-0006-01",
+          "occurredAt": "2026-12-12T15:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "PickedUp",
+          "rawText": "{\n    \"available_at\": \"2026-12-12T15:12:00Z\",\n    \"carrier\": \"BRIDGEWAY_FREIGHT\",\n    \"event_at\": \"2026-12-12T15:00:00Z\",\n    \"event_ref\": \"TRK-0006-01\",\n    \"order_ref\": \"SS-0006\",\n    \"status\": \"PickedUp\"\n  }",
+          "carrier": "BRIDGEWAY_FREIGHT"
+        },
+        {
+          "rawId": "49eab18e-67ca-49f1-a216-9157e6c8a68a",
+          "source": "tracking",
+          "sourceRef": "TRK-0006-02",
+          "occurredAt": "2026-12-12T21:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "InTransit",
+          "rawText": "{\n    \"available_at\": \"2026-12-12T21:12:00Z\",\n    \"carrier\": \"BRIDGEWAY_FREIGHT\",\n    \"event_at\": \"2026-12-12T21:00:00Z\",\n    \"event_ref\": \"TRK-0006-02\",\n    \"order_ref\": \"SS-0006\",\n    \"status\": \"InTransit\"\n  }",
+          "carrier": "BRIDGEWAY_FREIGHT"
+        },
+        {
+          "rawId": "1754a6ff-2ab9-4cbd-a9e3-b998bd11e005",
+          "source": "tracking",
+          "sourceRef": "TRK-0006-03",
+          "occurredAt": "2026-12-13T03:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "InTransit",
+          "rawText": "{\n    \"available_at\": \"2026-12-13T03:12:00Z\",\n    \"carrier\": \"BRIDGEWAY_FREIGHT\",\n    \"event_at\": \"2026-12-13T03:00:00Z\",\n    \"event_ref\": \"TRK-0006-03\",\n    \"order_ref\": \"SS-0006\",\n    \"status\": \"InTransit\"\n  }",
+          "carrier": "BRIDGEWAY_FREIGHT"
+        },
+        {
+          "rawId": "308c6854-a55f-4e48-920c-d17856673aee",
+          "source": "tracking",
+          "sourceRef": "TRK-0006-04",
+          "occurredAt": "2026-12-13T09:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "Delayed",
+          "rawText": "{\n    \"available_at\": \"2026-12-13T09:12:00Z\",\n    \"carrier\": \"BRIDGEWAY_FREIGHT\",\n    \"event_at\": \"2026-12-13T09:00:00Z\",\n    \"event_ref\": \"TRK-0006-04\",\n    \"order_ref\": \"SS-0006\",\n    \"status\": \"Delayed\"\n  }",
+          "carrier": "BRIDGEWAY_FREIGHT"
+        },
+        {
+          "rawId": "07597ddb-33f6-43ea-a2c7-5cd3bfbeb9ef",
+          "source": "tracking",
+          "sourceRef": "TRK-0006-05",
+          "occurredAt": "2026-12-27T23:59:59.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "InTransit",
+          "rawText": "{\n    \"available_at\": \"2026-12-28T00:11:59Z\",\n    \"carrier\": \"BRIDGEWAY_FREIGHT\",\n    \"event_at\": \"2026-12-27T23:59:59Z\",\n    \"event_ref\": \"TRK-0006-05\",\n    \"order_ref\": \"SS-0006\",\n    \"status\": \"InTransit\"\n  }",
+          "carrier": "BRIDGEWAY_FREIGHT"
+        }
+      ],
+      "billing": [
+        {
+          "rawId": "c8c81dbb-b807-4386-9506-e37584034c83",
+          "source": "billing",
+          "sourceRef": "INV-0006",
+          "occurredAt": "2026-12-14T07:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.791337Z",
+          "status": "CHARGE",
+          "rawText": "INV-0006,SS-0006,BRIDGEWAY_FREIGHT,2026-12-14T07:00:00Z,SHIP-0006,CHARGE,1753.00,USD,,,2026-12-14T07:30:00Z\n",
+          "carrier": "BRIDGEWAY_FREIGHT",
+          "chargeRef": "SHIP-0006",
+          "kind": "CHARGE",
+          "original": {
+            "currency": "USD",
+            "amount": "1753.00"
+          },
+          "usdCents": "175300"
+        }
+      ],
+      "contractedCents": "90921",
+      "invoicedCents": "175300",
+      "impacts": [
+        {
+          "key": "SLA:SS-0006",
+          "impactClass": "CONTRACTUAL_PENALTY",
+          "cents": "435502",
+          "policyVersion": "swiftship-demo-v1",
+          "formulaKey": "SLA_TIER_BPS",
+          "fixGroup": "ENTERPRISE_SLA",
+          "explanation": "Undelivered past promised deadline.",
+          "evidenceRefs": [
+            {
+              "rawId": "07597ddb-33f6-43ea-a2c7-5cd3bfbeb9ef",
+              "source": "tracking",
+              "sourceRef": "TRK-0006-05"
+            },
+            {
+              "rawId": "1754a6ff-2ab9-4cbd-a9e3-b998bd11e005",
+              "source": "tracking",
+              "sourceRef": "TRK-0006-03"
+            },
+            {
+              "rawId": "308c6854-a55f-4e48-920c-d17856673aee",
+              "source": "tracking",
+              "sourceRef": "TRK-0006-04"
+            },
+            {
+              "rawId": "49eab18e-67ca-49f1-a216-9157e6c8a68a",
+              "source": "tracking",
+              "sourceRef": "TRK-0006-02"
+            },
+            {
+              "rawId": "74473213-091d-4fd6-960d-bbc62bdea468",
+              "source": "tracking",
+              "sourceRef": "TRK-0006-01"
+            },
+            {
+              "rawId": "8af07a52-0e6b-4d13-b051-f5404e83b119",
+              "source": "erp",
+              "sourceRef": "SS-0006"
+            }
+          ]
+        }
+      ],
+      "attributedImpactOwnerId": null,
+      "explanation": "Undelivered past promised deadline.",
+      "nextAction": "Review delivery evidence and validate the SLA terms."
+    },
+    {
+      "exception": {
+        "id": "c7ccd00f-99e1-4e62-be2c-7253c69b019f",
+        "type": "SLA_BREACH",
+        "subtype": "DEADLINE",
+        "orderRef": "SS-0002",
+        "orderId": "25a74926-6bba-462d-9f9d-5682a7df7bde",
+        "carrier": "BRIDGEWAY_FREIGHT",
+        "tier": "ENTERPRISE",
+        "impactCents": "392501",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "CONTRACTUAL_PENALTY"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "dd0e840c-9c6a-461d-affe-14a2cb72080b",
+            "source": "erp",
+            "sourceRef": "SS-0002"
+          },
+          {
+            "rawId": "07050a16-b551-4ae3-8929-0afdc93c5cb8",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-01"
+          },
+          {
+            "rawId": "36edfb6a-56c6-497f-b104-4078278af384",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-02"
+          },
+          {
+            "rawId": "71773b74-947c-4dac-ae35-b09ea365d30c",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-03"
+          },
+          {
+            "rawId": "6f73a757-b8af-4368-9849-48f8df90fe75",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-04"
+          },
+          {
+            "rawId": "0e7c8ce3-9ef6-4eab-b385-2f6b8d9c43af",
+            "source": "tracking",
+            "sourceRef": "TRK-0002-05"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      },
+      "erp": {
+        "rawId": "dd0e840c-9c6a-461d-affe-14a2cb72080b",
+        "source": "erp",
+        "sourceRef": "SS-0002",
+        "occurredAt": "2026-12-05T21:00:00.000000Z",
+        "receivedAt": "2026-12-30T11:09:48.955381Z",
+        "status": "FULFILLED",
+        "rawText": "SS-0002,DEMO-CUST-003,ENTERPRISE,BRIDGEWAY_FREIGHT,2026-12-05T09:00:00Z,2026-12-05T21:00:00Z,78500.24,USD,1071.79,USD,FULFILLED,,,2026-12-04T06:00:00Z\n",
+        "customerRef": "DEMO-CUST-003",
+        "promisedStart": "2026-12-05T09:00:00.000000Z",
+        "promisedEnd": "2026-12-05T21:00:00.000000Z",
+        "carrier": "BRIDGEWAY_FREIGHT",
+        "tier": "ENTERPRISE",
+        "orderValue": {
+          "currency": "USD",
+          "amount": "78500.24"
+        },
+        "contractedRate": {
+          "currency": "USD",
+          "amount": "1071.79"
+        }
+      },
+      "tracking": [
+        {
+          "rawId": "07050a16-b551-4ae3-8929-0afdc93c5cb8",
+          "source": "tracking",
+          "sourceRef": "TRK-0002-01",
+          "occurredAt": "2026-12-04T17:00:01.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "PickedUp",
+          "rawText": "{\n    \"available_at\": \"2026-12-04T17:12:01Z\",\n    \"carrier\": \"BRIDGEWAY_FREIGHT\",\n    \"event_at\": \"2026-12-04T17:00:01Z\",\n    \"event_ref\": \"TRK-0002-01\",\n    \"order_ref\": \"SS-0002\",\n    \"status\": \"PickedUp\"\n  }",
+          "carrier": "BRIDGEWAY_FREIGHT"
+        },
+        {
+          "rawId": "36edfb6a-56c6-497f-b104-4078278af384",
+          "source": "tracking",
+          "sourceRef": "TRK-0002-02",
+          "occurredAt": "2026-12-05T00:00:01.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "InTransit",
+          "rawText": "{\n    \"available_at\": \"2026-12-05T00:12:01Z\",\n    \"carrier\": \"BRIDGEWAY_FREIGHT\",\n    \"event_at\": \"2026-12-05T00:00:01Z\",\n    \"event_ref\": \"TRK-0002-02\",\n    \"order_ref\": \"SS-0002\",\n    \"status\": \"InTransit\"\n  }",
+          "carrier": "BRIDGEWAY_FREIGHT"
+        },
+        {
+          "rawId": "71773b74-947c-4dac-ae35-b09ea365d30c",
+          "source": "tracking",
+          "sourceRef": "TRK-0002-03",
+          "occurredAt": "2026-12-05T07:00:01.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "InTransit",
+          "rawText": "{\n    \"available_at\": \"2026-12-05T07:12:01Z\",\n    \"carrier\": \"BRIDGEWAY_FREIGHT\",\n    \"event_at\": \"2026-12-05T07:00:01Z\",\n    \"event_ref\": \"TRK-0002-03\",\n    \"order_ref\": \"SS-0002\",\n    \"status\": \"InTransit\"\n  }",
+          "carrier": "BRIDGEWAY_FREIGHT"
+        },
+        {
+          "rawId": "6f73a757-b8af-4368-9849-48f8df90fe75",
+          "source": "tracking",
+          "sourceRef": "TRK-0002-04",
+          "occurredAt": "2026-12-05T14:00:01.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "OutForDelivery",
+          "rawText": "{\n    \"available_at\": \"2026-12-05T14:12:01Z\",\n    \"carrier\": \"BRIDGEWAY_FREIGHT\",\n    \"event_at\": \"2026-12-05T14:00:01Z\",\n    \"event_ref\": \"TRK-0002-04\",\n    \"order_ref\": \"SS-0002\",\n    \"status\": \"OutForDelivery\"\n  }",
+          "carrier": "BRIDGEWAY_FREIGHT"
+        },
+        {
+          "rawId": "0e7c8ce3-9ef6-4eab-b385-2f6b8d9c43af",
+          "source": "tracking",
+          "sourceRef": "TRK-0002-05",
+          "occurredAt": "2026-12-05T21:00:01.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "Delivered",
+          "rawText": "{\n    \"available_at\": \"2026-12-05T21:12:01Z\",\n    \"carrier\": \"BRIDGEWAY_FREIGHT\",\n    \"event_at\": \"2026-12-05T21:00:01Z\",\n    \"event_ref\": \"TRK-0002-05\",\n    \"order_ref\": \"SS-0002\",\n    \"status\": \"Delivered\"\n  }",
+          "carrier": "BRIDGEWAY_FREIGHT"
+        }
+      ],
+      "billing": [
+        {
+          "rawId": "342935db-7d1e-43cb-af0e-2293f885da2f",
+          "source": "billing",
+          "sourceRef": "INV-0002",
+          "occurredAt": "2026-12-06T07:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.791337Z",
+          "status": "CHARGE",
+          "rawText": "INV-0002,SS-0002,BRIDGEWAY_FREIGHT,2026-12-06T07:00:00Z,SHIP-0002,CHARGE,1074.70,USD,,,2026-12-06T07:30:00Z\n",
+          "carrier": "BRIDGEWAY_FREIGHT",
+          "chargeRef": "SHIP-0002",
+          "kind": "CHARGE",
+          "original": {
+            "currency": "USD",
+            "amount": "1074.70"
+          },
+          "usdCents": "107470"
+        }
+      ],
+      "contractedCents": "107179",
+      "invoicedCents": "107470",
+      "impacts": [
+        {
+          "key": "SLA:SS-0002",
+          "impactClass": "CONTRACTUAL_PENALTY",
+          "cents": "392501",
+          "policyVersion": "swiftship-demo-v1",
+          "formulaKey": "SLA_TIER_BPS",
+          "fixGroup": "ENTERPRISE_SLA",
+          "explanation": "Earliest delivery occurred after promised deadline.",
+          "evidenceRefs": [
+            {
+              "rawId": "07050a16-b551-4ae3-8929-0afdc93c5cb8",
+              "source": "tracking",
+              "sourceRef": "TRK-0002-01"
+            },
+            {
+              "rawId": "0e7c8ce3-9ef6-4eab-b385-2f6b8d9c43af",
+              "source": "tracking",
+              "sourceRef": "TRK-0002-05"
+            },
+            {
+              "rawId": "36edfb6a-56c6-497f-b104-4078278af384",
+              "source": "tracking",
+              "sourceRef": "TRK-0002-02"
+            },
+            {
+              "rawId": "6f73a757-b8af-4368-9849-48f8df90fe75",
+              "source": "tracking",
+              "sourceRef": "TRK-0002-04"
+            },
+            {
+              "rawId": "71773b74-947c-4dac-ae35-b09ea365d30c",
+              "source": "tracking",
+              "sourceRef": "TRK-0002-03"
+            },
+            {
+              "rawId": "dd0e840c-9c6a-461d-affe-14a2cb72080b",
+              "source": "erp",
+              "sourceRef": "SS-0002"
+            }
+          ]
+        }
+      ],
+      "attributedImpactOwnerId": null,
+      "explanation": "Earliest delivery occurred after promised deadline.",
+      "nextAction": "Review delivery evidence and validate the SLA terms."
+    },
+    {
+      "exception": {
+        "id": "f8700078-3691-4f81-817a-d39320a744a7",
+        "type": "SLA_BREACH",
+        "subtype": "DEADLINE",
+        "orderRef": "SS-0013",
+        "orderId": "d4961378-de0a-46d7-9acd-e74bf3d6f8e9",
+        "carrier": "ALDER_LINE",
+        "tier": "STANDARD",
+        "impactCents": "139802",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "CONTRACTUAL_PENALTY"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "ae4b9354-df07-4ed2-92a8-9b3290f97a88",
+            "source": "erp",
+            "sourceRef": "SS-0013"
+          },
+          {
+            "rawId": "97eb8cf7-7f88-482a-90ca-096277d8d299",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-01"
+          },
+          {
+            "rawId": "549ab59a-0b41-4a59-aa20-6fbb5fd81f60",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-02"
+          },
+          {
+            "rawId": "2d20b4fa-83dd-4bc6-b62b-37fa42cb8925",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-03"
+          },
+          {
+            "rawId": "a15c1b1c-174a-4e57-a9a9-bcc9ee2f4422",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-04"
+          },
+          {
+            "rawId": "bb9a4c47-f38a-4146-bcb5-10b906d8f2eb",
+            "source": "tracking",
+            "sourceRef": "TRK-0013-05"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      },
+      "erp": {
+        "rawId": "ae4b9354-df07-4ed2-92a8-9b3290f97a88",
+        "source": "erp",
+        "sourceRef": "SS-0013",
+        "occurredAt": "2026-12-14T21:00:00.000000Z",
+        "receivedAt": "2026-12-30T11:09:48.955381Z",
+        "status": "FULFILLED",
+        "rawText": "SS-0013,DEMO-CUST-014,STANDARD,ALDER_LINE,2026-12-14T09:00:00Z,2026-12-14T21:00:00Z,69901.15,USD,460.94,USD,FULFILLED,,,2026-12-13T06:00:00Z\n",
+        "customerRef": "DEMO-CUST-014",
+        "promisedStart": "2026-12-14T09:00:00.000000Z",
+        "promisedEnd": "2026-12-14T21:00:00.000000Z",
+        "carrier": "ALDER_LINE",
+        "tier": "STANDARD",
+        "orderValue": {
+          "currency": "USD",
+          "amount": "69901.15"
+        },
+        "contractedRate": {
+          "currency": "USD",
+          "amount": "460.94"
+        }
+      },
+      "tracking": [
+        {
+          "rawId": "97eb8cf7-7f88-482a-90ca-096277d8d299",
+          "source": "tracking",
+          "sourceRef": "TRK-0013-01",
+          "occurredAt": "2026-12-14T04:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "PickedUp",
+          "rawText": "{\n    \"available_at\": \"2026-12-14T04:12:00Z\",\n    \"carrier\": \"ALDER_LINE\",\n    \"event_at\": \"2026-12-14T04:00:00Z\",\n    \"event_ref\": \"TRK-0013-01\",\n    \"order_ref\": \"SS-0013\",\n    \"status\": \"PickedUp\"\n  }",
+          "carrier": "ALDER_LINE"
+        },
+        {
+          "rawId": "549ab59a-0b41-4a59-aa20-6fbb5fd81f60",
+          "source": "tracking",
+          "sourceRef": "TRK-0013-02",
+          "occurredAt": "2026-12-14T11:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "InTransit",
+          "rawText": "{\n    \"available_at\": \"2026-12-14T11:12:00Z\",\n    \"carrier\": \"ALDER_LINE\",\n    \"event_at\": \"2026-12-14T11:00:00Z\",\n    \"event_ref\": \"TRK-0013-02\",\n    \"order_ref\": \"SS-0013\",\n    \"status\": \"InTransit\"\n  }",
+          "carrier": "ALDER_LINE"
+        },
+        {
+          "rawId": "2d20b4fa-83dd-4bc6-b62b-37fa42cb8925",
+          "source": "tracking",
+          "sourceRef": "TRK-0013-03",
+          "occurredAt": "2026-12-14T18:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "InTransit",
+          "rawText": "{\n    \"available_at\": \"2026-12-14T18:12:00Z\",\n    \"carrier\": \"ALDER_LINE\",\n    \"event_at\": \"2026-12-14T18:00:00Z\",\n    \"event_ref\": \"TRK-0013-03\",\n    \"order_ref\": \"SS-0013\",\n    \"status\": \"InTransit\"\n  }",
+          "carrier": "ALDER_LINE"
+        },
+        {
+          "rawId": "a15c1b1c-174a-4e57-a9a9-bcc9ee2f4422",
+          "source": "tracking",
+          "sourceRef": "TRK-0013-04",
+          "occurredAt": "2026-12-14T22:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "Delivered",
+          "rawText": "{\n    \"available_at\": \"2026-12-14T22:12:00Z\",\n    \"carrier\": \"ALDER_LINE\",\n    \"event_at\": \"2026-12-14T22:00:00Z\",\n    \"event_ref\": \"TRK-0013-04\",\n    \"order_ref\": \"SS-0013\",\n    \"status\": \"Delivered\"\n  }",
+          "carrier": "ALDER_LINE"
+        },
+        {
+          "rawId": "bb9a4c47-f38a-4146-bcb5-10b906d8f2eb",
+          "source": "tracking",
+          "sourceRef": "TRK-0013-05",
+          "occurredAt": "2026-12-15T08:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.363744Z",
+          "status": "InTransit",
+          "rawText": "{\n    \"available_at\": \"2026-12-15T08:12:00Z\",\n    \"carrier\": \"ALDER_LINE\",\n    \"event_at\": \"2026-12-15T08:00:00Z\",\n    \"event_ref\": \"TRK-0013-05\",\n    \"order_ref\": \"SS-0013\",\n    \"status\": \"InTransit\"\n  }",
+          "carrier": "ALDER_LINE"
+        }
+      ],
+      "billing": [
+        {
+          "rawId": "6dd6eaa9-f5e2-478f-83b1-765b1822673e",
+          "source": "billing",
+          "sourceRef": "INV-0013",
+          "occurredAt": "2026-12-15T07:00:00.000000Z",
+          "receivedAt": "2026-12-30T11:09:49.791337Z",
+          "status": "CHARGE",
+          "rawText": "INV-0013,SS-0013,ALDER_LINE,2026-12-15T07:00:00Z,SHIP-0013,CHARGE,455.03,USD,,,2026-12-15T07:30:00Z\n",
+          "carrier": "ALDER_LINE",
+          "chargeRef": "SHIP-0013",
+          "kind": "CHARGE",
+          "original": {
+            "currency": "USD",
+            "amount": "455.03"
+          },
+          "usdCents": "45503"
+        }
+      ],
+      "contractedCents": "46094",
+      "invoicedCents": "45503",
+      "impacts": [
+        {
+          "key": "SLA:SS-0013",
+          "impactClass": "CONTRACTUAL_PENALTY",
+          "cents": "139802",
+          "policyVersion": "swiftship-demo-v1",
+          "formulaKey": "SLA_TIER_BPS",
+          "fixGroup": "STANDARD_SLA",
+          "explanation": "Earliest delivery occurred after promised deadline.",
+          "evidenceRefs": [
+            {
+              "rawId": "2d20b4fa-83dd-4bc6-b62b-37fa42cb8925",
+              "source": "tracking",
+              "sourceRef": "TRK-0013-03"
+            },
+            {
+              "rawId": "549ab59a-0b41-4a59-aa20-6fbb5fd81f60",
+              "source": "tracking",
+              "sourceRef": "TRK-0013-02"
+            },
+            {
+              "rawId": "97eb8cf7-7f88-482a-90ca-096277d8d299",
+              "source": "tracking",
+              "sourceRef": "TRK-0013-01"
+            },
+            {
+              "rawId": "a15c1b1c-174a-4e57-a9a9-bcc9ee2f4422",
+              "source": "tracking",
+              "sourceRef": "TRK-0013-04"
+            },
+            {
+              "rawId": "ae4b9354-df07-4ed2-92a8-9b3290f97a88",
+              "source": "erp",
+              "sourceRef": "SS-0013"
+            },
+            {
+              "rawId": "bb9a4c47-f38a-4146-bcb5-10b906d8f2eb",
+              "source": "tracking",
+              "sourceRef": "TRK-0013-05"
+            }
+          ]
+        }
+      ],
+      "attributedImpactOwnerId": null,
+      "explanation": "Earliest delivery occurred after promised deadline.",
+      "nextAction": "Review delivery evidence and validate the SLA terms."
+    }
+  ],
+  "filtered": {
+    "asOf": "2026-12-30T00:00:00.000000Z",
+    "windowStart": "2026-11-30T00:00:00.000000Z",
+    "policyVersion": "swiftship-demo-v1",
+    "currency": "USD",
+    "filters": {
+      "type": "BILLING_OVERCHARGE"
+    },
+    "totalAtRiskCents": "919004",
+    "overchargeCents": "919004",
+    "quarantineOpen": 11,
+    "overchargeCount": 62,
+    "sla": {
+      "breached": 30,
+      "eligible": 126,
+      "ratePercent": "23.81"
+    },
+    "byType": [
+      {
+        "key": "BILLING_OVERCHARGE",
+        "cents": "919004"
+      }
+    ],
+    "byCarrier": [
+      {
+        "key": "ALDER_LINE",
+        "cents": "151192"
+      },
+      {
+        "key": "BRIDGEWAY_FREIGHT",
+        "cents": "283532"
+      },
+      {
+        "key": "ORCHARD_TRANSIT",
+        "cents": "88468"
+      },
+      {
+        "key": "RIVERMARK_PARCEL",
+        "cents": "395812"
+      }
+    ],
+    "byClass": [
+      {
+        "key": "DISPUTABLE_CHARGE",
+        "cents": "919004"
+      }
+    ],
+    "byTier": [
+      {
+        "key": "ENTERPRISE",
+        "cents": "221419"
+      },
+      {
+        "key": "STANDARD",
+        "cents": "697585"
+      }
+    ],
+    "byFixGroup": [
+      {
+        "key": "CONTRACT_BILLING",
+        "cents": "598261"
+      },
+      {
+        "key": "UNSUPPORTED_SHIPMENT_BILLING",
+        "cents": "320743"
+      }
+    ],
+    "slaByTier": [
+      {
+        "tier": "ENTERPRISE",
+        "eligible": 43,
+        "breached": 11,
+        "ratePercent": "25.58"
+      },
+      {
+        "tier": "STANDARD",
+        "eligible": 83,
+        "breached": 19,
+        "ratePercent": "22.89"
+      }
+    ],
+    "topFixes": [
+      {
+        "key": "CONTRACT_BILLING",
+        "cents": "598261",
+        "contributorCount": 58,
+        "exceptionIds": [
+          "058e8cc3-f28d-462e-ac27-497d0eafbd29",
+          "279dd4c0-353b-46e5-a8fe-69b36e9d8a20",
+          "306b7c7b-4ad4-4c7c-8039-dfbb16ed37b3",
+          "3300aef7-313d-416c-b9a1-62ac88dd869b",
+          "3335519b-8100-4b61-ad2d-c747f63ebeeb",
+          "417d9b88-0cdb-48b1-805b-7ed299f39d61",
+          "435886f6-3df4-4673-be3e-0e6d79933b79",
+          "4370c1d6-cd8f-4d1b-a15f-bfc4e660f11c",
+          "43bbf66c-6fad-41e4-864a-4667c75a4bdd",
+          "4fa4a5d8-e497-4175-b88f-19e0f78ddc94",
+          "526cc10c-f1ba-435c-a233-de8dd44c1510",
+          "54a53013-1cf9-4b1c-aab4-a4b9fd4f595d",
+          "569437e3-685c-4b81-a249-eaff4260eca0",
+          "59856c19-ca7d-40db-99e4-cd59d090d6b8",
+          "5e537cf7-0590-4a0b-9bda-98410779e284",
+          "63254db7-1298-4300-b380-4717b9291ff7",
+          "63b7dac0-dea4-4e0d-9d90-e07893264f54",
+          "6722d3a5-7f08-4358-8dce-59fbcc648209",
+          "6b435259-fc73-44ed-9dc2-c6053089ed83",
+          "6c3e936a-9041-4a34-913c-fd2e90c2d301",
+          "6d455d4f-e6bb-479d-99ce-9dc768d643de",
+          "6fa5a5f7-50b7-4b78-ac20-85673fab86cb",
+          "7bb1feba-27ae-404e-8ebb-cabb913cfc82",
+          "8076c5dd-38bd-4443-9676-7dfb3461d263",
+          "838a6a3e-3892-4896-8834-d93fc39f7887",
+          "86147ad5-8b06-4fef-a79c-90e26ce68a25",
+          "8dfffb33-b496-40c4-a870-873358b8aa8f",
+          "8fc9033b-b7d5-4f59-a416-95482764ed3a",
+          "9ec10c86-8ab2-4583-a27f-0d3456116007",
+          "a1040ba2-9fe6-4d61-9c1e-03c9efcaa0dd",
+          "a46eb0f1-cc38-431d-9dd4-a74fb1904e81",
+          "a54c4e92-6af2-4642-b5b4-134beb207abf",
+          "a93ed289-a397-4040-baa5-fd3e23a8234d",
+          "afc8bb92-0d25-468e-93af-8f1aa1042241",
+          "b31a7789-0175-4332-b88c-65da6710a919",
+          "b378b6ac-f20f-4447-b013-7a32b2189ff4",
+          "b50ffe81-27d1-4ca5-85e9-394190e338a4",
+          "be5dd162-bf62-4ba1-a651-85c6601c1a37",
+          "c03aaac5-4464-4ee8-a692-378c13772e77",
+          "c1e7bd29-f002-4688-850d-99b1be937bd4",
+          "c1eb8168-6d10-4910-8ae1-fadb9a69fbbe",
+          "c4ac6549-26ca-4960-8241-2beac2f982be",
+          "c65dd25d-6083-4bfa-9bd0-8637a4902952",
+          "d38fdebe-d51c-42ec-916f-ba528c8ab506",
+          "d8916ad2-ce2f-48c4-9fbe-26d611f76a6c",
+          "d8eaf4a9-4f74-46fb-b900-410fd0893f81",
+          "d94dc0f8-fc34-4751-84cc-2084b0c29b31",
+          "dad8cfc2-0b57-4355-9ff9-9aec748acf7d",
+          "deb01a3a-e069-405a-90b8-790aa661c68d",
+          "e900265f-7312-4e4d-bacd-1f94adbe8b8e",
+          "ee408050-47d2-4185-b511-3fd412acfe4e",
+          "eec5c806-0742-4ad7-ac13-e87d21a981c7",
+          "f56c924f-1d3c-44d6-82c7-059e150e2e9e",
+          "f5f171de-0ff1-4fe5-9244-a95553ba118b",
+          "fb942a36-5a9c-4ede-b242-fecd5e1963e5",
+          "fbec3ad1-ad30-440b-a1e1-b3e947426cfb",
+          "fcf12a12-4be2-4354-9e8d-76722c803fae",
+          "ff7ab0f3-633c-44e2-8712-02ee53e52f1e"
+        ]
+      },
+      {
+        "key": "UNSUPPORTED_SHIPMENT_BILLING",
+        "cents": "320743",
+        "contributorCount": 4,
+        "exceptionIds": [
+          "0533f535-9427-499d-bc74-7bf459395139",
+          "d19ff508-b8e5-41f7-8022-15b1e3f06b3a",
+          "d476dee0-36fa-408d-8d66-7622888ae7e2",
+          "dccfdc46-fe9d-4678-b266-4d1189b2a2f9"
+        ]
+      }
+    ],
+    "topExceptions": [
+      {
+        "id": "dccfdc46-fe9d-4678-b266-4d1189b2a2f9",
+        "type": "BILLING_OVERCHARGE",
+        "subtype": "DUPLICATE_SHIPMENT",
+        "orderRef": "SS-0009",
+        "orderId": "27564174-0d31-4763-82db-e9f4fd305f6a",
+        "carrier": "ALDER_LINE",
+        "tier": "STANDARD",
+        "impactCents": "103794",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "DISPUTABLE_CHARGE"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "237f2137-b42c-4a86-9b5b-f80838b910fb",
+            "source": "erp",
+            "sourceRef": "SS-0009"
+          },
+          {
+            "rawId": "b9a9d5f7-deb9-476f-ac58-eb2f98ca0108",
+            "source": "billing",
+            "sourceRef": "INV-0009"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      },
+      {
+        "id": "d476dee0-36fa-408d-8d66-7622888ae7e2",
+        "type": "BILLING_OVERCHARGE",
+        "subtype": "CANCELLED_SHIPMENT",
+        "orderRef": "SS-0012",
+        "orderId": "f41862f7-96b0-4707-8bae-5b9db98319b0",
+        "carrier": "RIVERMARK_PARCEL",
+        "tier": "STANDARD",
+        "impactCents": "88949",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "DISPUTABLE_CHARGE"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "e7a860f0-3ec3-43ce-be14-edda8abde114",
+            "source": "erp",
+            "sourceRef": "SS-0012"
+          },
+          {
+            "rawId": "e1896986-afe3-49da-a1e2-4c4b0fb174f6",
+            "source": "billing",
+            "sourceRef": "INV-0012"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      },
+      {
+        "id": "c03aaac5-4464-4ee8-a692-378c13772e77",
+        "type": "BILLING_OVERCHARGE",
+        "subtype": "RATE_EXCESS",
+        "orderRef": "SS-0006",
+        "orderId": "ac7a162f-19b2-4032-9a7c-bbd87597a20e",
+        "carrier": "BRIDGEWAY_FREIGHT",
+        "tier": "ENTERPRISE",
+        "impactCents": "84379",
+        "status": "OPEN",
+        "active": true,
+        "impactClasses": [
+          "DISPUTABLE_CHARGE"
+        ],
+        "evidenceRefs": [
+          {
+            "rawId": "8af07a52-0e6b-4d13-b051-f5404e83b119",
+            "source": "erp",
+            "sourceRef": "SS-0006"
+          },
+          {
+            "rawId": "c8c81dbb-b807-4386-9506-e37584034c83",
+            "source": "billing",
+            "sourceRef": "INV-0006"
+          }
+        ],
+        "detectedAt": "2026-12-30T00:00:00.000000Z"
+      }
+    ]
+  },
+  "absent": {
+    "asOf": "2026-12-30T00:00:00.000000Z",
+    "windowStart": "2026-11-30T00:00:00.000000Z",
+    "policyVersion": "swiftship-demo-v1",
+    "currency": "USD",
+    "filters": {
+      "carrier": "ZZZ"
+    },
+    "totalAtRiskCents": "0",
+    "overchargeCents": "0",
+    "quarantineOpen": 11,
+    "overchargeCount": 0,
+    "sla": {
+      "breached": 0,
+      "eligible": 0,
+      "ratePercent": null
+    },
+    "byType": [],
+    "byCarrier": [],
+    "byClass": [],
+    "byTier": [],
+    "byFixGroup": [],
+    "slaByTier": [],
+    "topFixes": [],
+    "topExceptions": []
+  },
+  "rounding": [
+    {
+      "eur": "135795",
+      "half": "101",
+      "large": "9999999999999912"
+    }
+  ],
+  "provenance": {
+    "missing": 0
+  },
+  "replayInvariant": true
+}

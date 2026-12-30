@@ -1,0 +1,121 @@
+{
+  "analysis_timestamp": "2026-12-30T00:00:00Z",
+  "count_semantics": "Raw counts and expected readable identities describe fixtures. Phase 02 measures actual accepted counts.",
+  "currency": "USD",
+  "dataset": "synthetic",
+  "erp_tier_distribution": {
+    "ENTERPRISE": 44,
+    "STANDARD": 84
+  },
+  "fault_cases": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "OVERLAP"
+  ],
+  "file_sha256": {
+    "data/fixtures/erp-invalid-alias.json": "b7466ebdcacee7b3db3d7893f8f8df58ea83489b12b16930fa33bbf98f47b5da",
+    "data/fixtures/erp-renamed-column.json": "12efdfaf0e44206636b32b1cf1342a554a346b2f525325aff827de84a4ea1ec4",
+    "data/fixtures/fault-cases.json": "4296f3a242505f494486d312aee0e8ecc384062322df5ceee9947055b41039e3",
+    "data/seeds/canonical/billing-invoices.json": "bbaff414ba0b22d2c0302ffbe63ebedbf1b1c6920a1e0bcfb158e1ed9c6e133f",
+    "data/seeds/canonical/erp-orders.json": "8af029b1ecdeaadc008a23c5924c2de2257c02d68ecb74e42d0065b8c65629e4",
+    "data/seeds/canonical/policy.json": "9668b5969641dc237753379ce0eeb2494d15878df248549b4fed884846d8e0f3",
+    "data/seeds/canonical/tracking-webhooks.json": "21d0fc84621173f941451031e026f45b1ee555fe3c923d0c47eaa7de6f7fb95c",
+    "data/seeds/raw/billing-invoices.csv": "84bf3b774368d99aeef5421b94f10dbe382e6f257862c7586a04084edc5a7b83",
+    "data/seeds/raw/erp-orders.csv": "ebe297642b5c7b16584639dc37d0b297f2790c3be5c34740520a1164815a570a",
+    "data/seeds/raw/tracking-webhooks.json": "8e6eb63466e0de291943f8c12f368812b6882939ddb819030ccdd6c4697a1208"
+  },
+  "generation_seed": 20261230,
+  "generator_version": "1.0.0",
+  "period_start": "2026-11-30T00:00:00Z",
+  "policy_version": "swiftship-demo-v1",
+  "seed_version": "swiftship-seed-v1",
+  "sources": {
+    "billing": {
+      "canonical_path": "data/seeds/canonical/billing-invoices.json",
+      "carrier_distribution": {
+        "ALDER_LINE": 41,
+        "BRIDGEWAY_FREIGHT": 39,
+        "ORCHARD_TRANSIT": 38,
+        "RIVERMARK_PARCEL": 39
+      },
+      "expected_unique_readable": 157,
+      "identity": "invoice_ref",
+      "intentional_conflicting_duplicates": 0,
+      "intentional_exact_duplicates": 1,
+      "intentional_malformed": 4,
+      "malformed_refs": [
+        "INV-BAD-AMOUNT",
+        "INV-BAD-CURRENCY",
+        "INV-BAD-SCALE",
+        "INV-BAD-LOCALE"
+      ],
+      "orphan_order_refs": [
+        "SS-ORPHAN-BILL",
+        "SS-ORPHAN-SHARED"
+      ],
+      "path": "data/seeds/raw/billing-invoices.csv",
+      "raw_records": 162
+    },
+    "erp": {
+      "canonical_path": "data/seeds/canonical/erp-orders.json",
+      "carrier_distribution": {
+        "ALDER_LINE": 32,
+        "BRIDGEWAY_FREIGHT": 32,
+        "ORCHARD_TRANSIT": 32,
+        "RIVERMARK_PARCEL": 32
+      },
+      "expected_unique_readable": 128,
+      "identity": "order_ref",
+      "intentional_conflicting_duplicates": 0,
+      "intentional_exact_duplicates": 1,
+      "intentional_malformed": 3,
+      "malformed_refs": [
+        "SS-BAD-CARRIER",
+        "SS-BAD-DATE",
+        "SS-BAD-AMBIGUOUS"
+      ],
+      "orphan_order_refs": [],
+      "path": "data/seeds/raw/erp-orders.csv",
+      "raw_records": 132
+    },
+    "tracking": {
+      "canonical_path": "data/seeds/canonical/tracking-webhooks.json",
+      "carrier_distribution": {
+        "ALDER_LINE": 162,
+        "BRIDGEWAY_FREIGHT": 160,
+        "ORCHARD_TRANSIT": 160,
+        "RIVERMARK_PARCEL": 160
+      },
+      "expected_unique_readable": 642,
+      "identity": "event_ref",
+      "intentional_conflicting_duplicates": 1,
+      "intentional_exact_duplicates": 1,
+      "intentional_malformed": 3,
+      "malformed_refs": [
+        "TRK-BAD-DATE",
+        "TRK-BAD-STATUS",
+        "TRK-BAD-ORDER"
+      ],
+      "orphan_order_refs": [
+        "SS-ORPHAN-SHARED",
+        "SS-ORPHAN-TRACK"
+      ],
+      "path": "data/seeds/raw/tracking-webhooks.json",
+      "raw_records": 647
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "billing_tolerance_bps": 100,
+  "billing_tolerance_floor_cents": 200,
+  "carrier_contracts": [
+    {
+      "carrier": "ALDER_LINE",
+      "currency": "USD",
+      "expected_rate": "370.00",
+      "tier": "ENTERPRISE"
+    },
+    {
+      "carrier": "ALDER_LINE",
+      "currency": "USD",
+      "expected_rate": "280.00",
+      "tier": "STANDARD"
+    },
+    {
+      "carrier": "BRIDGEWAY_FREIGHT",
+      "currency": "USD",
+      "expected_rate": "413.00",
+      "tier": "ENTERPRISE"
+    },
+    {
+      "carrier": "BRIDGEWAY_FREIGHT",
+      "currency": "USD",
+      "expected_rate": "323.00",
+      "tier": "STANDARD"
+    },
+    {
+      "carrier": "ORCHARD_TRANSIT",
+      "currency": "USD",
+      "expected_rate": "456.00",
+      "tier": "ENTERPRISE"
+    },
+    {
+      "carrier": "ORCHARD_TRANSIT",
+      "currency": "USD",
+      "expected_rate": "366.00",
+      "tier": "STANDARD"
+    },
+    {
+      "carrier": "RIVERMARK_PARCEL",
+      "currency": "USD",
+      "expected_rate": "499.00",
+      "tier": "ENTERPRISE"
+    },
+    {
+      "carrier": "RIVERMARK_PARCEL",
+      "currency": "USD",
+      "expected_rate": "409.00",
+      "tier": "STANDARD"
+    }
+  ],
+  "effective_from": "2026-11-30T00:00:00Z",
+  "effective_to": "2026-12-30T00:00:01Z",
+  "fx_rates": {
+    "EUR": "1.10000000",
+    "GBP": "1.25000000",
+    "USD": "1.00000000"
+  },
+  "orphan_handling_cents": 1500,
+  "policy_origin": "SYNTHETIC_DEMO",
+  "policy_version": "swiftship-demo-v1",
+  "sla_bps": {
+    "ENTERPRISE": 500,
+    "STANDARD": 200
+  },
+  "stalled_after_seconds": 172800,
+  "stalled_handling_cents": 2500
+}

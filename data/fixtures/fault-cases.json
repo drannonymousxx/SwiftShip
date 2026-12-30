@@ -1,0 +1,839 @@
+[
+  {
+    "expected": "Keep one normalized event and retain both raw occurrences.",
+    "id": "F01",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-15T17:00:00Z",
+          "status": "PickedUp"
+        },
+        "ordinal": 1,
+        "source_ref": "TRK-0001-01"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-15T17:00:00Z",
+          "status": "PickedUp"
+        },
+        "ordinal": 643,
+        "source_ref": "TRK-0001-01"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "promised_end": "2026-12-11T21:00:00Z"
+        },
+        "ordinal": 129,
+        "source_ref": "SS-0018"
+      }
+    ]
+  },
+  {
+    "expected": "Retain the changed event in conflict quarantine without overwriting the first.",
+    "id": "F02",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-16T00:00:00Z",
+          "order_ref": "SS-0001",
+          "status": "InTransit"
+        },
+        "ordinal": 2,
+        "source_ref": "TRK-0001-02"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-16T00:00:00Z",
+          "status": "Delayed"
+        },
+        "ordinal": 644,
+        "source_ref": "TRK-0001-02"
+      }
+    ]
+  },
+  {
+    "expected": "Order the timeline by event_at then event_ref, regardless of raw ordinal.",
+    "id": "F03",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-29T22:00:00Z",
+          "order_ref": "SS-0007",
+          "status": "Delivered"
+        },
+        "ordinal": 32,
+        "source_ref": "TRK-0007-05"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-26T22:00:00Z",
+          "order_ref": "SS-0007",
+          "status": "InTransit"
+        },
+        "ordinal": 35,
+        "source_ref": "TRK-0007-02"
+      }
+    ]
+  },
+  {
+    "expected": "Normalize unambiguous day-first dates, ISO offsets and explicit decimal locales.",
+    "id": "F04",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "RIVERMARK_PARCEL",
+          "promised_end": "24/12/2026",
+          "status": "FULFILLED",
+          "tier": "STANDARD"
+        },
+        "ordinal": 16,
+        "source_ref": "SS-0016"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "ALDER_LINE",
+          "promised_end": "2026-12-23T02:30:00+05:30",
+          "status": "FULFILLED",
+          "tier": "ENTERPRISE"
+        },
+        "ordinal": 17,
+        "source_ref": "SS-0017"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "EUR 1.234,50",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0016",
+          "currency": "EUR",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 16,
+        "source_ref": "INV-0016"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "USD 1,234.50",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0017",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 17,
+        "source_ref": "INV-0017"
+      }
+    ]
+  },
+  {
+    "expected": "Keep accepted unmatched records for orphan reconciliation.",
+    "id": "F05",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-28T00:00:00Z",
+          "order_ref": "SS-ORPHAN-SHARED",
+          "status": "InTransit"
+        },
+        "ordinal": 642,
+        "source_ref": "TRK-ORPHAN-SHARED"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-28T00:00:00Z",
+          "order_ref": "SS-ORPHAN-TRACK",
+          "status": "InTransit"
+        },
+        "ordinal": 641,
+        "source_ref": "TRK-ORPHAN-TRACK"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "500.00",
+          "order_ref": "SS-ORPHAN-SHARED"
+        },
+        "ordinal": 156,
+        "source_ref": "INV-ORPHAN-SHARED"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "840.00",
+          "order_ref": "SS-ORPHAN-BILL"
+        },
+        "ordinal": 157,
+        "source_ref": "INV-ORPHAN-BILL"
+      }
+    ]
+  },
+  {
+    "expected": "Quarantine the missing carrier on its exact field path.",
+    "id": "F06",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "",
+          "promised_end": "2026-12-16T21:00:00Z",
+          "status": "FULFILLED",
+          "tier": "STANDARD"
+        },
+        "ordinal": 130,
+        "source_ref": "SS-BAD-CARRIER"
+      }
+    ]
+  },
+  {
+    "expected": "Quarantine invalid date, amount, scale, required key and enum values with exact reasons.",
+    "id": "F07",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "ALDER_LINE",
+          "promised_end": "31/02/2026",
+          "status": "FULFILLED",
+          "tier": "STANDARD"
+        },
+        "ordinal": 131,
+        "source_ref": "SS-BAD-DATE"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "USD 1,2x0.50",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0001",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 159,
+        "source_ref": "INV-BAD-AMOUNT"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "120.0000001",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0001",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 161,
+        "source_ref": "INV-BAD-SCALE"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-37T08:00:00Z",
+          "order_ref": "SS-0001",
+          "status": "PickedUp"
+        },
+        "ordinal": 645,
+        "source_ref": "TRK-BAD-DATE"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-15T17:00:00Z",
+          "order_ref": "SS-0001",
+          "status": "LOST_PROBABLY"
+        },
+        "ordinal": 646,
+        "source_ref": "TRK-BAD-STATUS"
+      },
+      {
+        "absent_fields": [
+          "order_ref"
+        ],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-15T17:00:00Z",
+          "status": "PickedUp"
+        },
+        "ordinal": 647,
+        "source_ref": "TRK-BAD-ORDER"
+      }
+    ]
+  },
+  {
+    "expected": "On-deadline delivery is on time. One second after is late. Check both tiers and overdue undelivered.",
+    "id": "F08",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "ALDER_LINE",
+          "promised_end": "2026-12-16T21:00:00Z",
+          "status": "FULFILLED",
+          "tier": "STANDARD"
+        },
+        "ordinal": 1,
+        "source_ref": "SS-0001"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-16T21:00:00Z",
+          "order_ref": "SS-0001",
+          "status": "Delivered"
+        },
+        "ordinal": 5,
+        "source_ref": "TRK-0001-05"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "BRIDGEWAY_FREIGHT",
+          "promised_end": "2026-12-05T21:00:00Z",
+          "status": "FULFILLED",
+          "tier": "ENTERPRISE"
+        },
+        "ordinal": 2,
+        "source_ref": "SS-0002"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-05T21:00:01Z",
+          "order_ref": "SS-0002",
+          "status": "Delivered"
+        },
+        "ordinal": 10,
+        "source_ref": "TRK-0002-05"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "ORCHARD_TRANSIT",
+          "promised_end": "2026-12-20T21:00:00Z",
+          "status": "FULFILLED",
+          "tier": "STANDARD"
+        },
+        "ordinal": 3,
+        "source_ref": "SS-0003"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-21T08:00:00Z",
+          "order_ref": "SS-0003",
+          "status": "Delivered"
+        },
+        "ordinal": 15,
+        "source_ref": "TRK-0003-05"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "RIVERMARK_PARCEL",
+          "promised_end": "2026-12-09T21:00:00Z",
+          "status": "OPEN",
+          "tier": "STANDARD"
+        },
+        "ordinal": 4,
+        "source_ref": "SS-0004"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-29T16:00:00Z",
+          "order_ref": "SS-0004",
+          "status": "InTransit"
+        },
+        "ordinal": 20,
+        "source_ref": "TRK-0004-05"
+      }
+    ]
+  },
+  {
+    "expected": "USD 1,010.00 equals tolerance and USD 1,010.01 exceeds it. Include cancelled and duplicate billing.",
+    "id": "F09",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "contracted_currency": "USD",
+          "contracted_rate": "1000.00"
+        },
+        "ordinal": 10,
+        "source_ref": "SS-0010"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "1010.00",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0010",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 10,
+        "source_ref": "INV-0010"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "1010.01",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0011",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 11,
+        "source_ref": "INV-0011"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "RIVERMARK_PARCEL",
+          "promised_end": "2026-12-17T21:00:00Z",
+          "status": "CANCELLED",
+          "tier": "ENTERPRISE"
+        },
+        "ordinal": 8,
+        "source_ref": "SS-0008"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "750.00",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0008",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 8,
+        "source_ref": "INV-0008"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "duplicate_of_order_ref": "SS-0007"
+        },
+        "ordinal": 9,
+        "source_ref": "SS-0009"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "1037.94",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0009",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 9,
+        "source_ref": "INV-0009"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "630.00",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0015",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": "INV-0015",
+          "kind": "CHARGE"
+        },
+        "ordinal": 155,
+        "source_ref": "INV-0015-SECOND"
+      }
+    ]
+  },
+  {
+    "expected": "Exactly 48h is not stalled. 48h plus 1 second qualifies. Delivered after a gap is not stalled.",
+    "id": "F10",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-28T00:00:00Z",
+          "order_ref": "SS-0005",
+          "status": "InTransit"
+        },
+        "ordinal": 25,
+        "source_ref": "TRK-0005-05"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-27T23:59:59Z",
+          "order_ref": "SS-0006",
+          "status": "InTransit"
+        },
+        "ordinal": 30,
+        "source_ref": "TRK-0006-05"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-27T08:00:00Z",
+          "order_ref": "SS-0007",
+          "status": "OutForDelivery"
+        },
+        "ordinal": 34,
+        "source_ref": "TRK-0007-04"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-29T22:00:00Z",
+          "order_ref": "SS-0007",
+          "status": "Delivered"
+        },
+        "ordinal": 32,
+        "source_ref": "TRK-0007-05"
+      }
+    ]
+  },
+  {
+    "expected": "Keep cancelled-but-delivered and delivered-then-transit facts without inferring a physical cause.",
+    "id": "F11",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "RIVERMARK_PARCEL",
+          "promised_end": "2026-12-25T21:00:00Z",
+          "status": "CANCELLED",
+          "tier": "STANDARD"
+        },
+        "ordinal": 12,
+        "source_ref": "SS-0012"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-25T19:00:00Z",
+          "order_ref": "SS-0012",
+          "status": "Delivered"
+        },
+        "ordinal": 60,
+        "source_ref": "TRK-0012-05"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-14T22:00:00Z",
+          "order_ref": "SS-0013",
+          "status": "Delivered"
+        },
+        "ordinal": 64,
+        "source_ref": "TRK-0013-04"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-15T08:00:00Z",
+          "order_ref": "SS-0013",
+          "status": "InTransit"
+        },
+        "ordinal": 65,
+        "source_ref": "TRK-0013-05"
+      }
+    ]
+  },
+  {
+    "expected": "Only a posted credit reduces its target. Treat a claim, exact replay and secondary charge separately.",
+    "id": "F12",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "1280.00",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0014",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 14,
+        "source_ref": "INV-0014"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "100.00",
+          "applies_to_invoice_ref": "INV-0014",
+          "charge_ref": "SHIP-0014",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "POSTED_CREDIT"
+        },
+        "ordinal": 130,
+        "source_ref": "CRD-0014"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "90.00",
+          "applies_to_invoice_ref": "INV-0014",
+          "charge_ref": "SHIP-0014",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "REFUND_CLAIM"
+        },
+        "ordinal": 145,
+        "source_ref": "CLM-0014"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "1280.00",
+          "kind": "CHARGE"
+        },
+        "ordinal": 158,
+        "source_ref": "INV-0014"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "323.40",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0015",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 15,
+        "source_ref": "INV-0015"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "630.00",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0015",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": "INV-0015",
+          "kind": "CHARGE"
+        },
+        "ordinal": 155,
+        "source_ref": "INV-0015-SECOND"
+      }
+    ]
+  },
+  {
+    "expected": "Submit each same fixture file twice through Phase 02. Normalized counts remain invariant.",
+    "id": "F13",
+    "records": [
+      {
+        "file": "data/seeds/raw/erp-orders.csv",
+        "operation": "repeat unchanged file"
+      },
+      {
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "operation": "repeat unchanged file"
+      },
+      {
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "operation": "repeat unchanged file"
+      }
+    ]
+  },
+  {
+    "expected": "Map the recognized alias and record the mapping.",
+    "id": "F14",
+    "records": [
+      {
+        "absent_fields": [
+          "promised_end"
+        ],
+        "file": "data/fixtures/erp-renamed-column.json",
+        "input": {
+          "promisedWindowEnd": "2026-12-24T00:00:00Z"
+        },
+        "ordinal": 1,
+        "source_ref": "SIM-ERP-ALIAS-001"
+      }
+    ]
+  },
+  {
+    "expected": "Quarantine a disagreeing alias and a missing canonical field with an unsupported rename.",
+    "id": "F15",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/fixtures/erp-invalid-alias.json",
+        "input": {
+          "promisedWindowEnd": "2026-12-24T00:00:00Z",
+          "promised_end": "2026-12-25T00:00:00Z"
+        },
+        "ordinal": 1,
+        "source_ref": "SIM-ERP-ALIAS-CONFLICT"
+      },
+      {
+        "absent_fields": [
+          "promised_end"
+        ],
+        "file": "data/fixtures/erp-invalid-alias.json",
+        "input": {
+          "deliveryDeadline": "2026-12-24T00:00:00Z"
+        },
+        "ordinal": 2,
+        "source_ref": "SIM-ERP-UNSUPPORTED"
+      }
+    ]
+  },
+  {
+    "expected": "Quarantine unknown currency, ambiguous separators and an ambiguous date.",
+    "id": "F16",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "441.28",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0001",
+          "currency": "ZZZ",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 160,
+        "source_ref": "INV-BAD-CURRENCY"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "1,234",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0001",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 162,
+        "source_ref": "INV-BAD-LOCALE"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "ALDER_LINE",
+          "promised_end": "03/12/2026",
+          "status": "FULFILLED",
+          "tier": "STANDARD"
+        },
+        "ordinal": 132,
+        "source_ref": "SS-BAD-AMBIGUOUS"
+      }
+    ]
+  },
+  {
+    "expected": "Keep one overdue/stall/overcharge case with all three sources. SQL owns attribution.",
+    "id": "OVERLAP",
+    "records": [
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/erp-orders.csv",
+        "input": {
+          "carrier": "BRIDGEWAY_FREIGHT",
+          "promised_end": "2026-12-13T21:00:00Z",
+          "status": "OPEN",
+          "tier": "ENTERPRISE"
+        },
+        "ordinal": 6,
+        "source_ref": "SS-0006"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/tracking-webhooks.json",
+        "input": {
+          "event_at": "2026-12-27T23:59:59Z",
+          "order_ref": "SS-0006",
+          "status": "InTransit"
+        },
+        "ordinal": 30,
+        "source_ref": "TRK-0006-05"
+      },
+      {
+        "absent_fields": [],
+        "file": "data/seeds/raw/billing-invoices.csv",
+        "input": {
+          "amount": "1753.00",
+          "applies_to_invoice_ref": null,
+          "charge_ref": "SHIP-0006",
+          "currency": "USD",
+          "duplicate_of_invoice_ref": null,
+          "kind": "CHARGE"
+        },
+        "ordinal": 6,
+        "source_ref": "INV-0006"
+      }
+    ]
+  }
+]

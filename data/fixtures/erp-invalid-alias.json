@@ -1,0 +1,35 @@
+[
+  {
+    "available_at": "2026-12-22T09:00:00Z",
+    "cancelled_at": null,
+    "carrier": "RIVERMARK_PARCEL",
+    "contracted_currency": "EUR",
+    "contracted_rate": "714.06",
+    "currency": "EUR",
+    "customer_ref": "DEMO-CUST-017",
+    "duplicate_of_order_ref": null,
+    "order_ref": "SIM-ERP-ALIAS-CONFLICT",
+    "order_value": "7018.20",
+    "promisedWindowEnd": "2026-12-24T00:00:00Z",
+    "promised_end": "2026-12-25T00:00:00Z",
+    "promised_start": "2026-12-23T12:00:00Z",
+    "status": "FULFILLED",
+    "tier": "STANDARD"
+  },
+  {
+    "available_at": "2026-12-22T09:00:00Z",
+    "cancelled_at": null,
+    "carrier": "RIVERMARK_PARCEL",
+    "contracted_currency": "EUR",
+    "contracted_rate": "714.06",
+    "currency": "EUR",
+    "customer_ref": "DEMO-CUST-017",
+    "deliveryDeadline": "2026-12-24T00:00:00Z",
+    "duplicate_of_order_ref": null,
+    "order_ref": "SIM-ERP-UNSUPPORTED",
+    "order_value": "7018.20",
+    "promised_start": "2026-12-23T12:00:00Z",
+    "status": "FULFILLED",
+    "tier": "STANDARD"
+  }
+]
