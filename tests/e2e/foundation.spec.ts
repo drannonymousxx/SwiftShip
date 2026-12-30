@@ -10,7 +10,8 @@ for (const width of [1440, 1024, 768, 375]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
     await expect(page.locator(".hero-stage").getByRole("link", { name: "Open Control Tower" })).toHaveCount(1);
     const wordmark = page.locator(".landing-footer-wordmark");
-    await expect(wordmark.locator(".footer-static-wordmark")).toHaveText("SwiftShip");
+    await expect(wordmark).toHaveText("SwiftShip");
+    expect(await page.locator(".nebula-video").getAttribute("src")).toBeNull();
     const question = page.locator(".landing-faq summary").first();
     await question.focus();
     await page.keyboard.press("Enter");
@@ -65,11 +66,14 @@ test("uses the supplied Inter face and reference hero entrance timings", async (
   if (process.env.SWIFTSHIP_CAPTURE_EVIDENCE === "1") await page.screenshot({ path:testInfo.outputPath("nebula-playing.png") });
   await expect(page.getByRole("button", { name: "Pause background video" })).toHaveCount(0);
   expect(await page.locator(".hero-action").evaluate(element => getComputedStyle(element, "::after").animationName)).toBe("orbit-border");
-  const footerTrack = page.locator(".footer-brand-track");
-  expect(await footerTrack.evaluate(element => getComputedStyle(element).animationName)).toBe("footer-brand-scroll");
+  const wordmark = page.locator(".landing-footer-wordmark");
+  expect(await wordmark.evaluate(element => getComputedStyle(element).animationName)).toBe("none");
+  await expect(wordmark.locator("svg")).toHaveCount(0);
+  await page.locator("footer").scrollIntoViewIfNeeded();
+  await expect.poll(() => clip.evaluate((video: HTMLVideoElement) => video.paused)).toBe(true);
   await expect(page.getByRole("button", { name: /profile motion/i })).toHaveCount(0);
   await page.emulateMedia({ reducedMotion:"reduce" });
-  await expect(footerTrack).toBeHidden();
+  await expect(wordmark).toBeVisible();
   await expect.poll(()=>clip.evaluate((video: HTMLVideoElement)=>video.paused)).toBe(true);
   expect(await headlines.first().evaluate(line=>getComputedStyle(line).animationName)).toBe("none");
 });

@@ -24,7 +24,7 @@ export function CustomerProfiles() {
             {column.map(profile => <figure className={styles.profile} key={profile.name}>
               <blockquote>{profile.note}</blockquote>
               <figcaption>
-                <Image src={`/demo-profiles/profile-${profile.photo}.webp`} width={36} height={36} alt="" />
+                <Image unoptimized src={`/demo-profiles/profile-${profile.photo}.webp`} width={36} height={36} alt="" />
                 <div><strong>{profile.name}</strong><span>{profile.role}</span></div>
               </figcaption>
             </figure>)}

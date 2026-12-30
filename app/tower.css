@@ -51,20 +51,6 @@ button:disabled { opacity:.48; }
   white-space:nowrap;
   text-align:center;
 }
-.footer-brand-track { display:none; }
-@media (prefers-reduced-motion:no-preference) {
-  .landing-footer-wordmark { overflow:hidden; }
-  .footer-static-wordmark { display:none; }
-  .footer-brand-track {
-    display:flex;
-    width:max-content;
-    animation:footer-brand-scroll 38s linear infinite;
-  }
-  .footer-brand-track span { display:flex; align-items:center; gap:.2em; padding-inline-end:.28em; }
-  .footer-brand-track svg { width:.72em; height:.72em; }
-  .landing-footer-wordmark:hover .footer-brand-track { animation-play-state:paused; }
-}
-@keyframes footer-brand-scroll { to { transform:translateX(-50%); } }
 @media (hover:hover) and (pointer:fine) {
   body { cursor:url('/antbox-cursor.png') 7 5, auto; }
   :is(a, button:not(:disabled), summary, select, [role="button"]) {

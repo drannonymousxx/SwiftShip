@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Boxes, Database, ScanSearch, Send, Waypoints } from "lucide-react";
+import { ArrowUpRight, Boxes, Database, ScanSearch, Send } from "lucide-react";
 
 import { CustomerRoles, ProductFaq, MobileWorkspace } from "@/components/landing-sections";
 
@@ -20,7 +20,10 @@ export default function Home() {
       <div><h2 id="preview-title">From exposure to evidence</h2><p>Open the demo to see the calculated exposure, prioritized exceptions and underlying records.</p></div>
       <figure className="dashboard-preview">
         <Link href="/overview" aria-label="Open the live overview">
-          <Image unoptimized src="/control-tower-preview.webp" alt="SwiftShip overview showing financial KPIs, carrier exposure and SLA performance" width={2880} height={2320} sizes="(max-width: 1168px) calc(100vw - 48px), 1120px" />
+          <picture>
+            <source media="(max-width: 640px)" srcSet="/control-tower-preview-mobile.webp" />
+            <Image unoptimized src="/control-tower-preview.webp" alt="SwiftShip overview showing financial KPIs, carrier exposure and SLA performance" width={2880} height={2320} />
+          </picture>
         </Link>
         <figcaption>Demonstration preview from the synthetic baseline.</figcaption>
       </figure>
@@ -37,12 +40,7 @@ export default function Home() {
         <div><strong>SwiftShip Control Tower</strong><p>Synthetic logistics demonstration</p></div>
         <Link className="control solid orbit-control" href="/overview">Open Control Tower <ArrowUpRight aria-hidden /></Link>
       </div>
-      <div className="swiftship-wordmark landing-footer-wordmark" aria-hidden="true">
-        <span className="footer-static-wordmark">SwiftShip</span>
-        <div className="footer-brand-track">
-          {[0, 1, 2, 3].map(index => <span key={index}><Waypoints />SwiftShip</span>)}
-        </div>
-      </div>
+      <div className="swiftship-wordmark landing-footer-wordmark" aria-hidden="true">SwiftShip</div>
     </footer>
   </main>;
 }

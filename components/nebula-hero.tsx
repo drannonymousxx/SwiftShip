@@ -31,24 +31,34 @@ export function NebulaHero() {
 
   useEffect(() => {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const backdrop = video.current;
+    const element = video.current;
+    if (!element) return;
+    const backdrop = element;
+    let visible = false;
     function updatePlayback() {
-      if (motion.matches || document.hidden) backdrop?.pause();
-      else void backdrop?.play().catch(() => {});
+      if (motion.matches || document.hidden || !visible) {
+        backdrop.pause();
+        return;
+      }
+      if (!backdrop.hasAttribute("src")) backdrop.src = "/swiftship-nebula.mp4";
+      void backdrop.play().catch(() => {});
     }
-    updatePlayback();
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry?.isIntersecting ?? false;
+      updatePlayback();
+    });
+    observer.observe(backdrop);
     motion.addEventListener("change", updatePlayback);
     document.addEventListener("visibilitychange", updatePlayback);
     return () => {
+      observer.disconnect();
       motion.removeEventListener("change", updatePlayback);
       document.removeEventListener("visibilitychange", updatePlayback);
     };
   }, []);
 
   return <section ref={stage} className="hero-stage" data-intro="waiting" aria-labelledby="hero-title">
-    <video ref={video} className="nebula-video" poster="/swiftship-orbit.webp" muted loop playsInline preload="auto" aria-hidden="true">
-      <source src="/swiftship-nebula.mp4" type="video/mp4" />
-    </video>
+    <video ref={video} className="nebula-video" poster="/swiftship-orbit.webp" muted loop playsInline preload="none" aria-hidden="true" />
     <header className="landing-nav">
       <Link href="/" className="brand swiftship-wordmark"><Waypoints aria-hidden /> SwiftShip</Link>
       <nav className="hero-links" aria-label="Site"><a href="#preview-title">Dashboard preview</a><a href="#workflow">How it works</a></nav>
