@@ -24,15 +24,17 @@ The existing Vercel project `swiftship` serves the [landing page](https://swifts
 
 | Metric | Observed locally | Hosted |
 |---|---:|---|
-| Raw source occurrences | 941 | Not run |
-| Accepted ERP / tracking / billing | 128 / 642 / 157 | Not run |
-| Exact duplicates / quarantined | 3 / 11 | Not run |
-| Total modeled exposure | $26,101.57 | Not run |
-| Billing overcharges | $9,190.04 | Not run |
-| SLA breaches | 30 of 126 (23.81%) | Not run |
-| Exceptions / open quarantine | 108 / 11 | Not run |
+| Raw source occurrences | 941 | 941 |
+| Accepted ERP / tracking / billing | 128 / 642 / 157 | 128 / 642 / 157 |
+| Exact duplicates / quarantined | 3 / 11 | 3 / 11 |
+| Total modeled exposure | $26,101.57 | $26,101.57 |
+| Billing overcharges | $9,190.04 | $9,190.04 |
+| SLA breaches | 30 of 126 (23.81%) | 30 of 126 (23.81%) |
+| Exceptions / open quarantine | 108 / 11 | 108 / 11 |
 
 The local independent Python Decimal verifier matched all 108 items and the aggregate partitions. Policy is swiftship-demo-v1 at 2026-12-30 00:00 UTC. The three ranked fixes are Enterprise SLA compliance ($10,251.19), contract billing discrepancies ($5,982.61), and Standard SLA compliance ($5,035.34). The ranked individual exception orders are SS-0006, SS-0002 and SS-0013. These are synthetic, locally observed results.
+
+Factual correction in Phase 08: the hosted column previously retained the pre-deployment Not run entries. The Phase 06 hosted evidence and independent Phase 08 baseline both support these corrected values. [Phase 06 hosted evidence](phase-06-hosted.json) · [Phase 08 independent evidence](phase-08-hosted.json)
 
 ## F. Mandatory frontend
 

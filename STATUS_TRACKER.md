@@ -43,3 +43,11 @@
 - [ ] User submitted form using KIIT email before 12 PM IST and confirmed receipt.
 
 Update status from actual evidence in ANTI_ICE_LOG, never estimated percentages or hypothetical scores.
+
+## Phase 08 independent audit update (2026-12-30T23:39:09.5919544+05:30)
+
+| Gate | Observed state | Reference |
+|---|---|---|
+| P08 | PARTIAL — core and hosted S1–S3 verified; T30 partial contrast; T39 absent | [Phase 08 independent evidence](docs/evidence/phase-08.md) |
+| P09 | Technically ready for applicant-led release preparation; Part D and receipt still required | [Phase 09 handoff](docs/phase-09-handoff.md) |
+| Dependency advisory | FIXED on public commit 14667cb; zero audit-listed vulnerabilities | [Patched regression](docs/evidence/phase-08.md#q-patched-release-regression) |

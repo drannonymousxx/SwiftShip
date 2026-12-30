@@ -104,3 +104,11 @@ Recorded 2026-12-30T17:58:34+05:30.
 - Both T32–T38 tests passed locally and on hosted PostgreSQL. The final local candidate initially timed out during a disposable server restart. Both tests passed after recovery on a fresh database. The existing seven browser and three API regression tests passed.
 - The hosted test kept one rejected repair and accepted one correction with an immutable original. Dirty feed received six source occurrences, accepted three and added $30.00 of modeled handling. All three case actions were recorded with unchanged exposure. The independent Decimal verifier matched the untouched hosted $26,101.57 baseline across 108 items.
 - S1, S2 and S3 PASS for hosted technical acceptance. The applicant handover, optional recording and submission remain separate. [Report](docs/evidence/phase-07.md) · [Hosted SQL and API evidence](docs/evidence/phase-07-hosted.json) · [Independent QA handoff](docs/phase-08-handoff.md)
+
+## P08 independent release QA
+
+- Recorded 2026-12-30T23:39:09.5919544+05:30. Starting production SHA 2751f9a and local SHA 72e9f21 had an identical tree. Fresh hosted baseline measured 941 raw records, 927 accepted, 108 impacts, USD 26,101.57, USD 9,190.04 billing and 30/126 SLA breaches. The independent Decimal oracle matched every item and partition.
+- Seven hosted browser tests and both stretch tests passed. Local broken-record rehearsal, simulation quota and expiry recovery passed. Hosted catalog verified ten migration hashes and restricted runtime permissions. One moderate CSV parser advisory was reproduced and patched, with zero audit vulnerabilities and full local regression on csv-parse 7.0.3. Public patch 14667cb deployed Ready; actual hosted CSV upload and same-key retry passed.
+- Chart axis contrast was measured at 3.06:1 (P3, T30 PARTIAL). No mandatory data integrity, calculation or workflow failure was reproduced. Phase 08 remains PARTIAL because applicant-owned Part D is absent. [Independent evidence](docs/evidence/phase-08.md).
+
+- 2026-12-31 00:04 IST final patched production recheck: fresh no-login browser rendered all four exact KPIs in 8.185 seconds, displayed loading feedback and preserved the session across refresh. Hosted SQL counted 941 raw, 927 accepted and 108 financial impacts. Independent Decimal matched 2,610,157 cents and all partitions.

@@ -106,3 +106,9 @@ The public repository snapshot contains the same committed files as the accepted
 ## Phase 07 verification update
 
 S1–S3 and T32–T38 passed against the public application using hosted PostgreSQL. A fresh independent session retained the Phase 06 baseline of 108 items and $26,101.57. D1–D5, the optional walkthrough, and submission remain applicant-owned. [Phase 07 report](docs/evidence/phase-07.md) · [Hosted results](docs/evidence/phase-07-hosted.json)
+
+## Phase 08 independent QA update
+
+- Recorded 2026-12-30T23:39:09.5919544+05:30 on phase/08-independent-qa. Independent QA re-ran the real PostgreSQL ingestion, financial oracle, communications, HTTP API, and browser/workflow suites on the existing production baseline and the minimal patched CSV candidate.
+- A1–A4, B1–B6, C1–C3, L1–L4 and S1–S3 verified. T30 PARTIAL for chart axis contrast (3.06:1); keyboard, reduced motion, responsive widths, empty/error states and focus restoration passed.
+- Part D/T39 NOT COMPLETE; CUSTOMER_HANDOVER.md absent. Submission receipt and optional video remain applicant-owned. See [independent Phase 08 report](docs/evidence/phase-08.md) and [Phase 09 handoff](docs/phase-09-handoff.md).

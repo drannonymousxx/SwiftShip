@@ -92,3 +92,7 @@ For live browser checks, set DATABASE_URL to the restricted test runtime and APP
 ## Deployment and acceptance
 
 Use the [deployment runbook](docs/architecture/deployment.md) for free-tier Supabase and Vercel setup, TLS and separate migration and runtime credentials. See [Phase 06 evidence](docs/evidence/phase-06.md) for local results and release status. The applicant uses the [factual handover evidence](docs/evidence/phase-04-handover-facts.json) when writing the required personal handover.
+
+## Phase 08 independent release verification
+
+Read the [independent audit](docs/evidence/phase-08.md) for observed hosted financial, ingestion, diagnosis, workflow, browser and security results and the [structured evidence](docs/evidence/phase-08-hosted.json). The repository and live demo are available. The applicant-owned handover and submission remain separate required steps.
