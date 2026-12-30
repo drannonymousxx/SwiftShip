@@ -82,3 +82,10 @@
 - Seven local Chrome tests and three production HTTP regression tests passed, including four exception categories, both drafts, all filters, replay, provenance, responsive screens, and Inter/hero motion. Verified financial results remained exact. [Phase 05 evidence](docs/evidence/phase-05.md).
 - Local L2–L4/T25–T26 and C2 UI accepted. Public URL, hosted runtime and applicant handover remain later release gates. [Phase 06 integration handoff](docs/phase-06-handoff.md).
 Recorded 2026-12-30T17:58:34+05:30.
+
+## P06 actual evidence
+
+- Recorded 2026-12-30 at 18:53 IST on phase/06-integration-deployment. The frozen Phase 05 checkpoint and the public GitHub revision have identical tracked trees.
+- Local PostgreSQL 17.12 applied all nine migrations, initialized the synthetic policy and verified nine checksums on replay. The independent Decimal oracle matched 108 ledger items and $26,101.57 in exposure.
+- Local production HTTP acceptance passed three tests and local browser acceptance passed seven. A first browser run stopped on the occupied port 3100. The rerun on port 3106 preserved the ongoing local preview.
+- Phase 06 PARTIAL. The designated Supabase project is awaiting a verified connection, and Vercel sign-in is pending. Public URL, hosted acceptance and applicant-authored handover remain open. [Release evidence](docs/evidence/phase-06.md)

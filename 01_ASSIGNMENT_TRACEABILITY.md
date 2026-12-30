@@ -98,3 +98,7 @@ B1, B2, B3, B4, B5 and B6 are verified locally using real PostgreSQL and actual 
 ## Phase 04 verification update
 
 C1, C2 and C3 verified locally for T22–T24 using the actual PostgreSQL reconciliation ranking and scoped evidence. Both drafts are generated from existing records, and altered money, IDs and timestamps are detected. [Generated communications](docs/evidence/phase-04-communications.json), [factual handover evidence](docs/evidence/phase-04-handover-facts.json), [Phase 05 frontend handoff](docs/phase-05-handoff.md). Copy/download controls and public UI acceptance remain Phase 05/P06.
+
+## Phase 06 integration update
+
+The public repository snapshot contains the same committed files as the accepted Phase 05 checkpoint. A1–A4, B1–B6, C1–C3 and L2–L4 were checked on local PostgreSQL and in local production HTTP and browser runs. The hosted L1/T27 and R1/T41 gates await the public deployment. D1–D5/T39 remain the applicant's authorship and verification responsibility. [Phase 06 evidence](docs/evidence/phase-06.md)

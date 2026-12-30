@@ -9,8 +9,8 @@
 | P02 | Codex 2 | PASS | A2 A3 A4 local ingestion | 3eb8283d515c / [evidence](docs/evidence/phase-02.md) | [P03 handoff](docs/phase-03-handoff.md) |
 | P03 | Codex 3 | PASS LOCAL | B1–B6 | [SQL evidence](docs/evidence/phase-03.md) | [P04 handoff](docs/phase-04-handoff.md) |
 | P04 | Codex 3 | PASS LOCAL | C1–C3 | [evidence](docs/evidence/phase-04.md) | [P05 handoff](docs/phase-05-handoff.md) |
-| P05 | Frontend | PASS LOCAL | L2–L4 and C2 UI | [evidence](docs/evidence/phase-05.md) | [P06 handoff](docs/phase-06-handoff.md) |
-| P06 | Lead + user | PENDING | L1 D1–D5 and mandatory integration | — | P01–05 |
+| P05 | Frontend | PAUSED, LOCAL CHECKS PASS | L2–L4 and C2 UI | [evidence](docs/evidence/phase-05.md) | [resume](docs/phase-05-resume.md) |
+| P06 | Lead + user | PARTIAL | L1 D1–D5 and mandatory integration | [evidence](docs/evidence/phase-06.md) | Hosted PostgreSQL and Vercel access, public acceptance and applicant handover pending |
 | P07 | Antigravity 2 | PENDING | S1 S2 S3 | — | P06 PASS |
 | P08 | Antigravity 3 | PENDING | T01–T39 QA as applicable | — | integrated |
 | P09 | Lead + user | PENDING | S4 T40–T41 | — | release |
@@ -19,8 +19,8 @@
 | Bucket | Available | Status | Evidence |
 |---|---:|---|---|
 | A | 15 | VERIFIED LOCAL | [P02 real messy-feed ingestion](docs/evidence/phase-02.md). Hosted acceptance pending. |
-| B | 20 | VERIFIED LOCAL | [P03 SQL and independent verification](docs/evidence/phase-03.md). Dashboard and hosted acceptance pending. |
-| C | 15 | VERIFIED LOCAL | [P04 diagnosis and communications](docs/evidence/phase-04.md). Copy/export UI and hosted acceptance pending. |
+| B | 20 | VERIFIED LOCAL | [P03 SQL and independent verification](docs/evidence/phase-03.md). Local dashboard verified. Hosted acceptance pending. |
+| C | 15 | VERIFIED LOCAL | [P04 diagnosis and communications](docs/evidence/phase-04.md). Local copy controls verified. Hosted acceptance pending. |
 | D | 20 | PENDING | — |
 | Mandatory public dashboard | Required | VERIFIED LOCAL | [P05 browser evidence](docs/evidence/phase-05.md). Public URL pending. |
 | Stretch S1 | up to 10 | PENDING | — |

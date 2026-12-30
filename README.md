@@ -82,3 +82,7 @@ GET /api/exceptions/[id]/communications returns source-grounded diagnoses and ap
 The workspace starts at /overview. Exception investigation is linked from the searchable /exceptions workspace. /data-health contains source imports, the baseline replay check and quarantine. See the [design system](docs/architecture/frontend-design.md), [verification results](docs/evidence/phase-05.md) and [Phase 06 integration handoff](docs/phase-06-handoff.md).
 
 For live browser checks, set DATABASE_URL to the restricted test runtime and APP_ORIGIN to http://127.0.0.1:3100 before npm run test:e2e. Use the authorized disposable database after migrations and npm run db:policy. Set SWIFTSHIP_CAPTURE_EVIDENCE=1 to capture browser screenshots. Foundation CI provisions its own PostgreSQL service for this workflow.
+
+## Deployment and acceptance
+
+Use the [deployment runbook](docs/architecture/deployment.md) for free-tier Supabase and Vercel setup, TLS and separate migration and runtime credentials. See [Phase 06 evidence](docs/evidence/phase-06.md) for local results and release status. The applicant uses the [factual handover evidence](docs/evidence/phase-04-handover-facts.json) when writing the required personal handover.
