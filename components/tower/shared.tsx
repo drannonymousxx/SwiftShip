@@ -10,7 +10,7 @@ import { errorSchema, type Filters } from "@/lib/contracts/base";
 import type { ExceptionSummary } from "@/lib/contracts/reconciliation";
 
 let opening: Promise<unknown> | undefined;
-async function parse<T>(response: Response, schema: ZodType<T>) {
+export async function parseReply<T>(response: Response, schema: ZodType<T>) {
   const body: unknown = await response.json();
   if (!response.ok) {
     const error = errorSchema.safeParse(body);
@@ -20,7 +20,7 @@ async function parse<T>(response: Response, schema: ZodType<T>) {
 }
 export function bootstrap() {
   opening ??= fetch("/api/demo/session", { method: "POST", cache: "no-store" })
-    .then(response => parse(response, demoSessionSchema)).finally(() => { opening = undefined; });
+    .then(response => parseReply(response, demoSessionSchema)).finally(() => { opening = undefined; });
   return opening;
 }
 export function useResource<T>(path: string | null, schema: ZodType<T>) {
@@ -37,7 +37,7 @@ export function useResource<T>(path: string | null, schema: ZodType<T>) {
         await bootstrap();
         response = await fetch(url, options);
       }
-      return parse(response, schema);
+      return parseReply(response, schema);
     }
     run(path).then(data => { if (!controller.signal.aborted) setState({ key, data }); }, (error: Error) => {
       if (!controller.signal.aborted) setState({ key, error: error.message || "The request failed." });

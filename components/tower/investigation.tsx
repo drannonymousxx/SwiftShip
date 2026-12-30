@@ -4,6 +4,9 @@ import { useState } from "react";
 import { communicationsSchema, exceptionDetailSchema } from "@/lib/contracts/reconciliation";
 import { label, money, Pending, useResource, utc } from "./shared";
 
+import { ExceptionActions } from "./workflows";
+import type { ExceptionSummary } from "@/lib/contracts/reconciliation";
+
 function SourceText({ raw }: { raw: string }) {
   return <details><summary>Original record</summary><pre>{raw}</pre></details>;
 }
@@ -11,13 +14,14 @@ export function Investigation({ id }: { id: string }) {
   const base = "/api/exceptions/" + encodeURIComponent(id);
   const detail = useResource(base, exceptionDetailSchema);
   const communications = useResource(base + "/communications", communicationsSchema);
+  const [status, setStatus] = useState<ExceptionSummary["status"]>();
   const [copyStatus, setCopyStatus] = useState("");
   const d = detail.data;
   if (!d) return <><Link className="row-link" href="/exceptions">Back to exceptions</Link><Pending error={detail.error} retry={detail.reload} /></>;
   const diagnosis = communications.data?.diagnosis;
   return <>
     <Link className="row-link" href="/exceptions">Back to exceptions</Link>
-    <div className="page-heading"><div><h1>{d.exception.orderRef}</h1><p>{label(d.exception.type)} · {label(d.exception.carrier)} · {label(d.exception.tier)} · {label(d.exception.status)}</p></div><strong className="headline-amount">{money(d.exception.impactCents)}</strong></div>
+    <div className="page-heading"><div><h1>{d.exception.orderRef}</h1><p>{label(d.exception.type)} · {label(d.exception.carrier)} · {label(d.exception.tier)} · {label(status ?? d.exception.status)}</p></div><strong className="headline-amount">{money(d.exception.impactCents)}</strong></div>
     <h2 className="section-title">Source evidence</h2>
     <div className="evidence-grid">
       <section className="panel"><h2>ERP order</h2>{d.erp ? <><p>{d.erp.sourceRef} · {d.erp.status}</p><dl><dt>Promised by</dt><dd>{utc(d.erp.promisedEnd)}</dd><dt>Order value</dt><dd>{d.erp.orderValue.currency} {d.erp.orderValue.amount}</dd><dt>Contracted rate</dt><dd>{money(d.contractedCents)}</dd></dl><SourceText raw={d.erp.rawText} /></> : <p>No matching ERP order.</p>}</section>
@@ -28,6 +32,7 @@ export function Investigation({ id }: { id: string }) {
       {d.impacts.map(item => <div className="impact-line" key={item.key}><strong>{money(item.cents)} · {label(item.impactClass)}</strong><p>{item.explanation}</p><small>{item.policyVersion} · {item.formulaKey}</small></div>)}
       {d.attributedImpactOwnerId && <Link className="row-link" href={"/exceptions/" + d.attributedImpactOwnerId}>View exception with attributed exposure</Link>}
     </section>
+    <ExceptionActions exception={d.exception} status={status ?? d.exception.status} onStatus={setStatus} />
     {diagnosis ? <>
       <section className="panel investigation-panel"><h2>Diagnosis</h2><p>{diagnosis.observation}</p><p>{diagnosis.calculation}</p><p>{diagnosis.comparison}</p><p>{diagnosis.concern} {diagnosis.unknownCause}</p><p><strong>{diagnosis.team}</strong> · {diagnosis.nextAction}</p>
         {diagnosis.missingEvidence.length > 0 && <p>Missing evidence · {diagnosis.missingEvidence.join(", ")}</p>}

@@ -47,14 +47,14 @@ export function checked<S extends z.ZodType>(schema: S, input: unknown): z.infer
   return result.data;
 }
 
-async function body(request: NextRequest) {
+async function body(request: NextRequest, limit = MAX_UPLOAD) {
   const media = request.headers.get("content-type")?.split(";")[0]?.trim().toLowerCase();
   const encoding = request.headers.get("content-encoding");
   if (media !== "application/json" || (encoding && encoding !== "identity")) {
     throw new ServiceProblem(415, "UNSUPPORTED_MEDIA_TYPE", "Send an uncompressed application/json envelope.");
   }
-  if (Number(request.headers.get("content-length")) > MAX_UPLOAD) {
-    throw new ServiceProblem(413, "PAYLOAD_TOO_LARGE", "The request exceeds 1 MiB.");
+  if (Number(request.headers.get("content-length")) > limit) {
+    throw new ServiceProblem(413, "PAYLOAD_TOO_LARGE", "The request exceeds the allowed size.");
   }
   const reader = request.body?.getReader();
   if (!reader) throw new ServiceProblem(400, "INVALID_INPUT", "The JSON envelope is required.");
@@ -65,9 +65,9 @@ async function body(request: NextRequest) {
       const item = await reader.read();
       if (item.done) break;
       bytes += item.value.byteLength;
-      if (bytes > MAX_UPLOAD) {
+      if (bytes > limit) {
         void reader.cancel().catch(() => undefined);
-        throw new ServiceProblem(413, "PAYLOAD_TOO_LARGE", "The request exceeds 1 MiB.");
+        throw new ServiceProblem(413, "PAYLOAD_TOO_LARGE", "The request exceeds the allowed size.");
       }
       chunks.push(item.value);
     }
@@ -79,6 +79,15 @@ async function body(request: NextRequest) {
   } catch {
     throw new ServiceProblem(400, "INVALID_INPUT", "The outer JSON envelope is malformed.");
   }
+}
+
+export async function mutationInput<S extends z.ZodType>(request: NextRequest, schema: S) {
+  const settings = config();
+  sameOrigin(request, settings.origin);
+  const token = request.cookies.get(settings.cookie)?.value;
+  if (!token) throw new ServiceProblem(401, "SESSION_REQUIRED", "Start or renew your demo session.");
+  return { token, key: checked(idempotencyKeySchema, request.headers.get("idempotency-key")),
+    body: checked(schema, await body(request, 16_384)) };
 }
 
 export function json(value: unknown, status = 200) {

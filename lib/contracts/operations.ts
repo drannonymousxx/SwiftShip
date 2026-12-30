@@ -1,6 +1,6 @@
 import { z } from "zod";
 import {
-  countSchema, idSchema, sourceSchema, sourceRefSchema, statusSchema, utcSchema,
+  centsSchema, countSchema, exceptionTypeSchema, exposureSchema, idSchema, sourceSchema, sourceRefSchema, statusSchema, utcSchema,
 } from "./base";
 
 export const jsonValueSchema = z.json();
@@ -20,7 +20,7 @@ export const issueSchema = z.strictObject({
 });
 export const batchSchema = z.strictObject({
   batchId: idSchema,
-  source: sourceSchema.or(z.literal("baseline")),
+  source: sourceSchema.or(z.enum(["baseline", "simulation"])),
   received: countSchema,
   inserted: countSchema,
   exactDuplicates: countSchema,
@@ -47,25 +47,55 @@ export const quarantineSummarySchema = z.strictObject({
 });
 export const quarantineSchema = quarantineSummarySchema.extend({ raw: z.string() });
 export const replayBodySchema = z.strictObject({
-  correction: z.record(z.string(), jsonValueSchema),
+  correction: z.record(z.string().regex(/^[A-Za-z_][A-Za-z0-9_]{0,63}$/),
+    z.string().max(512).nullable()).refine(fields => Object.keys(fields).length > 0 && Object.keys(fields).length <= 20),
+  validateOnly: z.boolean().optional(),
 });
 export const replaySchema = z.discriminatedUnion("status", [
   z.strictObject({
     status: z.literal("ACCEPTED"),
     attemptId: idSchema,
+    correctedRawId: idSchema,
     batch: batchSchema,
   }),
   z.strictObject({
     status: z.literal("REJECTED"),
     attemptId: idSchema,
+    correctedRawId: idSchema,
     issue: issueSchema,
   }),
 ]);
+export const validationSchema = z.discriminatedUnion("valid", [
+  z.strictObject({ valid: z.literal(true) }),
+  z.strictObject({ valid: z.literal(false), issue: issueSchema }),
+]);
+export const repairContextSchema = z.strictObject({
+  editable: z.boolean(),
+  fields: z.record(z.string(), z.string()),
+  allowedFields: z.array(z.string()),
+  attempts: z.array(z.strictObject({
+    attemptId: idSchema,
+    correctedRawId: idSchema,
+    status: z.enum(["ACCEPTED", "REJECTED"]),
+    issue: issueSchema.nullable(),
+    occurredAt: utcSchema,
+  })),
+});
+export const simulationSchema = z.strictObject({
+  batch: batchSchema,
+  createdExceptions: z.array(z.strictObject({
+    id: idSchema, orderRef: sourceRefSchema, type: exceptionTypeSchema, cents: exposureSchema,
+  })),
+  beforeCents: exposureSchema,
+  afterCents: exposureSchema,
+  deltaCents: centsSchema,
+});
 export const simulateBodySchema = z.strictObject({ scenario: z.literal("dirty-feed-v1") });
 export const actionBodySchema = z.strictObject({
   action: z.enum(["APPROVE_DISPUTE", "MARK_RESOLVED", "ESCALATE"]),
-  reason: z.string().trim().min(1).max(500),
+  reason: z.string().trim().min(1).max(500).refine(value => value.isWellFormed() && !value.includes("\0")),
 });
+export const actionRequestSchema = actionBodySchema.extend({ expectedStatus: statusSchema });
 export const auditSchema = z.strictObject({
   id: idSchema,
   exceptionId: idSchema,
@@ -97,3 +127,6 @@ export const rawOccurrenceSchema = z.strictObject({
   payloadSha256: z.string().regex(/^[a-f0-9]{64}$/),
   raw: z.string(),
 });
+
+export type ActionBody = z.infer<typeof actionRequestSchema>;
+export type ReplayBody = z.infer<typeof replayBodySchema>;

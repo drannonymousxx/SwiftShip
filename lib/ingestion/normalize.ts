@@ -9,7 +9,7 @@ type Currency = z.infer<typeof currencySchema>;
 const states = z.enum(["OPEN", "FULFILLED", "CANCELLED"]);
 const tracking = z.enum(["PickedUp", "InTransit", "Delayed", "OutForDelivery", "Delivered"]);
 const billing = z.enum(["CHARGE", "POSTED_CREDIT", "REFUND_CLAIM"]);
-const identityField = { erp: "order_ref", tracking: "event_ref", billing: "invoice_ref" } as const;
+export const identityField = { erp: "order_ref", tracking: "event_ref", billing: "invoice_ref" } as const;
 
 type NormalizedRow = Readonly<Record<string, string | null>>;
 export type Normalized = Readonly<{
@@ -132,7 +132,7 @@ function enumValue<T extends string>(schema: z.ZodType<T>, input: string, field:
   return parsed.data;
 }
 
-const allowed = {
+export const allowedFields = {
   erp: new Set(["order_ref", "customer_ref", "tier", "carrier", "promised_start", "promised_end",
     "promisedWindowEnd", "order_value", "currency", "contracted_rate", "contracted_currency",
     "status", "cancelled_at", "duplicate_of_order_ref", "available_at"]),
@@ -205,7 +205,7 @@ export function normalize(source: Source, occurrence: Occurrence, trustedFixture
   if (occurrence.issue) return occurrence.issue;
   try {
     for (const key of Object.keys(occurrence.fields)) {
-      if (!allowed[source].has(key)) invalid("UNSUPPORTED_FIELD", safeFieldPath(key), "The source field is not supported.");
+      if (!allowedFields[source].has(key)) invalid("UNSUPPORTED_FIELD", safeFieldPath(key), "The source field is not supported.");
     }
     const identity = reference(occurrence, identityField[source])!;
     const rawCarrier = requiredValue(occurrence, "carrier");

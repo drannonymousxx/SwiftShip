@@ -123,3 +123,22 @@ pre { white-space:pre-wrap; overflow-wrap:anywhere; font:12px/1.5 var(--font-gei
 .dashboard-preview a { display:block; border:1px solid var(--border); border-radius:12px; overflow:hidden; }
 .dashboard-preview img { width:100%; height:auto; }
 .dashboard-preview figcaption { margin-top:8px; color:var(--muted-foreground); font-size:12px; }
+
+.workflow-block { margin: 12px 0 18px; padding: 12px 0; border-bottom: 1px solid var(--border); }
+.workflow-block h3, .investigation-panel h3 { font-size: 14px; font-weight: 650; }
+.workflow-controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+.workflow-form { display: grid; gap: 10px; margin: 12px 0; max-width: 680px; }
+.workflow-form label { display: grid; gap: 4px; font-size: 13px; }
+.workflow-form :is(input, textarea, select) {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--background);
+  color: var(--foreground);
+  padding: 8px 10px;
+  min-height: 42px;
+  width: 100%;
+}
+.workflow-form textarea { resize: vertical; }
+.workflow-controls [aria-pressed="true"] { border-color: var(--ring); }
+.simulation-panel { margin-bottom: 14px; }
+.simulation-panel .workflow-block { margin: 0; padding: 0; border: 0; }

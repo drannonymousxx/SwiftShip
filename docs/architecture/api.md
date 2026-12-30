@@ -41,3 +41,17 @@ GET /api/overview, GET /api/exceptions and GET /api/exceptions/[id] are implemen
 ## Phase 04 realized communications API
 
 GET /api/exceptions/[id]/communications returns Communications. It includes the scoped exceptionId, structured diagnosis, templates and grounding. The diagnosis is sourced from a single read-only PostgreSQL transaction with existing financial detail, current synthetic policy and separately attributed related exceptions. Templates are deterministic plain text, with role-based recipients and evidence references. Missing evidence is explicit and inappropriate templates are absent. The route has no mutation or mail delivery capability; existing safe 400, 401 and 404 responses and private no-store behavior apply. The frontend is responsible for safe text rendering and user-triggered copy/export only. [Phase 05 handoff](../phase-05-handoff.md).
+
+## Phase 07 operational routes
+
+| Method and path | Request and response |
+|---|---|
+| GET /api/quarantine/[id]/replay | Editable source fields and up to 100 scoped attempts, with original evidence still available at the existing quarantine route |
+| POST /api/quarantine/[id]/replay | Scalar field patch; null removes a field. validateOnly returns the normalizer result without recording an attempt. Replay returns an accepted or retained rejected result |
+| POST /api/demo/simulate | dirty-feed-v1. Returns the completed batch, added active exceptions, and before/after/delta cents from SQL |
+| GET /api/exceptions/[id]/actions | Up to 100 scoped immutable audit events, newest first |
+| POST /api/exceptions/[id]/actions | Action, reason and expectedStatus. Returns the committed audit event |
+
+A bounded 16 KiB JSON request, same origin, demo cookie and Idempotency-Key apply to each workflow POST. Same key and same request return the existing result with Idempotent-Replay. A changed request using that key returns conflict. The action expectedStatus must match the persisted state to prevent two operators acting on the same stale version. All three operations share the existing per-session mutation quota. Simulation also allows up to five distinct requests per demo session. A new simulation key creates a separate deterministic set of source IDs.
+
+A draft correction does not change state. Replay preserves the original raw occurrence and links its replacement, including rejected replacements. Failed replays leave the original item open without creating a second quarantine item. Exact duplicates replay safely without inserting a second normalized row. Source identities already readable in the original remain locked. Approved baseline or simulation corrections preserve documented synthetic availability. General uploads retain the time of receipt as their availability.

@@ -71,8 +71,15 @@ async function priorIdentities(client: PoolClient, session: string, checked: rea
   return accepted;
 }
 
+function safeParsedOccurrence(occurrence: Occurrence) {
+  if (occurrence.issue || Object.entries(occurrence.fields).some(([key, value]) =>
+    key.includes("\0") || !key.isWellFormed()
+    || (typeof value === "string" && (value.includes("\0") || !value.isWellFormed())))) return null;
+  return occurrence.fields;
+}
+
 export async function writeOccurrences(client: PoolClient, session: string, batch: string,
-  checked: readonly Checked[]) {
+  checked: readonly Checked[], supersedesRawId?: string) {
   const accepted = await priorIdentities(client, session, checked);
   let inserted = 0;
   let exactDuplicates = 0;
@@ -113,7 +120,7 @@ export async function writeOccurrences(client: PoolClient, session: string, batc
     return {
       raw_id: rawId, ordinal, scope: file ? "FILE" : "RECORD", source, source_ref: identity,
       raw_text: occurrence.raw, normalized_hash: normalizedHash, outcome,
-      parsed: "row" in normalized ? occurrence.fields : null,
+      parsed: safeParsedOccurrence(occurrence),
       available_at: "row" in normalized ? normalized.availableAt : null,
       normalized: outcome === "INSERTED" && "row" in normalized ? normalized.row : null,
       error_code: issue?.code ?? null, field_path: issue?.fieldPath ?? null, reason: issue?.reason ?? null,
@@ -124,16 +131,16 @@ export async function writeOccurrences(client: PoolClient, session: string, batc
   await client.query(`
     INSERT INTO swiftship.raw_records (
       session_id,id,batch_id,ordinal,scope,source,source_ref,raw_text,parsed_payload,
-      payload_digest,normalized_digest,available_at,received_at,processed_at,outcome
+      payload_digest,normalized_digest,available_at,received_at,processed_at,outcome,supersedes_raw_id
     )
     SELECT $1,x.raw_id,$2,x.ordinal,x.scope,x.source,x.source_ref,x.raw_text,x.parsed,
       sha256(convert_to(x.raw_text,'UTF8')),decode(x.normalized_hash,'hex'),
-      coalesce(x.available_at,b.started_at),b.started_at,statement_timestamp(),x.outcome
+      coalesce(x.available_at,b.started_at),b.started_at,statement_timestamp(),x.outcome,$4
     FROM jsonb_to_recordset($3::jsonb) AS x(
       raw_id uuid, ordinal int, scope text, source swiftship.source_system, source_ref text,
       raw_text text, parsed jsonb, normalized_hash text, available_at timestamptz, outcome swiftship.raw_outcome
     ) JOIN swiftship.ingestion_batches b ON b.session_id=$1 AND b.id=$2
-  `, [session, batch, data]);
+  `, [session, batch, data, supersedesRawId ?? null]);
 
   for (const [source, { table, fields }] of Object.entries(tables)) {
     if (!records.some((record) => record.source === source && record.normalized !== null)) continue;
@@ -150,7 +157,7 @@ export async function writeOccurrences(client: PoolClient, session: string, batc
     `, [session, batch, JSON.stringify(rows)]);
   }
 
-  if (quarantined) {
+  if (quarantined && !supersedesRawId) {
     await client.query(`
       INSERT INTO swiftship.quarantine (session_id,raw_id,source,raw_disposition,error_code,field_path,reason)
       SELECT r.session_id,r.id,r.source,r.outcome,x.error_code,x.field_path,x.reason
@@ -162,6 +169,7 @@ export async function writeOccurrences(client: PoolClient, session: string, batc
 
   return {
     received: records.length, inserted, exactDuplicates, conflictingDuplicates, quarantined,
+    occurrences: records,
     aliasMappings: aliases ? [{ from: "promisedWindowEnd", to: "promised_end", count: aliases }] : [],
   };
 }

@@ -24,3 +24,7 @@ The attached standalone HTML and screenshots guided the hero design. The Phase 0
 - [Efferd block terms](https://efferd.com/license)
 - [Tremor dashboard references](https://www.tremor.so/)
 - [Inter font license](../../public/INTER-LICENSE.txt)
+
+## Phase 07 workflows
+
+Data Health displays corrections beside each rejected payload and simulation results alongside the ingestion history. Exception investigation includes a reason-backed confirmation and a scoped audit timeline. The new controls use the existing Inter type scale, dark surfaces, focus styles and button motion. Feedback is announced during validation and after requests, and the reason and correction inputs keep their values after a rejected submission.

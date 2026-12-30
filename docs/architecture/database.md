@@ -65,3 +65,9 @@ The fourth migration implements narrowly scoped security-definer token resolutio
 ## Phase 03 realized financial engine
 
 The five Phase 03 migrations create scoped security-invoker financial views, a materialized candidate snapshot, and a session-locked refresh. The refresh retires stale conditions, upserts stable finding IDs by the scoped business key, attributes unique ledger keys and persists exception/impact evidence transactionally with ingestion. The ledger retains exact bigint cents, and SQL sums use numeric. Read queries materialize eligible orders and delivery timestamps before aggregation. The final UUID correction preserves existing identities on rerun. See [actual test evidence](../evidence/phase-03.md).
+
+## Phase 07 migration and workflow guarantees
+
+Migration 20261230221000 adds a JSON response snapshot for simulation requests and the scoped PostgreSQL action function. The existing tables hold correction attempts and linked raw evidence. Previous SQL files, financial policies and seed data remain at their accepted checksums. The migration is additive and supports the Phase 06 app during rollout.
+
+A session row lock serializes operations before the idempotency lookup. Correction and simulation both use the same writeBatch path as public source uploads. A rejected correction retains its batch and linked occurrence. Approval requires positive, active disputable cents. The action function writes the audit row and status together and is the only runtime path that may update workflow status. Raw records, audit rows and money are outside direct status mutation privileges. Confirmation of actual settlement is outside the workflow.

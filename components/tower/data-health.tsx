@@ -4,6 +4,8 @@ import { batchSchema, quarantineSchema, quarantineSummarySchema, rawOccurrenceSc
 import { pageSchema } from "@/lib/contracts/base";
 import { label, Pending, query, useResource, utc } from "./shared";
 
+import { DirtyFeed, QuarantineEditor } from "./workflows";
+
 const batchesPage=pageSchema(batchSchema);
 const quarantinePage=pageSchema(quarantineSummarySchema);
 export function DataHealth() {
@@ -35,6 +37,7 @@ export function DataHealth() {
   }
   return <><div className="page-heading"><div><h1>Data Health</h1><p>Inspect source imports and the records that need attention.</p></div></div>
     <div className="segmented" role="group" aria-label="Data Health views">{(["feeds","quarantine"] as const).map(value => <button className="control" key={value} aria-pressed={view===value} onClick={() => {setView(value);setPages([]);setRecord(undefined);setRawId(undefined);}}>{value==="feeds" ? "Source feeds" : "Quarantine"}</button>)}</div>
+    {view === "feeds" && <section className="panel simulation-panel"><DirtyFeed onRefresh={() => { setPages([]); feeds.reload(); }} /></section>}
     {!active.data ? <Pending error={active.error} retry={active.reload} /> : <section className="panel">
       {view==="feeds" && feeds.data && <><div className="section-heading"><h2>Ingestion history</h2><button className="control" disabled={replay.pending} onClick={replayBaseline}>{replay.pending ? "Checking replay…" : "Replay demo baseline"}</button></div>{replay.message && <p role="status">{replay.message}</p>}{feeds.data.items.length ? <div className="table-scroll"><table><thead><tr><th>Source</th><th>Completed</th><th>Received</th><th>Accepted</th><th>Exact duplicates</th><th>Conflicts</th><th>Quarantined</th></tr></thead><tbody>{feeds.data.items.map(b => <tr key={b.batchId}><td>{label(b.source)}<small>{b.batchId}</small>{b.aliasMappings.map(mapping => <small key={mapping.from}>{mapping.from} → {mapping.to} ({mapping.count})</small>)}</td><td>{utc(b.completedAt)}</td><td>{b.received}</td><td>{b.inserted}</td><td>{b.exactDuplicates}</td><td>{b.conflictingDuplicates}</td><td>{b.quarantined}{b.sourceCounts && b.sourceCounts.length > 1 && <details><summary>By source</summary><ul>{b.sourceCounts.map(source => <li key={source.source}><strong>{label(source.source)}</strong><small>{source.inserted} accepted of {source.received} · {source.exactDuplicates} exact duplicates · {source.conflictingDuplicates} conflicts · {source.quarantined} quarantined</small></li>)}</ul></details>}</td></tr>)}</tbody></table></div> : <p>No import batches.</p>}</>}
       {view==="quarantine" && quarantine.data && <><h2>Quarantined records</h2>{quarantine.data.items.length ? <div className="table-scroll"><table><thead><tr><th>Record</th><th>Source</th><th>Validation issue</th><th>Status</th></tr></thead><tbody>{quarantine.data.items.map(q => <tr key={q.id}><td><button className="row-link" onClick={() => {setRecord(q.id);setRawId(undefined);}}>{q.recordRef ?? "Unidentified record"}</button></td><td>{label(q.source)}</td><td>{q.issue.reason}<small>{q.issue.code} {q.issue.fieldPath}</small></td><td>{label(q.status)}</td></tr>)}</tbody></table></div> : <p>No quarantined records.</p>}</>}
@@ -43,5 +46,6 @@ export function DataHealth() {
     {record && <section className="panel investigation-panel"><div className="section-heading"><h2>Rejected payload</h2><button className="control" onClick={() => {setRecord(undefined);setRawId(undefined);}}>Close</button></div>
       {item.data ? <><p>{item.data.issue.reason} · {utc(item.data.createdAt)}</p><p>Batch {item.data.batchId}</p><pre>{item.data.raw}</pre><button className="control" onClick={() => setRawId(item.data?.rawId)}>Show provenance</button></> : <Pending error={item.error} retry={item.reload} />}
       {rawId && (raw.data ? <p>Occurrence {raw.data.ordinal} · {label(raw.data.outcome)} · SHA-256 <code>{raw.data.payloadSha256}</code></p> : <Pending error={raw.error} retry={raw.reload} />)}
+      {item.data && <QuarantineEditor key={record} id={record} field={item.data.issue.fieldPath} onRefresh={() => { setPages([]); quarantine.reload(); }} />}
     </section>}</>;
 }
