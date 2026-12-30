@@ -8,10 +8,10 @@ import { overviewSchema } from "@/lib/contracts/reconciliation";
 import { OverviewCharts } from "./overview-charts";
 import { ExceptionTable, FilterBar, label, money, Pending, query, useResource, utc } from "./shared";
 
-function Breakdown({ title, rows }: { title: string; rows: { key: string; cents: string }[] }) {
+function Breakdown({ title, rows, group }: { title: string; rows: { key: string; cents: string }[]; group?: "carrier" }) {
   const total = rows.reduce((sum, row) => sum + BigInt(row.cents), 0n);
-  return <section className="panel"><h2>{title}</h2>{rows.length ? <ul className="bars">{rows.map(row =>
-    <li key={row.key}><div><span>{label(row.key)}</span><strong>{money(row.cents)}</strong></div><div className="track" aria-hidden><i style={{ width: (total ? Number(BigInt(row.cents) * 1000n / total) / 10 : 0) + "%" }} /></div></li>
+  return <section className="panel"><h2>{title}</h2>{rows.length ? <ul className="bars" data-group={group}>{rows.map(row =>
+    <li key={row.key} data-key={row.key}><div><span>{label(row.key)}</span><strong>{money(row.cents)}</strong></div><div className="track" aria-hidden><i style={{ width: (total ? Number(BigInt(row.cents) * 1000n / total) / 10 : 0) + "%" }} /></div></li>
   )}</ul> : <p>No exposure in this selection.</p>}</section>;
 }
 export function OverviewWorkspace() {
@@ -34,7 +34,7 @@ export function OverviewWorkspace() {
         <OverviewCharts daily={data.daily ?? []} classes={data.byClass} />
       </div>
       <div className="efferd-grid efferd-lower">
-        <Breakdown title="Exposure by carrier" rows={data.byCarrier} />
+        <Breakdown title="Exposure by carrier" rows={data.byCarrier} group="carrier" />
         <section className="panel recovery-panel"><h2>Recovery priorities</h2><ol className="lines">{data.topFixes.map(item => <li key={item.key}><div>{label(item.key)}<small>{item.contributorCount} contributing exceptions</small></div><strong>{money(item.cents)}</strong></li>)}</ol>{!data.topFixes.length && <p>No recovery priorities in this selection.</p>}</section>
         <section className="panel exception-panel"><div className="section-heading"><h2>Highest-impact exceptions</h2><Link className="row-link" href={"/exceptions" + query(filters)}>View all <ArrowUpRight aria-hidden /></Link></div><ExceptionTable items={data.topExceptions} /></section>
       </div>

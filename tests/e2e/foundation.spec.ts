@@ -8,6 +8,22 @@ for (const width of [1440, 1024, 768, 375]) {
     expect(response?.status()).toBe(200);
     await expect(page.getByRole("heading", { name: "See where revenue slips. Know what to do next." })).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+    await expect(page.locator(".hero-stage").getByRole("link", { name: "Open Control Tower" })).toHaveCount(1);
+    const wordmark = page.locator(".landing-footer-wordmark");
+    await expect(wordmark.locator(".footer-static-wordmark")).toHaveText("SwiftShip");
+    const question = page.locator(".landing-faq summary").first();
+    await question.focus();
+    await page.keyboard.press("Enter");
+    await expect(page.locator(".landing-faq details").first()).toHaveAttribute("open", "");
+    expect(await page.locator(".hero-action").evaluate(element => getComputedStyle(element, "::after").animationName)).toBe("none");
+    const brandStyles = await page.locator(".landing-nav .brand").evaluate(element => {
+      const style = getComputedStyle(element);
+      return [style.fontFamily, style.fontWeight, style.fontVariationSettings];
+    });
+    expect(await wordmark.evaluate(element => {
+      const style = getComputedStyle(element);
+      return [style.fontFamily, style.fontWeight, style.fontVariationSettings];
+    })).toEqual(brandStyles);
     if (process.env.SWIFTSHIP_CAPTURE_EVIDENCE === "1" && (width === 1440 || width === 375)) {
       await page.screenshot({ path: testInfo.outputPath(`landing-${width}.png`), fullPage: true });
     }
@@ -45,9 +61,15 @@ test("uses the supplied Inter face and reference hero entrance timings", async (
   })).toBe(true);
   const clip=page.locator(".nebula-video");
   await expect.poll(()=>clip.evaluate((video: HTMLVideoElement)=>video.currentTime)).toBeGreaterThan(0);
-  expect(await clip.evaluate((video: HTMLVideoElement)=>[video.duration,video.videoWidth,video.videoHeight])).toEqual([9,1664,1248]);
+  expect(await clip.evaluate((video: HTMLVideoElement)=>[video.duration,video.videoWidth,video.videoHeight])).toEqual([8.25,1664,1248]);
   if (process.env.SWIFTSHIP_CAPTURE_EVIDENCE === "1") await page.screenshot({ path:testInfo.outputPath("nebula-playing.png") });
+  await expect(page.getByRole("button", { name: "Pause background video" })).toHaveCount(0);
+  expect(await page.locator(".hero-action").evaluate(element => getComputedStyle(element, "::after").animationName)).toBe("orbit-border");
+  const footerTrack = page.locator(".footer-brand-track");
+  expect(await footerTrack.evaluate(element => getComputedStyle(element).animationName)).toBe("footer-brand-scroll");
+  await expect(page.getByRole("button", { name: /profile motion/i })).toHaveCount(0);
   await page.emulateMedia({ reducedMotion:"reduce" });
+  await expect(footerTrack).toBeHidden();
   await expect.poll(()=>clip.evaluate((video: HTMLVideoElement)=>video.paused)).toBe(true);
   expect(await headlines.first().evaluate(line=>getComputedStyle(line).animationName)).toBe("none");
 });
