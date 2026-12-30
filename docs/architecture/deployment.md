@@ -27,10 +27,13 @@ The repository runner connects over PostgreSQL. A Supabase CLI access token is u
 | Key | Placement | Value |
 |---|---|---|
 | DATABASE_URL | Production sensitive server variable | Restricted runtime login on the authorized Supabase host, with sslmode=verify-full |
+| DATABASE_SSL_CA_BASE64 | Production server variable | Base64-encoded PEM root certificate from the designated Supabase project. Supply this when the runtime needs the provider CA. |
 | APP_ORIGIN | Production server variable | Canonical deployed HTTPS origin, with no path or trailing slash |
 | DIRECT_DATABASE_URL | Operator terminal only | Migration login |
 | TEST_DATABASE_URL and INGESTION_TEST_DATABASE_URL | Disposable test terminal or CI only | Owner and restricted runtime connections |
 | SWIFTSHIP_PUBLIC_URL | Acceptance terminal only | Canonical HTTPS origin |
+
+With DATABASE_SSL_CA_BASE64, keep sslmode=verify-full on DATABASE_URL and leave SSL file parameters out of the runtime URL. The operator URL can reference the downloaded certificate using sslrootcert.
 
 Enable Vercel system variables so the server observes VERCEL=1 and the platform-supplied client address. Confirm the chosen production domain allows anonymous visits. Keep deployment protection for other deployments according to account policy. Configure the same canonical origin that evaluators will use, then deploy that committed revision. No migration credentials are needed by the Vercel app.
 

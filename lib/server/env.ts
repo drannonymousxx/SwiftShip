@@ -9,6 +9,7 @@ const appOrigin = z.url({ protocol: /^https?$/ }).refine(
 
 const runtimeEnvSchema = z.object({
   DATABASE_URL: postgresUrl,
+  DATABASE_SSL_CA_BASE64: z.base64().min(1).optional(),
   APP_ORIGIN: appOrigin,
 });
 
