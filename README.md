@@ -2,6 +2,10 @@
 
 A logistics revenue assurance workspace for reconciling synthetic ERP orders, carrier tracking and billing records. The public landing page opens the Control Tower, where operators can inspect SQL-derived KPIs, exceptions, source data and communication drafts.
 
+[Open the live demo](https://swiftship-flax.vercel.app/) · [Go straight to the dashboard](https://swiftship-flax.vercel.app/overview)
+
+The public app uses synthetic shipments and starts an anonymous demo session. See the [hosted acceptance results](docs/evidence/phase-06.md) for the verified financial baseline and deployment details.
+
 ## Local development
 
 Use Node 24.14.1 and npm 11.11.0. A clean checkout uses the committed lockfile.

@@ -73,7 +73,7 @@ Original private PDF inspected in full, pages 1–3, SHA-256 `a8cdb1f49499e8f900
 | D3 | 3 D | P06 | Applicant only | T39 | Day 1 and Weeks 2–4 milestones, access and owners | PLANNED |
 | D4 | 3 D | P06 | Applicant only | T39 | Carrier outage and quarantine escalation runbooks | PLANNED |
 | D5 | 3 D | P06 | Applicant only | T39 | 30-day KPIs that distinguish exposure from verified recovery | PLANNED |
-| L1 | 1 submit, 3 dashboard | P06/P09 | Vercel app, lib/demo | T27,T41 | Public URL opens incognito without login, local setup or evaluator API key | PLANNED |
+| L1 | 1 submit, 3 dashboard | P06/P09 | Vercel app, lib/demo | T27,T41 | Public URL opens incognito without login, local setup or evaluator API key | VERIFIED HOSTED |
 | L2 | 3 dashboard | P05 | app, lib/services | T20,T25 | Four visible KPIs with SQL parity and honest missing states | VERIFIED LOCAL |
 | L3 | 3 dashboard | P05 | app, lib/contracts | T25 | Carrier, tier and exception type filters | VERIFIED LOCAL |
 | L4 | 3 dashboard | P05 | app/exceptions, components | T26 | Every exception clickable; ERP/tracking/invoice side by side | VERIFIED LOCAL |
@@ -101,4 +101,4 @@ C1, C2 and C3 verified locally for T22–T24 using the actual PostgreSQL reconci
 
 ## Phase 06 integration update
 
-The public repository snapshot contains the same committed files as the accepted Phase 05 checkpoint. A1–A4, B1–B6, C1–C3 and L2–L4 were checked on local PostgreSQL and in local production HTTP and browser runs. The hosted L1/T27 and R1/T41 gates await the public deployment. D1–D5/T39 remain the applicant's authorship and verification responsibility. [Phase 06 evidence](docs/evidence/phase-06.md)
+The public repository snapshot contains the same committed files as the accepted Phase 05 checkpoint. A1–A4, B1–B6, C1–C3 and L1–L4 were checked on the existing public Vercel deployment with hosted PostgreSQL. The public GitHub repo and application links are available. D1–D5/T39 and the T41 submission receipt remain the applicant's responsibility. [Phase 06 evidence](docs/evidence/phase-06.md)

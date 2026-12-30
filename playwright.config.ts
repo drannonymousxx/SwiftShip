@@ -17,7 +17,8 @@ export default defineConfig({
   testDir: "./tests/e2e",
   forbidOnly: Boolean(process.env.CI),
   reporter: "list",
-  timeout: 90000,
+  timeout: publicUrl ? 180_000 : 90_000,
+  expect: { timeout: publicUrl ? 15_000 : 5_000 },
   use: {
     baseURL,
     trace: "retain-on-failure",

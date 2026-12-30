@@ -1,0 +1,219 @@
+{
+  "deployment": {
+    "publicUrl": "https://swiftship-flax.vercel.app",
+    "dashboardUrl": "https://swiftship-flax.vercel.app/overview",
+    "testedGitRevision": "e0d05c542c95ddc74aedd09f551bd91b28e71f9e",
+    "id": "dpl_F5vVWnczZxEmoRFF7nkmjHoJiD5Q",
+    "runtime": "Node.js 24.x",
+    "functionRegion": "iad1",
+    "database": "Supabase PostgreSQL 17.12"
+  },
+  "catalog": {
+    "tables": 18,
+    "rlsTables": 14,
+    "migrationChecksums": {
+      "20261230151000": "940378f99ab8a9348810b0d0b6d9251f220ac5e2094313e0c75f7db3a775056b",
+      "20261230151100": "cb129f758949e7eef32f801c3eb0e05ec72cf1a010838d8862de9330c97fc83d",
+      "20261230151200": "5340a7a334b8d836b6ac59acd64fa36fcb880de431c699db83589dfa86c063ef",
+      "20261230153000": "1050b5c11930d36f642948226826e77b4b9f1ab99d5f4645c3390f22e4792615",
+      "20261230160000": "61cbe6d7eded02fcb2f5afb806edffd12feb8dac9037ae80d968e459f29d27de",
+      "20261230160100": "fb588f53fe6583845e465f2d8a931be9a591c26ba3d9c9ba9d81df737df7635b",
+      "20261230160200": "8e8d3ab2da3a2caffc755861ccad0338acdd4decf98c00d27ca079f106025285",
+      "20261230160300": "1c2c086098a5151de754890b61aa2f5fa566c462568f2b80c1bd730e627c120e",
+      "20261230160400": "e47d6060a6fec6597516ea30c305d67b4c64f2352cb5304697b9664dd20c5397"
+    },
+    "policy": [
+      [
+        "swiftship-demo-v1",
+        "SYNTHETIC_DEMO"
+      ]
+    ],
+    "demoSessions": 0
+  },
+  "finances": {
+    "windowStart": "2026-11-30T00:00:00Z",
+    "asOf": "2026-12-30T00:00:00Z",
+    "policyVersion": "swiftship-demo-v1",
+    "exposureCents": "2610157",
+    "billingOverchargeCents": "919004",
+    "openQuarantine": 11,
+    "sla": {
+      "breached": 30,
+      "eligible": 126,
+      "ratePercent": "23.81"
+    },
+    "byType": [
+      {
+        "key": "SLA_BREACH",
+        "cents": "1528653"
+      },
+      {
+        "key": "BILLING_OVERCHARGE",
+        "cents": "919004"
+      },
+      {
+        "key": "STALLED_SHIPMENT",
+        "cents": "22500"
+      },
+      {
+        "key": "ORPHAN_CONFLICT",
+        "cents": "140000"
+      }
+    ],
+    "byCarrier": [
+      {
+        "key": "ALDER_LINE",
+        "cents": "594374"
+      },
+      {
+        "key": "BRIDGEWAY_FREIGHT",
+        "cents": "1207175"
+      },
+      {
+        "key": "ORCHARD_TRANSIT",
+        "cents": "284972"
+      },
+      {
+        "key": "RIVERMARK_PARCEL",
+        "cents": "523636"
+      }
+    ],
+    "byClass": [
+      {
+        "key": "CONTRACTUAL_PENALTY",
+        "cents": "1528653"
+      },
+      {
+        "key": "DISPUTABLE_CHARGE",
+        "cents": "1053004"
+      },
+      {
+        "key": "MODELED_OPERATING_COST",
+        "cents": "28500"
+      }
+    ],
+    "topFixes": [
+      {
+        "key": "ENTERPRISE_SLA",
+        "cents": "1025119",
+        "contributorCount": 11
+      },
+      {
+        "key": "CONTRACT_BILLING",
+        "cents": "598261",
+        "contributorCount": 58
+      },
+      {
+        "key": "STANDARD_SLA",
+        "cents": "503534",
+        "contributorCount": 19
+      }
+    ],
+    "topIndividual": [
+      {
+        "orderRef": "SS-0006",
+        "type": "SLA_BREACH",
+        "impactCents": "435502"
+      },
+      {
+        "orderRef": "SS-0002",
+        "type": "SLA_BREACH",
+        "impactCents": "392501"
+      },
+      {
+        "orderRef": "SS-0013",
+        "type": "SLA_BREACH",
+        "impactCents": "139802"
+      }
+    ],
+    "independentlyMatchedItems": 108
+  },
+  "ingestion": {
+    "received": 941,
+    "accepted": 927,
+    "exactDuplicates": 3,
+    "conflictingDuplicates": 1,
+    "quarantine": 11,
+    "bySource": [
+      {
+        "source": "erp",
+        "received": 132,
+        "inserted": 128,
+        "exactDuplicates": 1,
+        "conflictingDuplicates": 0,
+        "quarantined": 3
+      },
+      {
+        "source": "tracking",
+        "received": 647,
+        "inserted": 642,
+        "exactDuplicates": 1,
+        "conflictingDuplicates": 1,
+        "quarantined": 4
+      },
+      {
+        "source": "billing",
+        "received": 162,
+        "inserted": 157,
+        "exactDuplicates": 1,
+        "conflictingDuplicates": 0,
+        "quarantined": 4
+      }
+    ]
+  },
+  "databaseAfterReplays": [
+    {
+      "orders": 128,
+      "tracking": 642,
+      "invoices": 157,
+      "raw": 941,
+      "quarantine": 11,
+      "ledger": 108,
+      "exposure_cents": "2610157",
+      "batches": 1,
+      "requests": 1,
+      "sessions": 3
+    },
+    {
+      "orders": 128,
+      "tracking": 642,
+      "invoices": 157,
+      "raw": 941,
+      "quarantine": 11,
+      "ledger": 108,
+      "exposure_cents": "2610157",
+      "batches": 1,
+      "requests": 2,
+      "sessions": 2
+    }
+  ],
+  "anonymousBootstrapMs": [
+    4710,
+    3444
+  ],
+  "evaluatorKpis": {
+    "landing": "https://swiftship-flax.vercel.app",
+    "dashboard": "https://swiftship-flax.vercel.app/overview",
+    "firstDashboardMs": 5599,
+    "metrics": {
+      "Total financial exposure": "$26,101.57",
+      "SLA breach rate": "23.81%",
+      "Billing overcharges": "$9,190.04",
+      "Open quarantine": "11"
+    },
+    "refreshedSameSession": true
+  },
+  "clientCredentialScan": {
+    "htmlRoutesScanned": 4,
+    "scriptsScanned": 18,
+    "credentialPatternMatches": 0
+  },
+  "hostedAssertions": {
+    "apiPassed": 1,
+    "browserPassed": 7,
+    "anonymousKpiAndRefreshPassed": 1,
+    "independentDecimalPassed": true,
+    "scopedRuntimePassed": true,
+    "migrationChecksumReplayPassed": true
+  }
+}

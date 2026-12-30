@@ -1,6 +1,6 @@
 # Phase 07 stretch handoff
 
-Start from the Phase 06 release after mandatory hosted acceptance and applicant handover. Hosted acceptance and handover currently remain gating items. The assignment offers five stretch items at up to ten marks each, with a total stretch cap of thirty.
+Start from the Phase 06 release after mandatory hosted acceptance and applicant handover. The hosted technical gates passed. The applicant handover remains a prerequisite under the project plan. The assignment offers five stretch items at up to ten marks each, with a total stretch cap of thirty.
 
 | Stretch | Extension point | Acceptance |
 |---|---|---|

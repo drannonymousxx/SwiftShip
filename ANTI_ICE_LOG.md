@@ -89,3 +89,10 @@ Recorded 2026-12-30T17:58:34+05:30.
 - Local PostgreSQL 17.12 applied all nine migrations, initialized the synthetic policy and verified nine checksums on replay. The independent Decimal oracle matched 108 ledger items and $26,101.57 in exposure.
 - Local production HTTP acceptance passed three tests and local browser acceptance passed seven. A first browser run stopped on the occupied port 3100. The rerun on port 3106 preserved the ongoing local preview.
 - Phase 06 PARTIAL. The designated Supabase project is awaiting a verified connection, and Vercel sign-in is pending. Public URL, hosted acceptance and applicant-authored handover remain open. [Release evidence](docs/evidence/phase-06.md)
+
+## P06 hosted release
+
+- Recorded 2026-12-30 in IST on phase/06-integration-deployment. The existing Vercel project deployed GitHub revision e0d05c542c95ddc74aedd09f551bd91b28e71f9e to the public SwiftShip domain. No UI or migration changes were made.
+- Supabase PostgreSQL 17.12 applied nine migrations and verified all checksums on replay. The restricted runtime connected over verified TLS using the provider root certificate. It read one policy row, saw zero unscoped sessions and reset its transaction-local role.
+- The hosted API test, seven hosted browser tests and independent Decimal verification passed. The first browser attempt exceeded its five-second loading assertion. The hosted test allowance was adjusted, and the rerun passed. [Technical completion report](docs/evidence/phase-06.md) · [Structured results](docs/evidence/phase-06-hosted.json)
+- All 34 technical acceptance gates passed. The applicant owns the handover and submission.

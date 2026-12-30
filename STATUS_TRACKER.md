@@ -10,19 +10,19 @@
 | P03 | Codex 3 | PASS LOCAL | B1–B6 | [SQL evidence](docs/evidence/phase-03.md) | [P04 handoff](docs/phase-04-handoff.md) |
 | P04 | Codex 3 | PASS LOCAL | C1–C3 | [evidence](docs/evidence/phase-04.md) | [P05 handoff](docs/phase-05-handoff.md) |
 | P05 | Frontend | PAUSED, LOCAL CHECKS PASS | L2–L4 and C2 UI | [evidence](docs/evidence/phase-05.md) | [resume](docs/phase-05-resume.md) |
-| P06 | Lead + user | PARTIAL | L1 D1–D5 and mandatory integration | [evidence](docs/evidence/phase-06.md) | Hosted PostgreSQL and Vercel access, public acceptance and applicant handover pending |
-| P07 | Antigravity 2 | PENDING | S1 S2 S3 | — | P06 PASS |
+| P06 | Lead + user | PASS TECHNICAL | L1 and mandatory integration | [evidence](docs/evidence/phase-06.md) | Applicant owns Part D and form submission |
+| P07 | Antigravity 2 | PENDING | S1 S2 S3 | [handoff](docs/phase-07-handoff.md) | Applicant handover and separate Phase 07 start |
 | P08 | Antigravity 3 | PENDING | T01–T39 QA as applicable | — | integrated |
 | P09 | Lead + user | PENDING | S4 T40–T41 | — | release |
 
 ## Rubric gate ledger
 | Bucket | Available | Status | Evidence |
 |---|---:|---|---|
-| A | 15 | VERIFIED LOCAL | [P02 real messy-feed ingestion](docs/evidence/phase-02.md). Hosted acceptance pending. |
-| B | 20 | VERIFIED LOCAL | [P03 SQL and independent verification](docs/evidence/phase-03.md). Local dashboard verified. Hosted acceptance pending. |
-| C | 15 | VERIFIED LOCAL | [P04 diagnosis and communications](docs/evidence/phase-04.md). Local copy controls verified. Hosted acceptance pending. |
+| A | 15 | VERIFIED HOSTED | [P06 hosted ingestion and replay](docs/evidence/phase-06-hosted.json). |
+| B | 20 | VERIFIED HOSTED | [P06 hosted SQL and independent verification](docs/evidence/phase-06-hosted.json). |
+| C | 15 | VERIFIED HOSTED | [P06 browser and API acceptance](docs/evidence/phase-06.md). |
 | D | 20 | PENDING | — |
-| Mandatory public dashboard | Required | VERIFIED LOCAL | [P05 browser evidence](docs/evidence/phase-05.md). Public URL pending. |
+| Mandatory public dashboard | Required | VERIFIED HOSTED | [Public dashboard](https://swiftship-flax.vercel.app/overview) and [P06 browser evidence](docs/evidence/phase-06.md). |
 | Stretch S1 | up to 10 | PENDING | — |
 | Stretch S2 | up to 10 | PENDING | — |
 | Stretch S3 | up to 10 | PENDING | — |
@@ -32,12 +32,12 @@
 
 ## Final readiness checklist
 - [ ] Clean clone, installed dependencies, migrations and seed verified.
-- [ ] Mandatory A/B/C tested against real DB with SQL evidence.
-- [ ] Mandatory dashboard publicly accessible, required controls work incognito.
+- [x] Mandatory A/B/C tested against real DB with SQL evidence.
+- [x] Mandatory dashboard publicly accessible, required controls work in a fresh browser context.
 - [ ] Personally written CUSTOMER_HANDOVER.md (1–2 pages); exact figures and required coverage.
 - [ ] All claimed stretch items independently tested; broken option removed/disclosed.
 - [ ] README accurately describes run instructions, synthetic policies, actual limitations, public app/video links.
-- [ ] No secrets and session isolation checked.
+- [x] Credential patterns and session isolation checked.
 - [ ] User personally rehearsed broken record live.
 - [ ] Latest public GitHub and deployed URL verified without login.
 - [ ] User submitted form using KIIT email before 12 PM IST and confirmed receipt.
