@@ -51,3 +51,17 @@ Update status from actual evidence in ANTI_ICE_LOG, never estimated percentages 
 | P08 | PARTIAL — core and hosted S1–S3 verified; T30 partial contrast; T39 absent | [Phase 08 independent evidence](docs/evidence/phase-08.md) |
 | P09 | Technically ready for applicant-led release preparation; Part D and receipt still required | [Phase 09 handoff](docs/phase-09-handoff.md) |
 | Dependency advisory | FIXED on public commit 14667cb; zero audit-listed vulnerabilities | [Patched regression](docs/evidence/phase-08.md#q-patched-release-regression) |
+
+## Phase 09 release recheck (2026-12-31T00:27:12.8215101+05:30)
+
+| Gate | Observed status |
+|---|---|
+| Technical release | PASS — current public revision bb68f92 and all ten hosted migration hashes confirmed |
+| Mandatory browser / S1–S3 | PASS — fresh dashboard and hosted workflows rerun |
+| D1–D5 / T39 | NOT COMPLETE — applicant handover absent |
+| S4 / T40 | NOT RUN — no actual video URL supplied |
+| R1 / public links | PASS — both public links independently opened |
+| R2 / form receipt | NOT COMPLETE — applicant-owned submission |
+| Overall Phase 09 | PARTIAL — technical release ready, submission deliverables outstanding |
+
+[Phase 09 verification and applicant checklist](docs/evidence/phase-09.md)

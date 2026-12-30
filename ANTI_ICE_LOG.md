@@ -112,3 +112,8 @@ Recorded 2026-12-30T17:58:34+05:30.
 - Chart axis contrast was measured at 3.06:1 (P3, T30 PARTIAL). No mandatory data integrity, calculation or workflow failure was reproduced. Phase 08 remains PARTIAL because applicant-owned Part D is absent. [Independent evidence](docs/evidence/phase-08.md).
 
 - 2026-12-31 00:04 IST final patched production recheck: fresh no-login browser rendered all four exact KPIs in 8.185 seconds, displayed loading feedback and preserved the session across refresh. Hosted SQL counted 941 raw, 927 accepted and 108 financial impacts. Independent Decimal matched 2,610,157 cents and all partitions.
+
+## P09 final release recheck
+
+- Recorded 2026-12-31T00:27:12.8215101+05:30. Public main bb68f923838aaf3bfc8c0526c3588382066657da and the current Vercel deployment were independently matched; GitHub Foundation checks succeeded. Both public URLs opened in fresh Chrome. Current csv-parse manifest/lockfile pin 7.0.3 and npm audit shows zero listed vulnerabilities. Read-only PostgreSQL verified ten migration checksums, 108 ledger items and 2,610,157 exact cents; independent Decimal matched all partitions.
+- Fresh browser displayed all four baseline KPIs in 7.607 seconds. The mandatory tower browser regression and hosted evaluator stretch workflow both passed. No app, dependency, policy, schema or design change. Part D remains absent and no video or form receipt supplied. [Phase 09 release checklist](docs/evidence/phase-09.md)

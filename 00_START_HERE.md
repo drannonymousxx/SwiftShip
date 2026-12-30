@@ -1,5 +1,7 @@
 # SwiftShip Control Tower — Start here
 
+For the current product and setup, see the [README](README.md). The [customer handover](swiftshift_customerhandover.md) covers the proposed operating plan.
+
 **AntBox FDE Intern Take-Home | KIIT 2028 Batch**  
 **Deadline:** 31 December 2026, 12:00 PM IST. Submit before 10:30 AM IST if possible.  
 **Target:** all 70 mandatory marks + up to 30 stretch marks. No score or shortlist is guaranteed.
