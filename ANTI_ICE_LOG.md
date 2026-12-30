@@ -96,3 +96,11 @@ Recorded 2026-12-30T17:58:34+05:30.
 - Supabase PostgreSQL 17.12 applied nine migrations and verified all checksums on replay. The restricted runtime connected over verified TLS using the provider root certificate. It read one policy row, saw zero unscoped sessions and reset its transaction-local role.
 - The hosted API test, seven hosted browser tests and independent Decimal verification passed. The first browser attempt exceeded its five-second loading assertion. The hosted test allowance was adjusted, and the rerun passed. [Technical completion report](docs/evidence/phase-06.md) · [Structured results](docs/evidence/phase-06-hosted.json)
 - All 34 technical acceptance gates passed. The applicant owns the handover and submission.
+
+## P07 hosted operational workflows
+
+- Recorded 2026-12-30 at 23:05 IST. Started at b5725d0 on the Phase 06 integration branch and public revision 5f2fd0e. The tested Phase 07 branch is 798b930, published as 0b37f49 on the existing SwiftShip project.
+- PostgreSQL 17.12 applied the single additive workflow migration and confirmed all ten checksums on replay. Prior migrations, baseline inputs and financial rules stayed fixed.
+- Both T32–T38 tests passed locally and on hosted PostgreSQL. The final local candidate initially timed out during a disposable server restart. Both tests passed after recovery on a fresh database. The existing seven browser and three API regression tests passed.
+- The hosted test kept one rejected repair and accepted one correction with an immutable original. Dirty feed received six source occurrences, accepted three and added $30.00 of modeled handling. All three case actions were recorded with unchanged exposure. The independent Decimal verifier matched the untouched hosted $26,101.57 baseline across 108 items.
+- S1, S2 and S3 PASS for hosted technical acceptance. The applicant handover, optional recording and submission remain separate. [Report](docs/evidence/phase-07.md) · [Hosted SQL and API evidence](docs/evidence/phase-07-hosted.json) · [Independent QA handoff](docs/phase-08-handoff.md)

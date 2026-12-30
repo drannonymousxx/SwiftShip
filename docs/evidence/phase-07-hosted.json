@@ -1,0 +1,239 @@
+{
+  "deployment": {
+    "origin": "https://swiftship-flax.vercel.app",
+    "revision": "0b37f492d5c88bc95e80625c047e9f6adebaa237",
+    "id": "dpl_GFi5cHFEKGx9iDTPpGUtfBixWrbu"
+  },
+  "migrations": {
+    "20261230151000": "940378f99ab8a9348810b0d0b6d9251f220ac5e2094313e0c75f7db3a775056b",
+    "20261230151100": "cb129f758949e7eef32f801c3eb0e05ec72cf1a010838d8862de9330c97fc83d",
+    "20261230151200": "5340a7a334b8d836b6ac59acd64fa36fcb880de431c699db83589dfa86c063ef",
+    "20261230153000": "1050b5c11930d36f642948226826e77b4b9f1ab99d5f4645c3390f22e4792615",
+    "20261230160000": "61cbe6d7eded02fcb2f5afb806edffd12feb8dac9037ae80d968e459f29d27de",
+    "20261230160100": "fb588f53fe6583845e465f2d8a931be9a591c26ba3d9c9ba9d81df737df7635b",
+    "20261230160200": "8e8d3ab2da3a2caffc755861ccad0338acdd4decf98c00d27ca079f106025285",
+    "20261230160300": "1c2c086098a5151de754890b61aa2f5fa566c462568f2b80c1bd730e627c120e",
+    "20261230160400": "e47d6060a6fec6597516ea30c305d67b4c64f2352cb5304697b9664dd20c5397",
+    "20261230221000": "d114e663b7f89514e75cc6c11d028b2d90e61191ffb983072af5f186c72d2f33"
+  },
+  "untouchedBaseline": {
+    "cents": "2610157",
+    "openQuarantine": 11,
+    "ledgerItems": 108,
+    "independentDecimalMatched": true
+  },
+  "correction": {
+    "orderRef": "SS-BAD-CARRIER",
+    "rejected": {
+      "status": "REJECTED",
+      "attemptId": "4967bdb1-2c13-4dc0-92b6-b1db22219948",
+      "correctedRawId": "1d7229e8-ba38-4109-9ce9-0732d3c54b3b",
+      "issue": {
+        "code": "UNSUPPORTED_VALUE",
+        "fieldPath": "carrier",
+        "reason": "Unsupported carrier value."
+      }
+    },
+    "accepted": {
+      "status": "ACCEPTED",
+      "attemptId": "738c1553-a562-4152-bc8a-7c4938c5fe28",
+      "correctedRawId": "55cfd6b0-c8a4-4731-95c7-e8eb294027be",
+      "batch": {
+        "batchId": "871deaa9-7982-4a9c-b2d8-eb8220169750",
+        "source": "erp",
+        "received": 1,
+        "inserted": 1,
+        "exactDuplicates": 0,
+        "conflictingDuplicates": 0,
+        "quarantined": 0,
+        "aliasMappings": [],
+        "replayOf": "2affc774-d273-4277-9e5d-d6dfbca03d31",
+        "completedAt": "2026-12-30T17:34:30.136212Z",
+        "startedAt": "2026-12-30T17:34:29.86112Z",
+        "status": "COMPLETE"
+      }
+    },
+    "provenance": [
+      {
+        "id": "4967bdb1-2c13-4dc0-92b6-b1db22219948",
+        "status": "REJECTED",
+        "error_code": "UNSUPPORTED_VALUE",
+        "field_path": "carrier",
+        "original_raw_id": "57865980-5370-4c22-b073-f9fb120d636e",
+        "corrected_raw_id": "1d7229e8-ba38-4109-9ce9-0732d3c54b3b",
+        "original_sha256": "93dda405b69a6efa16b0998f919f3682b64ab5bef5c184755901929a5571627a",
+        "backlink": true
+      },
+      {
+        "id": "738c1553-a562-4152-bc8a-7c4938c5fe28",
+        "status": "ACCEPTED",
+        "error_code": null,
+        "field_path": null,
+        "original_raw_id": "57865980-5370-4c22-b073-f9fb120d636e",
+        "corrected_raw_id": "55cfd6b0-c8a4-4731-95c7-e8eb294027be",
+        "original_sha256": "93dda405b69a6efa16b0998f919f3682b64ab5bef5c184755901929a5571627a",
+        "backlink": true
+      }
+    ],
+    "ledger": [
+      {
+        "order_ref": "SS-BAD-CARRIER",
+        "carrier": "ALDER_LINE",
+        "type": "SLA_BREACH",
+        "class": "CONTRACTUAL_PENALTY",
+        "cents": "11963",
+        "formula_key": "SLA_TIER_BPS"
+      }
+    ]
+  },
+  "simulation": {
+    "result": {
+      "batch": {
+        "batchId": "43025d50-9fc3-436f-b90c-075a3d3bb712",
+        "source": "simulation",
+        "received": 6,
+        "inserted": 3,
+        "exactDuplicates": 1,
+        "conflictingDuplicates": 1,
+        "quarantined": 2,
+        "aliasMappings": [
+          {
+            "from": "promisedWindowEnd",
+            "to": "promised_end",
+            "count": 1
+          }
+        ],
+        "replayOf": null,
+        "completedAt": "2026-12-30T17:34:39.792917Z",
+        "startedAt": "2026-12-30T17:34:39.30714Z",
+        "status": "COMPLETE"
+      },
+      "createdExceptions": [
+        {
+          "id": "f61a4f4d-2146-460f-b399-cb8311a8c828",
+          "orderRef": "SIM-f772403acf9eafc37744-UNKNOWN",
+          "type": "ORPHAN_CONFLICT",
+          "cents": "1500"
+        },
+        {
+          "id": "6eee828b-a860-4da8-9b13-ccdb98d08233",
+          "orderRef": "SS-0002",
+          "type": "ORPHAN_CONFLICT",
+          "cents": "1500"
+        }
+      ],
+      "beforeCents": "2622120",
+      "afterCents": "2625120",
+      "deltaCents": "3000"
+    },
+    "sourceOccurrences": [
+      {
+        "source": "erp",
+        "source_ref": "SIM-f772403acf9eafc37744-ORDER",
+        "outcome": "INSERTED",
+        "used_renamed_column": true
+      },
+      {
+        "source": "tracking",
+        "source_ref": "TRK-0002-01",
+        "outcome": "EXACT_DUPLICATE",
+        "used_renamed_column": false
+      },
+      {
+        "source": "tracking",
+        "source_ref": "TRK-0002-01",
+        "outcome": "CONFLICTING_DUPLICATE",
+        "used_renamed_column": false
+      },
+      {
+        "source": "tracking",
+        "source_ref": "SIM-f772403acf9eafc37744-MALFORMED",
+        "outcome": "QUARANTINED",
+        "used_renamed_column": false
+      },
+      {
+        "source": "tracking",
+        "source_ref": "SIM-f772403acf9eafc37744-ORPHAN",
+        "outcome": "INSERTED",
+        "used_renamed_column": false
+      },
+      {
+        "source": "tracking",
+        "source_ref": "SIM-f772403acf9eafc37744-DELIVERED",
+        "outcome": "INSERTED",
+        "used_renamed_column": false
+      }
+    ],
+    "ledger": [
+      {
+        "order_ref": "SIM-f772403acf9eafc37744-UNKNOWN",
+        "type": "ORPHAN_CONFLICT",
+        "impact_key": "CONFLICT:SIM-f772403acf9eafc37744-UNKNOWN",
+        "cents": "1500",
+        "formula_key": "CONFLICT_RESERVE"
+      },
+      {
+        "order_ref": "SS-0002",
+        "type": "ORPHAN_CONFLICT",
+        "impact_key": "CONFLICT:SS-0002",
+        "cents": "1500",
+        "formula_key": "CONFLICT_RESERVE"
+      }
+    ]
+  },
+  "audit": [
+    {
+      "id": "2fa21de2-346a-447d-93d2-4927a05eaf9a",
+      "exception_id": "0c760419-d20a-48ca-b092-d4958e6a6854",
+      "action": "APPROVE_DISPUTE",
+      "previous_status": "OPEN",
+      "status": "DISPUTE_APPROVED",
+      "reason": "Invoice and contract checked.",
+      "same_actor_scope": true,
+      "occurred_at": "2026-12-30 17:34:46.633418+00:00"
+    },
+    {
+      "id": "3f202a92-88c2-4b59-84fe-7961f71907c2",
+      "exception_id": "0c760419-d20a-48ca-b092-d4958e6a6854",
+      "action": "ESCALATE",
+      "previous_status": "DISPUTE_APPROVED",
+      "status": "ESCALATED",
+      "reason": "Carrier review required.",
+      "same_actor_scope": true,
+      "occurred_at": "2026-12-30 17:34:49.418854+00:00"
+    },
+    {
+      "id": "b280cd9a-ce3f-4a4a-b3e5-caf07fb0015e",
+      "exception_id": "0c760419-d20a-48ca-b092-d4958e6a6854",
+      "action": "MARK_RESOLVED",
+      "previous_status": "ESCALATED",
+      "status": "RESOLVED",
+      "reason": "Operational review completed.",
+      "same_actor_scope": true,
+      "occurred_at": "2026-12-30 17:34:50.738829+00:00"
+    }
+  ],
+  "afterActions": {
+    "cents": "2625120"
+  },
+  "independentSessionUnchanged": true,
+  "keyboard": {
+    "origin": "https://swiftship-flax.vercel.app",
+    "viewport": 375,
+    "reducedMotion": true,
+    "keyboardActivatedQuarantine": true,
+    "correctionFieldFocusVisible": true,
+    "baseline": {
+      "Total financial exposure": "$26,101.57",
+      "SLA breach rate": "23.81%",
+      "Billing overcharges": "$9,190.04",
+      "Open quarantine": "11"
+    },
+    "bootstrapAndRenderMs": 6361
+  },
+  "publicAssetScan": {
+    "htmlRoutesScanned": 4,
+    "scriptsScanned": 19,
+    "credentialPatternMatches": 0
+  }
+}

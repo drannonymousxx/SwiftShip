@@ -77,9 +77,9 @@ Original private PDF inspected in full, pages 1–3, SHA-256 `a8cdb1f49499e8f900
 | L2 | 3 dashboard | P05 | app, lib/services | T20,T25 | Four visible KPIs with SQL parity and honest missing states | VERIFIED LOCAL |
 | L3 | 3 dashboard | P05 | app, lib/contracts | T25 | Carrier, tier and exception type filters | VERIFIED LOCAL |
 | L4 | 3 dashboard | P05 | app/exceptions, components | T26 | Every exception clickable; ERP/tracking/invoice side by side | VERIFIED LOCAL |
-| S1 | 3 stretch item 1 | P07 | quarantine workflow | T32–T33 | Edit/replay, atomic checks and original preserved | PLANNED |
-| S2 | 3 stretch item 2 | P07 | simulation workflow | T34–T35 | Real appended fixture outcomes including renamed ERP column | PLANNED |
-| S3 | 3 stretch item 4 | P07 | actions and audit | T36–T38 | Three transitions with persisted audit history | PLANNED |
+| S1 | 3 stretch item 1 | P07 | quarantine workflow | T32–T33 | Edit/replay, atomic checks and original preserved | VERIFIED HOSTED |
+| S2 | 3 stretch item 2 | P07 | simulation workflow | T34–T35 | Real appended fixture outcomes including renamed ERP column | VERIFIED HOSTED |
+| S3 | 3 stretch item 4 | P07 | actions and audit | T36–T38 | Three transitions with persisted audit history | VERIFIED HOSTED |
 | S4 | 3 stretch item 5 | P09 | Applicant video, README | T40 | Actual public 2–3 minute walkthrough linked in README | PLANNED |
 | S5 | 3 stretch item 3 | Deferred | communications extension | T24 plus fallback and grounding integration | Grounding rejects mismatches and template fallback shown on API failure | DEFERRED |
 | R1 | 1 submission | P09 | GitHub, Vercel, applicant | T41 | Public repository and live URL both verified incognito at release SHA | PLANNED |
@@ -102,3 +102,7 @@ C1, C2 and C3 verified locally for T22–T24 using the actual PostgreSQL reconci
 ## Phase 06 integration update
 
 The public repository snapshot contains the same committed files as the accepted Phase 05 checkpoint. A1–A4, B1–B6, C1–C3 and L1–L4 were checked on the existing public Vercel deployment with hosted PostgreSQL. The public GitHub repo and application links are available. D1–D5/T39 and the T41 submission receipt remain the applicant's responsibility. [Phase 06 evidence](docs/evidence/phase-06.md)
+
+## Phase 07 verification update
+
+S1–S3 and T32–T38 passed against the public application using hosted PostgreSQL. A fresh independent session retained the Phase 06 baseline of 108 items and $26,101.57. D1–D5, the optional walkthrough, and submission remain applicant-owned. [Phase 07 report](docs/evidence/phase-07.md) · [Hosted results](docs/evidence/phase-07-hosted.json)

@@ -6,6 +6,8 @@ A logistics revenue assurance workspace for reconciling synthetic ERP orders, ca
 
 The public app uses synthetic shipments and starts an anonymous demo session. See the [hosted acceptance results](docs/evidence/phase-06.md) for the verified financial baseline and deployment details.
 
+In Data Health, inspect and replay a quarantined record or run the controlled dirty-feed simulation. Open an exception to approve a dispute, escalate, or resolve it with a reason and an audit trail. [Verified workflows and financial evidence](docs/evidence/phase-07.md)
+
 ## Local development
 
 Use Node 24.14.1 and npm 11.11.0. A clean checkout uses the committed lockfile.

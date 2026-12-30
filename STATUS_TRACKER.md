@@ -11,8 +11,8 @@
 | P04 | Codex 3 | PASS LOCAL | C1–C3 | [evidence](docs/evidence/phase-04.md) | [P05 handoff](docs/phase-05-handoff.md) |
 | P05 | Frontend | PAUSED, LOCAL CHECKS PASS | L2–L4 and C2 UI | [evidence](docs/evidence/phase-05.md) | [resume](docs/phase-05-resume.md) |
 | P06 | Lead + user | PASS TECHNICAL | L1 and mandatory integration | [evidence](docs/evidence/phase-06.md) | Applicant owns Part D and form submission |
-| P07 | Antigravity 2 | PENDING | S1 S2 S3 | [handoff](docs/phase-07-handoff.md) | Applicant handover and separate Phase 07 start |
-| P08 | Antigravity 3 | PENDING | T01–T39 QA as applicable | — | integrated |
+| P07 | Integrator | PASS TECHNICAL | S1 S2 S3 / T32–T38 | [evidence](docs/evidence/phase-07.md) | Phase 08 independent QA ready. Part D remains applicant-owned |
+| P08 | Independent QA | READY | T01–T39 QA as applicable | [handoff](docs/phase-08-handoff.md) | Separate QA run pending |
 | P09 | Lead + user | PENDING | S4 T40–T41 | — | release |
 
 ## Rubric gate ledger
@@ -23,9 +23,9 @@
 | C | 15 | VERIFIED HOSTED | [P06 browser and API acceptance](docs/evidence/phase-06.md). |
 | D | 20 | PENDING | — |
 | Mandatory public dashboard | Required | VERIFIED HOSTED | [Public dashboard](https://swiftship-flax.vercel.app/overview) and [P06 browser evidence](docs/evidence/phase-06.md). |
-| Stretch S1 | up to 10 | PENDING | — |
-| Stretch S2 | up to 10 | PENDING | — |
-| Stretch S3 | up to 10 | PENDING | — |
+| Stretch S1 | up to 10 | VERIFIED HOSTED | [Correction and replay](docs/evidence/phase-07.md#s1--correction-and-replay) |
+| Stretch S2 | up to 10 | VERIFIED HOSTED | [Dirty-feed simulation](docs/evidence/phase-07.md#s2--dirty-feed-simulation) |
+| Stretch S3 | up to 10 | VERIFIED HOSTED | [Audited operations](docs/evidence/phase-07.md#s3--audited-operations) |
 | Stretch S4 | up to 10 | PENDING | — |
 | Stretch S5 | up to 10 | DEFERRED | — |
 | Stretch cap | 30 | PENDING | — |
