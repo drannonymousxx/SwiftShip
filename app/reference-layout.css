@@ -96,6 +96,7 @@
 .hero-links a[aria-current] { text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:1px; }
 .hero-links-right { gap:10px; justify-content:end; }
 .landing-nav .control { min-height:44px; border-radius:9px; font-size:14px; font-weight:550; }
+.landing-nav[data-cta-visible=false] .landing-nav-cta { visibility:hidden; pointer-events:none; }
 .landing-nav .landing-menu-toggle, .landing-nav .nav-cta-mobile { display:none; }
 .landing :is(#preview-title,#workflow,#mobile-workspace-title,#customer-roles-title,#faq-title) { scroll-margin-top:86px; }
 @media (max-width:960px) {

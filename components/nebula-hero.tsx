@@ -16,6 +16,7 @@ export function LandingNav() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState("");
   const [scrolled, setScrolled] = useState(false);
+  const [showNavCta, setShowNavCta] = useState(false);
   const header = useRef<HTMLElement>(null);
   const toggle = useRef<HTMLButtonElement>(null);
   const links = useRef<HTMLElement>(null);
@@ -34,11 +35,23 @@ export function LandingNav() {
       if (entry) setActive(choices.get(entry.target) ?? "");
     }, { rootMargin: "-80px 0px -65% 0px" });
     choices.forEach((_, section) => sectionObserver.observe(section));
+    const pageActions = document.querySelectorAll(".hero-action, .landing-footer-top .control");
+    const visibleActions = new Set<Element>();
+    const actionObserver = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) visibleActions.add(entry.target);
+        else visibleActions.delete(entry.target);
+      }
+      setShowNavCta(visibleActions.size === 0);
+    }, { rootMargin: "-70px 0px 0px 0px" });
+    pageActions.forEach(action => actionObserver.observe(action));
+
     const updateScrolled = () => setScrolled(window.scrollY > 24);
     updateScrolled();
     window.addEventListener("scroll", updateScrolled, { passive: true });
     return () => {
       sectionObserver.disconnect();
+      actionObserver.disconnect();
       window.removeEventListener("scroll", updateScrolled);
     };
   }, []);
@@ -67,7 +80,7 @@ export function LandingNav() {
     };
   }, [open]);
 
-  return <header ref={header} className="landing-nav" data-scrolled={scrolled} data-open={open}>
+  return <header ref={header} className="landing-nav" data-scrolled={scrolled} data-open={open} data-cta-visible={showNavCta}>
     <div className="landing-nav-inner">
       <Link href="/" className="brand swiftship-wordmark" aria-label="SwiftShip home" onClick={() => setOpen(false)}><Waypoints aria-hidden /> SwiftShip</Link>
       <nav ref={links} className="hero-links" id="landing-menu" aria-label="Site">
