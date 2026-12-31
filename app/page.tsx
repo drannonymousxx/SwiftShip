@@ -4,7 +4,7 @@ import { ArrowUpRight, Boxes, Database, ScanSearch, Send } from "lucide-react";
 
 import { CustomerRoles, ProductFaq, MobileWorkspace } from "@/components/landing-sections";
 
-import { NebulaHero } from "@/components/nebula-hero";
+import { LandingNav, NebulaHero } from "@/components/nebula-hero";
 
 const stages = [
   { icon: Database, title: "Ingest", text: "Bring in ERP orders, tracking events and billing records. Inspect duplicates and quarantined records." },
@@ -15,9 +15,10 @@ const stages = [
 
 export default function Home() {
   return <main className="landing">
+    <LandingNav />
     <NebulaHero />
     <section className="landing-section preview" aria-labelledby="preview-title">
-      <div><h2 id="preview-title">From exposure to evidence</h2><p>Open the demo to see the calculated exposure, prioritized exceptions and underlying records.</p></div>
+      <div><h2 id="preview-title" tabIndex={-1}>From exposure to evidence</h2><p>Open the demo to see the calculated exposure, prioritized exceptions and underlying records.</p></div>
       <figure className="dashboard-preview">
         <Link href="/overview" aria-label="Open the live overview">
           <picture>
@@ -28,7 +29,7 @@ export default function Home() {
         <figcaption>Demonstration preview from the synthetic baseline.</figcaption>
       </figure>
     </section>
-    <section className="landing-section" id="workflow">
+    <section className="landing-section" id="workflow" tabIndex={-1}>
       <h2>How the Control Tower works</h2>
       <ol className="workflow-grid">{stages.map(({ icon: Icon, title, text }) => <li key={title}><Icon aria-hidden /><h3>{title}</h3><p>{text}</p></li>)}</ol>
     </section>

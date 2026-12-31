@@ -1,9 +1,86 @@
 "use client";
 
 import Link from "next/link";
-import { Waypoints } from "lucide-react";
-import { useEffect, useRef } from "react";
+import { Menu, Waypoints, X } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 
+const navigation = [
+  { label: "Dashboard", href: "#preview-title" },
+  { label: "How it works", href: "#workflow" },
+  { label: "Mobile", href: "#mobile-workspace-title" },
+  { label: "For teams", href: "#customer-roles-title" },
+  { label: "FAQs", href: "#faq-title" },
+];
+
+export function LandingNav() {
+  const [open, setOpen] = useState(false);
+  const [active, setActive] = useState("");
+  const [scrolled, setScrolled] = useState(false);
+  const header = useRef<HTMLElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
+  const links = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const sectionTargets = navigation.flatMap(({ href }) => {
+      const section = document.querySelector(href)?.closest("section");
+      return section ? [{ href, section }] : [];
+    });
+    const hero = document.querySelector(".hero-stage");
+    const choices = new Map<Element, string>(sectionTargets.map(({ href, section }) => [section, href]));
+    if (hero) choices.set(hero, "");
+    const sectionObserver = new IntersectionObserver(entries => {
+      const visible = entries.filter(entry => entry.isIntersecting);
+      const entry = visible[0];
+      if (entry) setActive(choices.get(entry.target) ?? "");
+    }, { rootMargin: "-80px 0px -65% 0px" });
+    choices.forEach((_, section) => sectionObserver.observe(section));
+    const updateScrolled = () => setScrolled(window.scrollY > 24);
+    updateScrolled();
+    window.addEventListener("scroll", updateScrolled, { passive: true });
+    return () => {
+      sectionObserver.disconnect();
+      window.removeEventListener("scroll", updateScrolled);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!open) return;
+    links.current?.querySelector("a")?.focus();
+    function onKey(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setOpen(false);
+        toggle.current?.focus();
+      }
+    }
+    function onPointer(event: PointerEvent) {
+      if (event.target instanceof Node && !header.current?.contains(event.target)) setOpen(false);
+    }
+    const desktop = window.matchMedia("(min-width: 961px)");
+    const onResize = () => { if (desktop.matches) setOpen(false); };
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("pointerdown", onPointer);
+    desktop.addEventListener("change", onResize);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("pointerdown", onPointer);
+      desktop.removeEventListener("change", onResize);
+    };
+  }, [open]);
+
+  return <header ref={header} className="landing-nav" data-scrolled={scrolled} data-open={open}>
+    <div className="landing-nav-inner">
+      <Link href="/" className="brand swiftship-wordmark" aria-label="SwiftShip home" onClick={() => setOpen(false)}><Waypoints aria-hidden /> SwiftShip</Link>
+      <nav ref={links} className="hero-links" id="landing-menu" aria-label="Site">
+        {navigation.map(({ label, href }) => <a key={href} href={href} aria-current={active === href ? "location" : undefined} onClick={() => setOpen(false)}>{label}</a>)}
+        <Link className="landing-source-link" href="/data-health" onClick={() => setOpen(false)}>Source data</Link>
+      </nav>
+      <div className="hero-links-right">
+        <Link className="control solid landing-nav-cta" href="/overview" aria-label="Open Control Tower" onClick={() => setOpen(false)}><span className="nav-cta-desktop">Open Control Tower</span><span className="nav-cta-mobile">Open demo</span></Link>
+        <button ref={toggle} className="control landing-menu-toggle" type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="landing-menu" onClick={() => setOpen(value => !value)}>{open ? <X aria-hidden /> : <Menu aria-hidden />}</button>
+      </div>
+    </div>
+  </header>;
+}
 export function NebulaHero() {
   const stage = useRef<HTMLElement>(null);
   const video = useRef<HTMLVideoElement>(null);
@@ -59,11 +136,6 @@ export function NebulaHero() {
 
   return <section ref={stage} className="hero-stage" data-intro="waiting" aria-labelledby="hero-title">
     <video ref={video} className="nebula-video" poster="/swiftship-orbit.webp" muted loop playsInline preload="none" aria-hidden="true" />
-    <header className="landing-nav">
-      <Link href="/" className="brand swiftship-wordmark"><Waypoints aria-hidden /> SwiftShip</Link>
-      <nav className="hero-links" aria-label="Site"><a href="#preview-title">Dashboard preview</a><a href="#workflow">How it works</a></nav>
-      <div className="hero-links-right"><Link className="control hero-ghost" href="/data-health">Source data</Link></div>
-    </header>
     <div className="hero-copy">
       <span className="hero-pill">Synthetic demo</span>
       <h1 id="hero-title"><span><b>See where revenue slips.</b></span><span><b>Know what to do next.</b></span></h1>

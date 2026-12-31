@@ -32,7 +32,7 @@ const questions = [
 export function MobileWorkspace() {
   return <section className={`landing-section ${styles.mobileWorkspace}`} aria-labelledby="mobile-workspace-title">
     <header>
-      <h2 id="mobile-workspace-title">Take the investigation with you</h2>
+      <h2 id="mobile-workspace-title" tabIndex={-1}>Take the investigation with you</h2>
       <p>Three views from the synthetic demo.</p>
     </header>
     <div className={styles.screens}>
@@ -53,7 +53,7 @@ export function MobileWorkspace() {
 export function CustomerRoles() {
   return <section className={`landing-section ${styles.customers}`} aria-labelledby="customer-roles-title">
     <header>
-      <h2 id="customer-roles-title">For the teams behind every shipment</h2>
+      <h2 id="customer-roles-title" tabIndex={-1}>For the teams behind every shipment</h2>
       <p>Finance, operations and support can work from the same order, tracking and billing evidence.</p>
       <p className={styles.profileDisclosure}>Illustrative profiles from the synthetic demo.</p>
     </header>
@@ -64,7 +64,7 @@ export function CustomerRoles() {
 export function ProductFaq() {
   return <section className={styles.faq} aria-labelledby="faq-title">
     <div className={`landing-section ${styles.faqInner}`}>
-      <h2 id="faq-title">Frequently asked questions</h2>
+      <h2 id="faq-title" tabIndex={-1}>Frequently asked questions</h2>
       <div className="landing-faq">
         {questions.map(({ title, answer }) => <details className={styles.question} key={title}>
           <summary>{title}<ChevronDown size={18} aria-hidden /></summary>

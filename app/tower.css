@@ -34,10 +34,10 @@ button:disabled { opacity:.48; }
 .brand { display:inline-flex; gap:10px; align-items:center; font-weight:650; text-decoration:none; white-space:nowrap; letter-spacing:-.035em; }
 .brand svg { width:22px; height:22px; }
 .landing { background:var(--background); }
-.landing-section { width:min(1120px,calc(100% - 48px)); margin:auto; padding:56px 0; border-top:1px solid var(--border); }
+.landing-section { width:min(1120px,calc(100% - 48px)); margin:auto; padding:56px 0; }
 .landing-section h2 { font-size:clamp(25px,3vw,40px); letter-spacing:-.05em; line-height:1.08; font-weight:570; }
 .landing-section p { color:var(--muted-foreground); margin-top:10px; }
-.preview { border-top:0; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; }
+.preview { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; }
 /* Landing footer: its container width determines the wordmark size. */
 .landing-footer { container-type:inline-size; padding:44px 0 22px; }
 .landing-footer-top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; padding-bottom:32px; }
@@ -59,7 +59,7 @@ button:disabled { opacity:.48; }
 }
 @media (max-width:640px) { .landing-footer { padding-top:32px; } .landing-footer-top { align-items:flex-start; } }
 .workflow-grid { list-style:none; display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin-top:30px; }
-.workflow-grid li { border-top:1px solid var(--border); padding:18px 0; }
+.workflow-grid li { padding:18px 0; }
 .workflow-grid h3 { font-weight:600; margin-top:12px; }
 .workflow-grid p { font-size:14px; }
 .tower-shell { display:grid; grid-template-columns:206px minmax(0,1fr); min-height:100dvh; }
